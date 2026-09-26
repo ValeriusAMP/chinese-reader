@@ -1,0 +1,962 @@
+{
+  "id": "w9d1",
+  "week": 9,
+  "day": 1,
+  "type": "dialogue",
+  "topic": "philosophy",
+  "register": "informal",
+  "target_level": "HSK5",
+  "title": "赢了争论，就代表自己是对的吗？",
+  "tokens": [
+    {
+      "t": "小雨",
+      "py": "Xiǎo Yǔ",
+      "g": "Xiao Yu"
+    },
+    {
+      "t": "跟",
+      "py": "gēn",
+      "g": "with"
+    },
+    {
+      "t": "阿哲",
+      "py": "Ā Zhé",
+      "g": "A-Zhe"
+    },
+    {
+      "t": "争论",
+      "py": "zhēnglùn",
+      "g": "debate"
+    },
+    {
+      "t": "以后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "很",
+      "py": "hěn",
+      "g": "very"
+    },
+    {
+      "t": "高兴"
+    },
+    {
+      "t": "地"
+    },
+    {
+      "t": "说",
+      "py": "shuō",
+      "g": "said"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "最后",
+      "py": "zuìhòu",
+      "g": "at the end"
+    },
+    {
+      "t": "没有",
+      "py": "méiyǒu",
+      "g": "without"
+    },
+    {
+      "t": "反驳",
+      "py": "fǎnbó",
+      "g": "refute"
+    },
+    {
+      "t": "我",
+      "py": "wǒ",
+      "g": "I"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "所以",
+      "py": "suǒyǐ",
+      "g": "so"
+    },
+    {
+      "t": "我",
+      "py": "wǒ",
+      "g": "I"
+    },
+    {
+      "t": "一定"
+    },
+    {
+      "t": "是",
+      "py": "shì",
+      "g": "is"
+    },
+    {
+      "t": "对的"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "阿哲",
+      "py": "Ā Zhé",
+      "g": "A-Zhe"
+    },
+    {
+      "t": "问"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "他",
+      "py": "tā",
+      "g": "he"
+    },
+    {
+      "t": "是",
+      "py": "shì",
+      "g": "is"
+    },
+    {
+      "t": "同意"
+    },
+    {
+      "t": "了",
+      "py": "le",
+      "g": "(aspect)"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "还是",
+      "py": "háishi",
+      "g": "still"
+    },
+    {
+      "t": "只是不想"
+    },
+    {
+      "t": "再",
+      "py": "zài",
+      "g": "then"
+    },
+    {
+      "t": "说",
+      "py": "shuō",
+      "g": "said"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "小雨",
+      "py": "Xiǎo Yǔ",
+      "g": "Xiao Yu"
+    },
+    {
+      "t": "想了想",
+      "py": "xiǎng le xiǎng",
+      "g": "thought for a moment"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "他",
+      "py": "tā",
+      "g": "he"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "maybe"
+    },
+    {
+      "t": "有点",
+      "py": "yǒudiǎn",
+      "g": "somewhat"
+    },
+    {
+      "t": "生气"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "可是",
+      "py": "kěshì",
+      "g": "but"
+    },
+    {
+      "t": "我",
+      "py": "wǒ",
+      "g": "I"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "证据",
+      "py": "zhèngjù",
+      "g": "evidence"
+    },
+    {
+      "t": "比较",
+      "py": "bǐjiào",
+      "g": "relatively"
+    },
+    {
+      "t": "多",
+      "py": "duō",
+      "g": "many"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "说话"
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "更",
+      "py": "gèng",
+      "g": "even more"
+    },
+    {
+      "t": "清楚"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "阿哲",
+      "py": "Ā Zhé",
+      "g": "A-Zhe"
+    },
+    {
+      "t": "说",
+      "py": "shuō",
+      "g": "said"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "表达"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "好",
+      "py": "hǎo",
+      "g": "good"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "只能"
+    },
+    {
+      "t": "证明",
+      "py": "zhèngmíng",
+      "g": "prove"
+    },
+    {
+      "t": "一个人",
+      "py": "yīgè rén",
+      "g": "a person"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "争论",
+      "py": "zhēnglùn",
+      "g": "debate"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不能",
+      "py": "bùnéng",
+      "g": "cannot"
+    },
+    {
+      "t": "直接",
+      "py": "zhíjiē",
+      "g": "directly"
+    },
+    {
+      "t": "证明",
+      "py": "zhèngmíng",
+      "g": "prove"
+    },
+    {
+      "t": "结论",
+      "py": "jiélùn",
+      "g": "conclusion"
+    },
+    {
+      "t": "正确"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "有时候"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "不熟悉"
+    },
+    {
+      "t": "资料",
+      "py": "zīliào",
+      "g": "materials/information"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "或者",
+      "py": "huòzhě",
+      "g": "or"
+    },
+    {
+      "t": "没有",
+      "py": "méiyǒu",
+      "g": "without"
+    },
+    {
+      "t": "时间",
+      "py": "shíjiān",
+      "g": "time"
+    },
+    {
+      "t": "准备"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这时"
+    },
+    {
+      "t": "赢得",
+      "py": "yíngdé",
+      "g": "won"
+    },
+    {
+      "t": "讨论",
+      "py": "tǎolùn",
+      "g": "discussion"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "maybe"
+    },
+    {
+      "t": "只是",
+      "py": "zhǐshì",
+      "g": "merely"
+    },
+    {
+      "t": "占了"
+    },
+    {
+      "t": "条件",
+      "py": "tiáojiàn",
+      "g": "conditions"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "便宜"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "反过来"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "一个人",
+      "py": "yīgè rén",
+      "g": "a person"
+    },
+    {
+      "t": "说话"
+    },
+    {
+      "t": "紧张",
+      "py": "jǐngzhāng",
+      "g": "nerves"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他的",
+      "py": "tāde",
+      "g": "his"
+    },
+    {
+      "t": "观点",
+      "py": "guāndiǎn",
+      "g": "viewpoint"
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "不一定"
+    },
+    {
+      "t": "错",
+      "py": "cuò",
+      "g": "mistake"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "小雨",
+      "py": "Xiǎo Yǔ",
+      "g": "Xiao Yu"
+    },
+    {
+      "t": "问"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那",
+      "py": "nà",
+      "g": "then"
+    },
+    {
+      "t": "怎么",
+      "py": "zěnme",
+      "g": "however"
+    },
+    {
+      "t": "知道",
+      "py": "zhīdào",
+      "g": "know"
+    },
+    {
+      "t": "自己",
+      "py": "zìjǐ",
+      "g": "oneself"
+    },
+    {
+      "t": "有没有",
+      "py": "yǒu méi yǒu",
+      "g": "whether or not there is"
+    },
+    {
+      "t": "偏见",
+      "py": "piānjiàn",
+      "g": "bias/prejudice"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "阿哲",
+      "py": "Ā Zhé",
+      "g": "A-Zhe"
+    },
+    {
+      "t": "建议",
+      "py": "jiànyì",
+      "g": "recommend"
+    },
+    {
+      "t": "她",
+      "py": "tā",
+      "g": "she"
+    },
+    {
+      "t": "先",
+      "py": "xiān",
+      "g": "first"
+    },
+    {
+      "t": "把",
+      "py": "bǎ",
+      "g": "(object)"
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "最强"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "理由"
+    },
+    {
+      "t": "重新",
+      "py": "chóngxīn",
+      "g": "anew"
+    },
+    {
+      "t": "说",
+      "py": "shuō",
+      "g": "said"
+    },
+    {
+      "t": "一遍",
+      "py": "yī biàn",
+      "g": "once"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果",
+      "py": "rúguǒ",
+      "g": "if"
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "认为",
+      "py": "rènwéi",
+      "g": "believe"
+    },
+    {
+      "t": "她",
+      "py": "tā",
+      "g": "she"
+    },
+    {
+      "t": "说得"
+    },
+    {
+      "t": "公平",
+      "py": "gōngpíng",
+      "g": "fair"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再",
+      "py": "zài",
+      "g": "then"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "双方"
+    },
+    {
+      "t": "使用",
+      "py": "shǐyòng",
+      "g": "use"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "事实",
+      "py": "shìshí",
+      "g": "fact"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "如果",
+      "py": "rúguǒ",
+      "g": "if"
+    },
+    {
+      "t": "我",
+      "py": "wǒ",
+      "g": "I"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "有",
+      "py": "yǒu",
+      "g": "have"
+    },
+    {
+      "t": "一部分",
+      "py": "yī bùfen",
+      "g": "a part"
+    },
+    {
+      "t": "道理",
+      "py": "dàolǐ",
+      "g": "reason"
+    },
+    {
+      "t": "呢",
+      "py": "ne",
+      "g": "(particle)"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那就"
+    },
+    {
+      "t": "让步",
+      "py": "ràngbù",
+      "g": "concession"
+    },
+    {
+      "t": "一部分",
+      "py": "yī bùfen",
+      "g": "a part"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "改变",
+      "py": "gǎibiàn",
+      "g": "change"
+    },
+    {
+      "t": "立场",
+      "py": "lìchǎng",
+      "g": "position"
+    },
+    {
+      "t": "不等于",
+      "py": "bù děngyú",
+      "g": "doesn't mean/not the same as"
+    },
+    {
+      "t": "失败",
+      "py": "shībài",
+      "g": "failure"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "固执",
+      "py": "gùzhí",
+      "g": "stubborn"
+    },
+    {
+      "t": "地"
+    },
+    {
+      "t": "保护",
+      "py": "bǎohù",
+      "g": "protect"
+    },
+    {
+      "t": "面子"
+    },
+    {
+      "t": "才",
+      "py": "cái",
+      "g": "only then"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "人",
+      "py": "rén",
+      "g": "person"
+    },
+    {
+      "t": "离"
+    },
+    {
+      "t": "真相",
+      "py": "zhēnxiàng",
+      "g": "truth"
+    },
+    {
+      "t": "更远"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "小雨",
+      "py": "Xiǎo Yǔ",
+      "g": "Xiao Yu"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "第二天"
+    },
+    {
+      "t": "继续",
+      "py": "jìxù",
+      "g": "continue"
+    },
+    {
+      "t": "讨论",
+      "py": "tǎolùn",
+      "g": "discussion"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但",
+      "py": "dàn",
+      "g": "but"
+    },
+    {
+      "t": "先",
+      "py": "xiān",
+      "g": "first"
+    },
+    {
+      "t": "问"
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "昨天",
+      "py": "zuótiān",
+      "g": "yesterday's"
+    },
+    {
+      "t": "为什么",
+      "py": "wèishéme",
+      "g": "why"
+    },
+    {
+      "t": "停下",
+      "py": "tíng xià",
+      "g": "stopped"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "stretch_words": [
+    "反驳",
+    "偏见",
+    "让步"
+  ],
+  "review_words": [
+    "立场",
+    "证据",
+    "固执"
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  },
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "阿哲认为说话更清楚就一定代表结论正确。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "阿哲建议小雨先做什么？",
+      "options": [
+        "重说对方最强的理由",
+        "收集更多相同的观点",
+        "拒绝承认任何的让步",
+        "结束所有相关的讨论"
+      ],
+      "answer_index": 0
+    },
+    {
+      "type": "multiple_choice",
+      "q": "文章对让步的看法是什么？",
+      "options": [
+        "让步总会失去自己的立场",
+        "让步一部分不等于失败",
+        "让步说明原来的证据全错",
+        "让步只适合正式的比赛"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "week": 9,
+  "articles": [
+    {
+      "id": "w9d1",
+      "day": 1,
+      "type": "dialogue",
+      "topic": "philosophy",
+      "title": "赢了争论，就代表自己是对的吗？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w9d2",
+      "day": 2,
+      "type": "article",
+      "topic": "finance",
+      "title": "复利不是魔法，时间才是关键",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w9d3",
+      "day": 3,
+      "type": "article",
+      "topic": "geopolitics",
+      "title": "一条航道堵住，为什么世界都会感到影响？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w9d4",
+      "day": 4,
+      "type": "article",
+      "topic": "astrophysics",
+      "title": "看不见的波，怎样告诉我们黑洞相撞？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w9d5",
+      "day": 5,
+      "type": "dialogue",
+      "topic": "compliance",
+      "title": "新功能上线前，合规团队为什么总是先问问题？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w9d6",
+      "day": 6,
+      "type": "story",
+      "topic": "fighter/martial-artist",
+      "title": "《逆风拳馆》第三章：没有说完的真相",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w9d7",
+      "day": 7,
+      "type": "review",
+      "title": "复习"
+    }
+  ]
+}

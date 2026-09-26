@@ -1,0 +1,944 @@
+{
+  "id": "w9d4",
+  "week": 9,
+  "day": 4,
+  "type": "article",
+  "topic": "astrophysics",
+  "register": "formal",
+  "target_level": "HSK5",
+  "title": "看不见的波，怎样告诉我们黑洞相撞？",
+  "tokens": [
+    {
+      "t": "两个",
+      "py": "liǎnggè",
+      "g": "two"
+    },
+    {
+      "t": "黑洞",
+      "py": "hēidòng",
+      "g": "black hole"
+    },
+    {
+      "t": "围着"
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "运动",
+      "py": "yùndòng",
+      "g": "motion"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "它们",
+      "py": "tāmen",
+      "g": "they"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "轨道",
+      "py": "guǐdào",
+      "g": "orbit"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "越来越",
+      "py": "yuèlái yuè",
+      "g": "more and more"
+    },
+    {
+      "t": "小"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "速度",
+      "py": "sùdù",
+      "g": "speed"
+    },
+    {
+      "t": "越来越",
+      "py": "yuèlái yuè",
+      "g": "more and more"
+    },
+    {
+      "t": "快"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "最后",
+      "py": "zuìhòu",
+      "g": "at the end"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "两个",
+      "py": "liǎnggè",
+      "g": "two"
+    },
+    {
+      "t": "黑洞",
+      "py": "hēidòng",
+      "g": "black hole"
+    },
+    {
+      "t": "发生",
+      "py": "fāshēng",
+      "g": "undergo"
+    },
+    {
+      "t": "碰撞",
+      "py": "pèngzhuàng",
+      "g": "collision"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "合成"
+    },
+    {
+      "t": "一个",
+      "py": "yīgè",
+      "g": "a"
+    },
+    {
+      "t": "更大的"
+    },
+    {
+      "t": "黑洞",
+      "py": "hēidòng",
+      "g": "black hole"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这个",
+      "py": "zhège",
+      "g": "well"
+    },
+    {
+      "t": "过程"
+    },
+    {
+      "t": "不会",
+      "py": "bú huì",
+      "g": "will not"
+    },
+    {
+      "t": "发出",
+      "py": "fāchū",
+      "g": "emitted"
+    },
+    {
+      "t": "普通",
+      "py": "pǔtōng",
+      "g": "ordinary"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "光",
+      "py": "guāng",
+      "g": "light"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "但是"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "碰撞",
+      "py": "pèngzhuàng",
+      "g": "collision"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "周围",
+      "py": "zhōuwéi",
+      "g": "surrounding"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "时空",
+      "py": "shíkōng",
+      "g": "spacetime"
+    },
+    {
+      "t": "产生",
+      "py": "chǎnshēng",
+      "g": "produce"
+    },
+    {
+      "t": "很小"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这种",
+      "py": "zhèzhǒng",
+      "g": "this kind of"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "像",
+      "py": "xiàng",
+      "g": "similar"
+    },
+    {
+      "t": "水面"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "波"
+    },
+    {
+      "t": "一样",
+      "py": "yīyàng",
+      "g": "same"
+    },
+    {
+      "t": "向外",
+      "py": "xiàng wài",
+      "g": "outward"
+    },
+    {
+      "t": "传播",
+      "py": "chuánbō",
+      "g": "propagates"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "科学家",
+      "py": "kēxuéjiā",
+      "g": "scientists"
+    },
+    {
+      "t": "把",
+      "py": "bǎ",
+      "g": "(object)"
+    },
+    {
+      "t": "它",
+      "py": "tā",
+      "g": "they"
+    },
+    {
+      "t": "叫作",
+      "py": "jiàozuò",
+      "g": "called"
+    },
+    {
+      "t": "引力波",
+      "py": "yǐnlìbō",
+      "g": "gravitational wave"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "它",
+      "py": "tā",
+      "g": "they"
+    },
+    {
+      "t": "经过",
+      "py": "jīngguò",
+      "g": "pass through"
+    },
+    {
+      "t": "地球",
+      "py": "dìqiú",
+      "g": "Earth"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "影响",
+      "py": "yǐngxiǎng",
+      "g": "impact"
+    },
+    {
+      "t": "比",
+      "py": "bǐ",
+      "g": "more than"
+    },
+    {
+      "t": "一个",
+      "py": "yīgè",
+      "g": "a"
+    },
+    {
+      "t": "原子",
+      "py": "yuánzǐ",
+      "g": "atoms"
+    },
+    {
+      "t": "还",
+      "py": "hái",
+      "g": "also"
+    },
+    {
+      "t": "小"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "为了",
+      "py": "wèile",
+      "g": "in order to"
+    },
+    {
+      "t": "找到",
+      "py": "zhǎodào",
+      "g": "find"
+    },
+    {
+      "t": "这样",
+      "py": "zhèyàng",
+      "g": "do this"
+    },
+    {
+      "t": "微弱",
+      "py": "wēiruò",
+      "g": "faint/weak"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "信号",
+      "py": "xìnhào",
+      "g": "signal"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "探测器",
+      "py": "tàncèqì",
+      "g": "detector"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "比较",
+      "py": "bǐjiào",
+      "g": "relatively"
+    },
+    {
+      "t": "两条",
+      "py": "liǎng tiáo",
+      "g": "two"
+    },
+    {
+      "t": "很长",
+      "py": "hěn cháng",
+      "g": "very long"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "通道",
+      "py": "tōngdào",
+      "g": "passage"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果",
+      "py": "rúguǒ",
+      "g": "if"
+    },
+    {
+      "t": "两边"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "距离",
+      "py": "jùlí",
+      "g": "distance"
+    },
+    {
+      "t": "出现",
+      "py": "chūxiàn",
+      "g": "appeared"
+    },
+    {
+      "t": "特定"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "而且"
+    },
+    {
+      "t": "不同",
+      "py": "bùtóng",
+      "g": "different"
+    },
+    {
+      "t": "地点"
+    },
+    {
+      "t": "同时",
+      "py": "tóngshí",
+      "g": "at the same time"
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "recording"
+    },
+    {
+      "t": "到",
+      "py": "dào",
+      "g": "to"
+    },
+    {
+      "t": "相近",
+      "py": "xiāngjìn",
+      "g": "similar"
+    },
+    {
+      "t": "信号",
+      "py": "xìnhào",
+      "g": "signal"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "科学家",
+      "py": "kēxuéjiā",
+      "g": "scientists"
+    },
+    {
+      "t": "才",
+      "py": "cái",
+      "g": "only then"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "认真"
+    },
+    {
+      "t": "分析",
+      "py": "fēnxī",
+      "g": "analysis"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "信号",
+      "py": "xìnhào",
+      "g": "signal"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "形状",
+      "py": "xíngzhuàng",
+      "g": "shape"
+    },
+    {
+      "t": "能",
+      "py": "néng",
+      "g": "can"
+    },
+    {
+      "t": "告诉"
+    },
+    {
+      "t": "人们"
+    },
+    {
+      "t": "黑洞",
+      "py": "hēidòng",
+      "g": "black hole"
+    },
+    {
+      "t": "有多重"
+    },
+    {
+      "t": "、",
+      "punct": true
+    },
+    {
+      "t": "距离",
+      "py": "jùlí",
+      "g": "distance"
+    },
+    {
+      "t": "多远"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "以及",
+      "py": "yǐjí",
+      "g": "as well as"
+    },
+    {
+      "t": "碰撞",
+      "py": "pèngzhuàng",
+      "g": "collision"
+    },
+    {
+      "t": "前"
+    },
+    {
+      "t": "运动",
+      "py": "yùndòng",
+      "g": "motion"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "速度",
+      "py": "sùdù",
+      "g": "speed"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "不同",
+      "py": "bùtóng",
+      "g": "different"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "黑洞",
+      "py": "hēidòng",
+      "g": "black hole"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "留下"
+    },
+    {
+      "t": "不同",
+      "py": "bùtóng",
+      "g": "different"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就像"
+    },
+    {
+      "t": "声音",
+      "py": "shēngyīn",
+      "g": "voice"
+    },
+    {
+      "t": "能",
+      "py": "néng",
+      "g": "can"
+    },
+    {
+      "t": "帮助",
+      "py": "bāngzhù",
+      "g": "helps"
+    },
+    {
+      "t": "我们",
+      "py": "wǒmen",
+      "g": "our"
+    },
+    {
+      "t": "分清"
+    },
+    {
+      "t": "不同",
+      "py": "bùtóng",
+      "g": "different"
+    },
+    {
+      "t": "乐器"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "过去",
+      "py": "guòqù",
+      "g": "go over"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "人类",
+      "py": "rénlèi",
+      "g": "humanity's"
+    },
+    {
+      "t": "主要",
+      "py": "zhǔyào",
+      "g": "mainly"
+    },
+    {
+      "t": "靠",
+      "py": "kào",
+      "g": "by"
+    },
+    {
+      "t": "光",
+      "py": "guāng",
+      "g": "light"
+    },
+    {
+      "t": "观察",
+      "py": "guānchá",
+      "g": "observe"
+    },
+    {
+      "t": "宇宙",
+      "py": "yǔzhòu",
+      "g": "universe"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "引力波",
+      "py": "yǐnlìbō",
+      "g": "gravitational wave"
+    },
+    {
+      "t": "提供",
+      "py": "tígōng",
+      "g": "provide"
+    },
+    {
+      "t": "了",
+      "py": "le",
+      "g": "(aspect)"
+    },
+    {
+      "t": "另一种"
+    },
+    {
+      "t": "方法",
+      "py": "fāngfǎ",
+      "g": "method"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "那些",
+      "py": "nàxiē",
+      "g": "those"
+    },
+    {
+      "t": "不发光"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "天体",
+      "py": "tiāntǐ",
+      "g": "celestial body"
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "能",
+      "py": "néng",
+      "g": "can"
+    },
+    {
+      "t": "被",
+      "py": "bèi",
+      "g": "(passive)"
+    },
+    {
+      "t": "研究"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我们",
+      "py": "wǒmen",
+      "g": "our"
+    },
+    {
+      "t": "看不见",
+      "py": "kànbujiàn",
+      "g": "invisible"
+    },
+    {
+      "t": "波"
+    },
+    {
+      "t": "本身",
+      "py": "běnshēn",
+      "g": "itself"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "能",
+      "py": "néng",
+      "g": "can"
+    },
+    {
+      "t": "从",
+      "py": "cóng",
+      "g": "from"
+    },
+    {
+      "t": "信号",
+      "py": "xìnhào",
+      "g": "signal"
+    },
+    {
+      "t": "了解"
+    },
+    {
+      "t": "遥远",
+      "py": "yáoyuǎn",
+      "g": "distant"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "碰撞",
+      "py": "pèngzhuàng",
+      "g": "collision"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "stretch_words": [
+    "引力波",
+    "碰撞",
+    "时空"
+  ],
+  "review_words": [
+    "轨道",
+    "信号",
+    "宇宙"
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  },
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "两个黑洞碰撞时会发出普通的光。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "探测器为什么比较两条长通道？",
+      "options": [
+        "计算恒星发出的温度",
+        "观察行星经过的周期",
+        "判断黑洞有没有发光",
+        "寻找极小的距离变化"
+      ],
+      "answer_index": 3
+    },
+    {
+      "type": "multiple_choice",
+      "q": "引力波信号能提供什么信息？",
+      "options": [
+        "每颗恒星表面的颜色",
+        "所有行星准确的位置",
+        "黑洞重量和碰撞距离",
+        "宇宙未来变化的答案"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

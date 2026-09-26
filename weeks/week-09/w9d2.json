@@ -1,0 +1,890 @@
+{
+  "id": "w9d2",
+  "week": 9,
+  "day": 2,
+  "type": "article",
+  "topic": "finance",
+  "register": "formal",
+  "target_level": "HSK5",
+  "title": "复利不是魔法，时间才是关键",
+  "tokens": [
+    {
+      "t": "很多人",
+      "py": "hěnduōrén",
+      "g": "many people"
+    },
+    {
+      "t": "第一次",
+      "py": "dì yī cì",
+      "g": "for the first time"
+    },
+    {
+      "t": "听到",
+      "py": "tīngdào",
+      "g": "hearing"
+    },
+    {
+      "t": "复利",
+      "py": "fùlì",
+      "g": "compound interest"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "把",
+      "py": "bǎ",
+      "g": "(object)"
+    },
+    {
+      "t": "它",
+      "py": "tā",
+      "g": "they"
+    },
+    {
+      "t": "想成"
+    },
+    {
+      "t": "一种",
+      "py": "yīzhǒng",
+      "g": "a form of"
+    },
+    {
+      "t": "很快"
+    },
+    {
+      "t": "赚钱"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "方法",
+      "py": "fāngfǎ",
+      "g": "method"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "其实",
+      "py": "qíshí",
+      "g": "actually"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "复利",
+      "py": "fùlì",
+      "g": "compound interest"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "意思",
+      "py": "yìsi",
+      "g": "meaning"
+    },
+    {
+      "t": "很",
+      "py": "hěn",
+      "g": "very"
+    },
+    {
+      "t": "简单",
+      "py": "jiǎndān",
+      "g": "simple"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "存款",
+      "py": "cúnkuǎn",
+      "g": "savings"
+    },
+    {
+      "t": "得到",
+      "py": "dédào",
+      "g": "receives"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "利息",
+      "py": "lìxī",
+      "g": "interest"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "以后"
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "可以",
+      "py": "kěyǐ",
+      "g": "can"
+    },
+    {
+      "t": "继续",
+      "py": "jìxù",
+      "g": "continue"
+    },
+    {
+      "t": "产生",
+      "py": "chǎnshēng",
+      "g": "produce"
+    },
+    {
+      "t": "利息",
+      "py": "lìxī",
+      "g": "interest"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "假设",
+      "py": "jiǎshè",
+      "g": "assumption"
+    },
+    {
+      "t": "一个人",
+      "py": "yīgè rén",
+      "g": "a person"
+    },
+    {
+      "t": "放入"
+    },
+    {
+      "t": "一万元"
+    },
+    {
+      "t": "本金",
+      "py": "běnjīn",
+      "g": "principal"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "每年"
+    },
+    {
+      "t": "得到",
+      "py": "dédào",
+      "g": "receives"
+    },
+    {
+      "t": "同样"
+    },
+    {
+      "t": "比例"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "回报",
+      "py": "huíbào",
+      "g": "return"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "第一年"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "不大"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "第二年"
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "不会",
+      "py": "bú huì",
+      "g": "will not"
+    },
+    {
+      "t": "突然",
+      "py": "tūrán",
+      "g": "suddenly"
+    },
+    {
+      "t": "变多"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "真正",
+      "py": "zhēnzhèng",
+      "g": "actually"
+    },
+    {
+      "t": "明显",
+      "py": "míngxiǎn",
+      "g": "clearly"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "差别",
+      "py": "chābié",
+      "g": "difference"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "往往",
+      "py": "wǎngwǎng",
+      "g": "often"
+    },
+    {
+      "t": "要",
+      "py": "yào",
+      "g": "going to"
+    },
+    {
+      "t": "在",
+      "py": "zài",
+      "g": "(in progress)"
+    },
+    {
+      "t": "很多年"
+    },
+    {
+      "t": "以后"
+    },
+    {
+      "t": "才",
+      "py": "cái",
+      "g": "only then"
+    },
+    {
+      "t": "出现",
+      "py": "chūxiàn",
+      "g": "appeared"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "因此",
+      "py": "yīncǐ",
+      "g": "therefore"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "复利",
+      "py": "fùlì",
+      "g": "compound interest"
+    },
+    {
+      "t": "最",
+      "py": "zuì",
+      "g": "most"
+    },
+    {
+      "t": "需要",
+      "py": "xūyào",
+      "g": "requiring"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "不是",
+      "py": "bùshì",
+      "g": "not"
+    },
+    {
+      "t": "聪明",
+      "py": "cōngming",
+      "g": "wisdom"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "预测",
+      "py": "yùcè",
+      "g": "predict"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "而是",
+      "py": "érshì",
+      "g": "but rather"
+    },
+    {
+      "t": "时间",
+      "py": "shíjiān",
+      "g": "time"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果",
+      "py": "rúguǒ",
+      "g": "if"
+    },
+    {
+      "t": "为了",
+      "py": "wèile",
+      "g": "in order to"
+    },
+    {
+      "t": "短期",
+      "py": "duǎnqī",
+      "g": "short term"
+    },
+    {
+      "t": "消费",
+      "py": "xiāofèi",
+      "g": "consumer"
+    },
+    {
+      "t": "常常",
+      "py": "chángcháng",
+      "g": "often"
+    },
+    {
+      "t": "取出",
+      "py": "qǔchū",
+      "g": "took out"
+    },
+    {
+      "t": "存款",
+      "py": "cúnkuǎn",
+      "g": "savings"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "或者",
+      "py": "huòzhě",
+      "g": "or"
+    },
+    {
+      "t": "因为",
+      "py": "yīnwèi",
+      "g": "because"
+    },
+    {
+      "t": "市场",
+      "py": "shìchǎng",
+      "g": "market"
+    },
+    {
+      "t": "波动",
+      "py": "bōdòng",
+      "g": "fluctuation"
+    },
+    {
+      "t": "就",
+      "py": "jiù",
+      "g": "immediately"
+    },
+    {
+      "t": "立刻",
+      "py": "lìkè",
+      "g": "immediately"
+    },
+    {
+      "t": "改变",
+      "py": "gǎibiàn",
+      "g": "change"
+    },
+    {
+      "t": "计划"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "时间",
+      "py": "shíjiān",
+      "g": "time"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "作用"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "被",
+      "py": "bèi",
+      "g": "(passive)"
+    },
+    {
+      "t": "打断"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "不过",
+      "py": "bùguò",
+      "g": "but"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "长期",
+      "py": "chángqī",
+      "g": "long term"
+    },
+    {
+      "t": "投资",
+      "py": "tóuzī",
+      "g": "investment"
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "有",
+      "py": "yǒu",
+      "g": "have"
+    },
+    {
+      "t": "风险",
+      "py": "fēngxiǎn",
+      "g": "risk"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "回报",
+      "py": "huíbào",
+      "g": "return"
+    },
+    {
+      "t": "从来"
+    },
+    {
+      "t": "不是",
+      "py": "bùshì",
+      "g": "not"
+    },
+    {
+      "t": "保证",
+      "py": "bǎozhèng",
+      "g": "guarantee"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "一个人",
+      "py": "yīgè rén",
+      "g": "a person"
+    },
+    {
+      "t": "应该",
+      "py": "yīnggāi",
+      "g": "probably"
+    },
+    {
+      "t": "先",
+      "py": "xiān",
+      "g": "first"
+    },
+    {
+      "t": "留下"
+    },
+    {
+      "t": "应急"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "钱",
+      "py": "qián",
+      "g": "money"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "做好"
+    },
+    {
+      "t": "日常",
+      "py": "rìcháng",
+      "g": "everyday/daily"
+    },
+    {
+      "t": "预算",
+      "py": "yùsuàn",
+      "g": "budget"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再",
+      "py": "zài",
+      "g": "then"
+    },
+    {
+      "t": "根据",
+      "py": "gēnjù",
+      "g": "according to"
+    },
+    {
+      "t": "收入",
+      "py": "shōurù",
+      "g": "revenue"
+    },
+    {
+      "t": "和",
+      "py": "hé",
+      "g": "and"
+    },
+    {
+      "t": "目标",
+      "py": "mùbiāo",
+      "g": "goal"
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjusted"
+    },
+    {
+      "t": "投入"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "生活",
+      "py": "shēnghuó",
+      "g": "way of life"
+    },
+    {
+      "t": "保留",
+      "py": "bǎoliú",
+      "g": "retain"
+    },
+    {
+      "t": "余地",
+      "py": "yúdì",
+      "g": "room/margin"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "复利",
+      "py": "fùlì",
+      "g": "compound interest"
+    },
+    {
+      "t": "不是",
+      "py": "bùshì",
+      "g": "not"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "人",
+      "py": "rén",
+      "g": "person"
+    },
+    {
+      "t": "忘记"
+    },
+    {
+      "t": "风险",
+      "py": "fēngxiǎn",
+      "g": "risk"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "魔法"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "它",
+      "py": "tā",
+      "g": "they"
+    },
+    {
+      "t": "只是",
+      "py": "zhǐshì",
+      "g": "merely"
+    },
+    {
+      "t": "提醒"
+    },
+    {
+      "t": "我们",
+      "py": "wǒmen",
+      "g": "our"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "小额"
+    },
+    {
+      "t": "而",
+      "py": "ér",
+      "g": "but rather"
+    },
+    {
+      "t": "稳定",
+      "py": "wěndìng",
+      "g": "stability"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "行动"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "如果",
+      "py": "rúguǒ",
+      "g": "if"
+    },
+    {
+      "t": "能够",
+      "py": "nénggòu",
+      "g": "can"
+    },
+    {
+      "t": "坚持"
+    },
+    {
+      "t": "很久",
+      "py": "hěn jiǔ",
+      "g": "a long time"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "结果",
+      "py": "jiéguǒ",
+      "g": "outcome"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "maybe"
+    },
+    {
+      "t": "比",
+      "py": "bǐ",
+      "g": "more than"
+    },
+    {
+      "t": "一次",
+      "py": "yīcì",
+      "g": "one"
+    },
+    {
+      "t": "很大的"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "更",
+      "py": "gèng",
+      "g": "even more"
+    },
+    {
+      "t": "重要",
+      "py": "zhòngyào",
+      "g": "important"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "stretch_words": [
+    "复利",
+    "本金",
+    "波动"
+  ],
+  "review_words": [
+    "预算",
+    "调整",
+    "余地"
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  },
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "文章说复利能保证每个人快速获得回报。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "复利明显的差别通常何时出现？",
+      "options": [
+        "刚放入本金的当天",
+        "第一次调整预算以后",
+        "坚持很多年以后",
+        "市场停止波动以后"
+      ],
+      "answer_index": 2
+    },
+    {
+      "type": "multiple_choice",
+      "q": "投资以前应该先做什么？",
+      "options": [
+        "借钱增加最初的本金",
+        "预测每次市场的变化",
+        "取消全部日常的消费",
+        "留下应急的钱并做预算"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

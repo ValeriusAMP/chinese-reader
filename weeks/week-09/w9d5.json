@@ -1,0 +1,1059 @@
+{
+  "id": "w9d5",
+  "week": 9,
+  "day": 5,
+  "type": "dialogue",
+  "topic": "compliance",
+  "register": "professional",
+  "target_level": "HSK5",
+  "title": "新功能上线前，合规团队为什么总是先问问题？",
+  "tokens": [
+    {
+      "t": "一家"
+    },
+    {
+      "t": "来自",
+      "py": "láizì",
+      "g": "from"
+    },
+    {
+      "t": "中国",
+      "py": "Zhōngguó",
+      "g": "China"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "大型",
+      "py": "dàxíng",
+      "g": "large-scale"
+    },
+    {
+      "t": "网络",
+      "py": "wǎngluò",
+      "g": "network"
+    },
+    {
+      "t": "平台",
+      "py": "píngtái",
+      "g": "platform"
+    },
+    {
+      "t": "在",
+      "py": "zài",
+      "g": "(in progress)"
+    },
+    {
+      "t": "欧洲",
+      "py": "Ōuzhōu",
+      "g": "Europe"
+    },
+    {
+      "t": "运营",
+      "py": "yùnyíng",
+      "g": "operate"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "并",
+      "py": "bìng",
+      "g": "and"
+    },
+    {
+      "t": "被",
+      "py": "bèi",
+      "g": "(passive)"
+    },
+    {
+      "t": "欧盟",
+      "py": "Ōuméng",
+      "g": "European Union"
+    },
+    {
+      "t": "认定",
+      "py": "rèndìng",
+      "g": "designate/determine"
+    },
+    {
+      "t": "为",
+      "py": "wèi",
+      "g": "for"
+    },
+    {
+      "t": "超大型在线平台",
+      "py": "chāodàxíng zàixiàn píngtái",
+      "g": "very large online platform (VLOP)"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "中国",
+      "py": "Zhōngguó",
+      "g": "China"
+    },
+    {
+      "t": "产品",
+      "py": "chǎnpǐn",
+      "g": "product"
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "准备"
+    },
+    {
+      "t": "推出"
+    },
+    {
+      "t": "新",
+      "py": "xīn",
+      "g": "new"
+    },
+    {
+      "t": "推荐",
+      "py": "tuījiàn",
+      "g": "recommend"
+    },
+    {
+      "t": "功能",
+      "py": "gōngnéng",
+      "g": "feature/function"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "欧洲",
+      "py": "Ōuzhōu",
+      "g": "Europe"
+    },
+    {
+      "t": "合规",
+      "py": "hégé",
+      "g": "compliance/compliant"
+    },
+    {
+      "t": "经理"
+    },
+    {
+      "t": "李敏"
+    },
+    {
+      "t": "请"
+    },
+    {
+      "t": "他们",
+      "py": "tāmen",
+      "g": "they"
+    },
+    {
+      "t": "在",
+      "py": "zài",
+      "g": "(in progress)"
+    },
+    {
+      "t": "上线",
+      "py": "shàngxiàn",
+      "g": "launch/go live"
+    },
+    {
+      "t": "前"
+    },
+    {
+      "t": "开个"
+    },
+    {
+      "t": "短会"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "产品",
+      "py": "chǎnpǐn",
+      "g": "product"
+    },
+    {
+      "t": "经理"
+    },
+    {
+      "t": "问"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "功能",
+      "py": "gōngnéng",
+      "g": "feature/function"
+    },
+    {
+      "t": "还",
+      "py": "hái",
+      "g": "also"
+    },
+    {
+      "t": "没有",
+      "py": "méiyǒu",
+      "g": "without"
+    },
+    {
+      "t": "完成",
+      "py": "wánchéng",
+      "g": "complete"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "现在",
+      "py": "xiànzài",
+      "g": "now"
+    },
+    {
+      "t": "谈"
+    },
+    {
+      "t": "合规",
+      "py": "hégé",
+      "g": "compliance/compliant"
+    },
+    {
+      "t": "会不会"
+    },
+    {
+      "t": "太早"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "李敏"
+    },
+    {
+      "t": "回答"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "我",
+      "py": "wǒ",
+      "g": "I"
+    },
+    {
+      "t": "不是",
+      "py": "bùshì",
+      "g": "not"
+    },
+    {
+      "t": "要求",
+      "py": "yāoqiú",
+      "g": "requirements"
+    },
+    {
+      "t": "大家"
+    },
+    {
+      "t": "给出"
+    },
+    {
+      "t": "答案",
+      "py": "dá'àn",
+      "g": "answer"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我们",
+      "py": "wǒmen",
+      "g": "our"
+    },
+    {
+      "t": "先",
+      "py": "xiān",
+      "g": "first"
+    },
+    {
+      "t": "了解"
+    },
+    {
+      "t": "功能",
+      "py": "gōngnéng",
+      "g": "feature/function"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "目的"
+    },
+    {
+      "t": "、",
+      "punct": true
+    },
+    {
+      "t": "面向"
+    },
+    {
+      "t": "哪些",
+      "py": "nǎxiē",
+      "g": "which ones"
+    },
+    {
+      "t": "用户",
+      "py": "yònghù",
+      "g": "user"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "和",
+      "py": "hé",
+      "g": "and"
+    },
+    {
+      "t": "推荐",
+      "py": "tuījiàn",
+      "g": "recommend"
+    },
+    {
+      "t": "方法",
+      "py": "fāngfǎ",
+      "g": "method"
+    },
+    {
+      "t": "有",
+      "py": "yǒu",
+      "g": "have"
+    },
+    {
+      "t": "什么",
+      "py": "shénme",
+      "g": "what"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "她",
+      "py": "tā",
+      "g": "she"
+    },
+    {
+      "t": "解释",
+      "py": "jiěshì",
+      "g": "explain"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "这类",
+      "py": "zhè lèi",
+      "g": "this type of"
+    },
+    {
+      "t": "平台",
+      "py": "píngtái",
+      "g": "platform"
+    },
+    {
+      "t": "推出"
+    },
+    {
+      "t": "重要",
+      "py": "zhòngyào",
+      "g": "important"
+    },
+    {
+      "t": "功能",
+      "py": "gōngnéng",
+      "g": "feature/function"
+    },
+    {
+      "t": "前"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "常要"
+    },
+    {
+      "t": "先",
+      "py": "xiān",
+      "g": "first"
+    },
+    {
+      "t": "做",
+      "py": "zuò",
+      "g": "doing"
+    },
+    {
+      "t": "风险评估",
+      "py": "fēngxiǎn pínggū",
+      "g": "risk assessment"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "要",
+      "py": "yào",
+      "g": "going to"
+    },
+    {
+      "t": "考虑",
+      "py": "kǎolǜ",
+      "g": "considering"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "它",
+      "py": "tā",
+      "g": "they"
+    },
+    {
+      "t": "会不会"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "未成年人",
+      "py": "wèichéngniánrén",
+      "g": "minor"
+    },
+    {
+      "t": "容易",
+      "py": "róngyì",
+      "g": "tend to"
+    },
+    {
+      "t": "看到",
+      "py": "kàndào",
+      "g": "see"
+    },
+    {
+      "t": "不合适"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "内容",
+      "py": "nèiróng",
+      "g": "content"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "会不会"
+    },
+    {
+      "t": "被",
+      "py": "bèi",
+      "g": "(passive)"
+    },
+    {
+      "t": "人",
+      "py": "rén",
+      "g": "person"
+    },
+    {
+      "t": "滥用",
+      "py": "lànyòng",
+      "g": "misuse"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "用户",
+      "py": "yònghù",
+      "g": "user"
+    },
+    {
+      "t": "是否",
+      "py": "shìfǒu",
+      "g": "whether"
+    },
+    {
+      "t": "清楚"
+    },
+    {
+      "t": "知道",
+      "py": "zhīdào",
+      "g": "know"
+    },
+    {
+      "t": "为什么",
+      "py": "wèishéme",
+      "g": "why"
+    },
+    {
+      "t": "看到",
+      "py": "kàndào",
+      "g": "see"
+    },
+    {
+      "t": "某个"
+    },
+    {
+      "t": "推荐",
+      "py": "tuījiàn",
+      "g": "recommend"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "产品",
+      "py": "chǎnpǐn",
+      "g": "product"
+    },
+    {
+      "t": "经理"
+    },
+    {
+      "t": "担心",
+      "py": "dānxīn",
+      "g": "worry"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "延迟",
+      "py": "yánchí",
+      "g": "delay"
+    },
+    {
+      "t": "上线",
+      "py": "shàngxiàn",
+      "g": "launch/go live"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "李敏"
+    },
+    {
+      "t": "说",
+      "py": "shuō",
+      "g": "said"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "越早"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "问题",
+      "py": "wèntí",
+      "g": "the problem"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjusted"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "成本",
+      "py": "chéngběn",
+      "g": "cost"
+    },
+    {
+      "t": "越低"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "合规",
+      "py": "hégé",
+      "g": "compliance/compliant"
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "不是",
+      "py": "bùshì",
+      "g": "not"
+    },
+    {
+      "t": "只",
+      "py": "zhǐ",
+      "g": "only"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "说",
+      "py": "shuō",
+      "g": "said"
+    },
+    {
+      "t": "不行"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "我们",
+      "py": "wǒmen",
+      "g": "our"
+    },
+    {
+      "t": "可以",
+      "py": "kěyǐ",
+      "g": "can"
+    },
+    {
+      "t": "找到",
+      "py": "zhǎodào",
+      "g": "find"
+    },
+    {
+      "t": "风险",
+      "py": "fēngxiǎn",
+      "g": "risk"
+    },
+    {
+      "t": "更小"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "做法",
+      "py": "zuòfǎ",
+      "g": "approach"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "她",
+      "py": "tā",
+      "g": "she"
+    },
+    {
+      "t": "请"
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "保存"
+    },
+    {
+      "t": "测试",
+      "py": "cèshì",
+      "g": "test"
+    },
+    {
+      "t": "结果",
+      "py": "jiéguǒ",
+      "g": "outcome"
+    },
+    {
+      "t": "和",
+      "py": "hé",
+      "g": "and"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "理由"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "如果",
+      "py": "rúguǒ",
+      "g": "if"
+    },
+    {
+      "t": "欧洲",
+      "py": "Ōuzhōu",
+      "g": "Europe"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "机构",
+      "py": "jīgòu",
+      "g": "institution/firm"
+    },
+    {
+      "t": "以后"
+    },
+    {
+      "t": "提出",
+      "py": "tíchū",
+      "g": "put forward"
+    },
+    {
+      "t": "问题",
+      "py": "wèntí",
+      "g": "the problem"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "就",
+      "py": "jiù",
+      "g": "immediately"
+    },
+    {
+      "t": "能",
+      "py": "néng",
+      "g": "can"
+    },
+    {
+      "t": "用",
+      "py": "yòng",
+      "g": "using"
+    },
+    {
+      "t": "这些",
+      "py": "zhèxiē",
+      "g": "these"
+    },
+    {
+      "t": "证据",
+      "py": "zhèngjù",
+      "g": "evidence"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "shows"
+    },
+    {
+      "t": "当时",
+      "py": "dāngshí",
+      "g": "at that time"
+    },
+    {
+      "t": "怎样",
+      "py": "zěnyàng",
+      "g": "how"
+    },
+    {
+      "t": "判断",
+      "py": "pànduàn",
+      "g": "judge"
+    },
+    {
+      "t": "和",
+      "py": "hé",
+      "g": "and"
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjusted"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "产品",
+      "py": "chǎnpǐn",
+      "g": "product"
+    },
+    {
+      "t": "经理"
+    },
+    {
+      "t": "点头",
+      "py": "diǎntóu",
+      "g": "nodded"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那",
+      "py": "nà",
+      "g": "then"
+    },
+    {
+      "t": "我们",
+      "py": "wǒmen",
+      "g": "our"
+    },
+    {
+      "t": "明天"
+    },
+    {
+      "t": "先",
+      "py": "xiān",
+      "g": "first"
+    },
+    {
+      "t": "用",
+      "py": "yòng",
+      "g": "using"
+    },
+    {
+      "t": "一页"
+    },
+    {
+      "t": "资料",
+      "py": "zīliào",
+      "g": "materials/information"
+    },
+    {
+      "t": "介绍"
+    },
+    {
+      "t": "功能",
+      "py": "gōngnéng",
+      "g": "feature/function"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "你们",
+      "py": "nǐmen",
+      "g": "your"
+    },
+    {
+      "t": "告诉"
+    },
+    {
+      "t": "我们",
+      "py": "wǒmen",
+      "g": "our"
+    },
+    {
+      "t": "最需要"
+    },
+    {
+      "t": "回答"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "三个",
+      "py": "sāngè",
+      "g": "three"
+    },
+    {
+      "t": "问题",
+      "py": "wèntí",
+      "g": "the problem"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    }
+  ],
+  "stretch_words": [
+    "超大型在线平台",
+    "合规",
+    "风险评估"
+  ],
+  "review_words": [
+    "证据",
+    "调整",
+    "机构"
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  },
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "李敏要求产品团队在第一次短会上给出所有答案。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "李敏为什么希望尽早了解新功能？",
+      "options": [
+        "方便更早发现并调整风险",
+        "替产品团队决定上线日期",
+        "马上回答机构所有的问题",
+        "减少产品团队测试的次数"
+      ],
+      "answer_index": 0
+    },
+    {
+      "type": "multiple_choice",
+      "q": "团队为什么要保存测试结果和决定理由？",
+      "options": [
+        "以后可以取消风险评估",
+        "让用户选择公司的经理",
+        "向机构说明当时的判断",
+        "保证新功能一定会成功"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

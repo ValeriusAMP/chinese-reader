@@ -1,0 +1,895 @@
+{
+  "id": "w9d3",
+  "week": 9,
+  "day": 3,
+  "type": "article",
+  "topic": "geopolitics",
+  "register": "formal",
+  "target_level": "HSK5",
+  "title": "一条航道堵住，为什么世界都会感到影响？",
+  "tokens": [
+    {
+      "t": "世界",
+      "py": "shìjiè",
+      "g": "world"
+    },
+    {
+      "t": "上",
+      "py": "shàng",
+      "g": "(aspect)"
+    },
+    {
+      "t": "很多"
+    },
+    {
+      "t": "货物",
+      "py": "huòwù",
+      "g": "goods"
+    },
+    {
+      "t": "依靠",
+      "py": "yīkào",
+      "g": "rely on"
+    },
+    {
+      "t": "海运",
+      "py": "hǎiyùn",
+      "g": "sea freight"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "货船",
+      "py": "huòchuán",
+      "g": "cargo ship"
+    },
+    {
+      "t": "看起来",
+      "py": "kàn qǐlái",
+      "g": "looks"
+    },
+    {
+      "t": "可以",
+      "py": "kěyǐ",
+      "g": "can"
+    },
+    {
+      "t": "在",
+      "py": "zài",
+      "g": "(in progress)"
+    },
+    {
+      "t": "大海"
+    },
+    {
+      "t": "上",
+      "py": "shàng",
+      "g": "(aspect)"
+    },
+    {
+      "t": "自由",
+      "py": "zìyóu",
+      "g": "freely"
+    },
+    {
+      "t": "行驶"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "其实",
+      "py": "qíshí",
+      "g": "actually"
+    },
+    {
+      "t": "常常",
+      "py": "chángcháng",
+      "g": "often"
+    },
+    {
+      "t": "必须",
+      "py": "bìxū",
+      "g": "must"
+    },
+    {
+      "t": "通过",
+      "py": "tōngguò",
+      "g": "through"
+    },
+    {
+      "t": "少数",
+      "py": "shǎoshù",
+      "g": "a minority of"
+    },
+    {
+      "t": "狭窄"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "航道",
+      "py": "hángdào",
+      "g": "shipping lane"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这些",
+      "py": "zhèxiē",
+      "g": "these"
+    },
+    {
+      "t": "地方",
+      "py": "dìfāng",
+      "g": "places"
+    },
+    {
+      "t": "像",
+      "py": "xiàng",
+      "g": "similar"
+    },
+    {
+      "t": "海上",
+      "py": "hǎishàng",
+      "g": "maritime"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "门",
+      "py": "mén",
+      "g": "door"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "连接",
+      "py": "liánjie",
+      "g": "connecting"
+    },
+    {
+      "t": "不同",
+      "py": "bùtóng",
+      "g": "different"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "港口",
+      "py": "gǎngkǒu",
+      "g": "port"
+    },
+    {
+      "t": "和",
+      "py": "hé",
+      "g": "and"
+    },
+    {
+      "t": "市场",
+      "py": "shìchǎng",
+      "g": "market"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "如果",
+      "py": "rúguǒ",
+      "g": "if"
+    },
+    {
+      "t": "一条",
+      "py": "yītiáo",
+      "g": "one"
+    },
+    {
+      "t": "重要",
+      "py": "zhòngyào",
+      "g": "important"
+    },
+    {
+      "t": "航道",
+      "py": "hángdào",
+      "g": "shipping lane"
+    },
+    {
+      "t": "因为",
+      "py": "yīnwèi",
+      "g": "because"
+    },
+    {
+      "t": "事故"
+    },
+    {
+      "t": "或",
+      "py": "huò",
+      "g": "or"
+    },
+    {
+      "t": "冲突",
+      "py": "chōngtū",
+      "g": "conflict"
+    },
+    {
+      "t": "暂时",
+      "py": "zànshí",
+      "g": "temporarily"
+    },
+    {
+      "t": "关闭"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "货船",
+      "py": "huòchuán",
+      "g": "cargo ship"
+    },
+    {
+      "t": "就",
+      "py": "jiù",
+      "g": "immediately"
+    },
+    {
+      "t": "要",
+      "py": "yào",
+      "g": "going to"
+    },
+    {
+      "t": "等待"
+    },
+    {
+      "t": "或",
+      "py": "huò",
+      "g": "or"
+    },
+    {
+      "t": "绕行",
+      "py": "ràoxíng",
+      "g": "take a detour"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "更长"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "路线",
+      "py": "lùxiàn",
+      "g": "route"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "增加",
+      "py": "zēngjiā",
+      "g": "increase"
+    },
+    {
+      "t": "燃料"
+    },
+    {
+      "t": "、",
+      "punct": true
+    },
+    {
+      "t": "时间",
+      "py": "shíjiān",
+      "g": "time"
+    },
+    {
+      "t": "和",
+      "py": "hé",
+      "g": "and"
+    },
+    {
+      "t": "保险",
+      "py": "bǎoxiǎn",
+      "g": "insurance"
+    },
+    {
+      "t": "成本",
+      "py": "chéngběn",
+      "g": "cost"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "货物",
+      "py": "huòwù",
+      "g": "goods"
+    },
+    {
+      "t": "到达",
+      "py": "dàodá",
+      "g": "reaches"
+    },
+    {
+      "t": "商店"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "日期"
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "maybe"
+    },
+    {
+      "t": "延误",
+      "py": "yánwù",
+      "g": "delay"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "影响",
+      "py": "yǐngxiǎng",
+      "g": "impact"
+    },
+    {
+      "t": "不只",
+      "py": "bùzhǐ",
+      "g": "not only"
+    },
+    {
+      "t": "在",
+      "py": "zài",
+      "g": "(in progress)"
+    },
+    {
+      "t": "海上",
+      "py": "hǎishàng",
+      "g": "maritime"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "工厂"
+    },
+    {
+      "t": "如果",
+      "py": "rúguǒ",
+      "g": "if"
+    },
+    {
+      "t": "等不到"
+    },
+    {
+      "t": "一个",
+      "py": "yīgè",
+      "g": "a"
+    },
+    {
+      "t": "小"
+    },
+    {
+      "t": "零件"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "整条"
+    },
+    {
+      "t": "供应链",
+      "py": "gōngyìngliàn",
+      "g": "supply chain"
+    },
+    {
+      "t": "都",
+      "py": "dōu",
+      "g": "all"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "maybe"
+    },
+    {
+      "t": "放慢"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "企业",
+      "py": "qǐyè",
+      "g": "enterprise"
+    },
+    {
+      "t": "为了",
+      "py": "wèile",
+      "g": "in order to"
+    },
+    {
+      "t": "防止",
+      "py": "fángzhǐ",
+      "g": "preventing"
+    },
+    {
+      "t": "再次"
+    },
+    {
+      "t": "中断",
+      "py": "zhōngduàn",
+      "g": "interrupt"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "寻找"
+    },
+    {
+      "t": "新",
+      "py": "xīn",
+      "g": "new"
+    },
+    {
+      "t": "港口",
+      "py": "gǎngkǒu",
+      "g": "port"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "或者",
+      "py": "huòzhě",
+      "g": "or"
+    },
+    {
+      "t": "把",
+      "py": "bǎ",
+      "g": "(object)"
+    },
+    {
+      "t": "货物",
+      "py": "huòwù",
+      "g": "goods"
+    },
+    {
+      "t": "分散",
+      "py": "fēnsàn",
+      "g": "diversify"
+    },
+    {
+      "t": "到",
+      "py": "dào",
+      "g": "to"
+    },
+    {
+      "t": "几条"
+    },
+    {
+      "t": "路线",
+      "py": "lùxiàn",
+      "g": "route"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "航道",
+      "py": "hángdào",
+      "g": "shipping lane"
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "因此",
+      "py": "yīncǐ",
+      "g": "therefore"
+    },
+    {
+      "t": "成为",
+      "py": "chéngwéi",
+      "g": "became"
+    },
+    {
+      "t": "国家",
+      "py": "guójiā",
+      "g": "nations"
+    },
+    {
+      "t": "博弈",
+      "py": "bóyì",
+      "g": "game/rivalry"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "一部分",
+      "py": "yī bùfen",
+      "g": "a part"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "能",
+      "py": "néng",
+      "g": "can"
+    },
+    {
+      "t": "保证",
+      "py": "bǎozhèng",
+      "g": "guarantee"
+    },
+    {
+      "t": "安全"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "能够",
+      "py": "nénggòu",
+      "g": "can"
+    },
+    {
+      "t": "制定",
+      "py": "zhìdìng",
+      "g": "setting"
+    },
+    {
+      "t": "规则",
+      "py": "guīzé",
+      "g": "rules"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "都",
+      "py": "dōu",
+      "g": "all"
+    },
+    {
+      "t": "会",
+      "py": "huì",
+      "g": "will"
+    },
+    {
+      "t": "影响",
+      "py": "yǐngxiǎng",
+      "g": "impact"
+    },
+    {
+      "t": "地区",
+      "py": "dìqū",
+      "g": "region"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "贸易",
+      "py": "màoyì",
+      "g": "trade"
+    },
+    {
+      "t": "格局",
+      "py": "géjú",
+      "g": "pattern/order"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "不过",
+      "py": "bùguò",
+      "g": "but"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "合作",
+      "py": "hézuò",
+      "g": "cooperation"
+    },
+    {
+      "t": "往往",
+      "py": "wǎngwǎng",
+      "g": "often"
+    },
+    {
+      "t": "比",
+      "py": "bǐ",
+      "g": "more than"
+    },
+    {
+      "t": "单独"
+    },
+    {
+      "t": "控制",
+      "py": "kòngzhì",
+      "g": "control"
+    },
+    {
+      "t": "更",
+      "py": "gèng",
+      "g": "even more"
+    },
+    {
+      "t": "可靠"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "一条",
+      "py": "yītiáo",
+      "g": "one"
+    },
+    {
+      "t": "航道",
+      "py": "hángdào",
+      "g": "shipping lane"
+    },
+    {
+      "t": "出现",
+      "py": "chūxiàn",
+      "g": "appeared"
+    },
+    {
+      "t": "问题",
+      "py": "wèntí",
+      "g": "the problem"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "世界",
+      "py": "shìjiè",
+      "g": "world"
+    },
+    {
+      "t": "各地"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "价格",
+      "py": "jiàgé",
+      "g": "price"
+    },
+    {
+      "t": "都",
+      "py": "dōu",
+      "g": "all"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "maybe"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这",
+      "py": "zhè",
+      "g": "this"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "shows"
+    },
+    {
+      "t": "全球",
+      "py": "quánqiú",
+      "g": "global"
+    },
+    {
+      "t": "贸易",
+      "py": "màoyì",
+      "g": "trade"
+    },
+    {
+      "t": "虽然"
+    },
+    {
+      "t": "庞大",
+      "py": "pángdà",
+      "g": "enormous"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "依靠",
+      "py": "yīkào",
+      "g": "rely on"
+    },
+    {
+      "t": "一些",
+      "py": "yīxiē",
+      "g": "some"
+    },
+    {
+      "t": "很具体"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "地点"
+    },
+    {
+      "t": "维持",
+      "py": "wéichí",
+      "g": "maintained"
+    },
+    {
+      "t": "运转"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "stretch_words": [
+    "港口",
+    "航道",
+    "绕行"
+  ],
+  "review_words": [
+    "供应链",
+    "博弈",
+    "格局"
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  },
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "重要航道关闭后，货船有时需要绕行。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "货船绕行会直接增加什么？",
+      "options": [
+        "港口附近的人口",
+        "时间和运输成本",
+        "工厂生产的零件",
+        "商店出售的种类"
+      ],
+      "answer_index": 1
+    },
+    {
+      "type": "multiple_choice",
+      "q": "企业怎样减少航道中断的风险？",
+      "options": [
+        "寻找新港口并分散路线",
+        "停止使用所有海上运输",
+        "只向一个市场出售货物",
+        "等待原来航道自己恢复"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

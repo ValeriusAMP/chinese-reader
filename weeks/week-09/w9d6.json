@@ -1,0 +1,1055 @@
+{
+  "id": "w9d6",
+  "week": 9,
+  "day": 6,
+  "type": "story",
+  "topic": "fighter/martial-artist",
+  "register": "narrative",
+  "target_level": "HSK5",
+  "title": "《逆风拳馆》第三章：没有说完的真相",
+  "tokens": [
+    {
+      "t": "前情"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "Lin Ye",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "想",
+      "py": "xiǎng",
+      "g": "want to"
+    },
+    {
+      "t": "参加"
+    },
+    {
+      "t": "业余",
+      "py": "yèyú",
+      "g": "amateur"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "用",
+      "py": "yòng",
+      "g": "using"
+    },
+    {
+      "t": "奖金",
+      "py": "jiǎngjīn",
+      "g": "prize money"
+    },
+    {
+      "t": "帮助",
+      "py": "bāngzhù",
+      "g": "helps"
+    },
+    {
+      "t": "即将",
+      "py": "jíjiāng",
+      "g": "about to"
+    },
+    {
+      "t": "关门",
+      "py": "guānmén",
+      "g": "close down"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "拳馆",
+      "py": "quánguǎn",
+      "g": "boxing gym"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "教练",
+      "py": "jiàoliàn",
+      "g": "coach"
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "Zhou Lan",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "一直",
+      "py": "yīzhí",
+      "g": "always"
+    },
+    {
+      "t": "反对"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "因为",
+      "py": "yīnwèi",
+      "g": "because"
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "Lin Ye",
+      "name": true
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "父亲",
+      "py": "fùqīn",
+      "g": "father"
+    },
+    {
+      "t": "受伤",
+      "py": "shòushāng",
+      "g": "get injured"
+    },
+    {
+      "t": "前"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "曾"
+    },
+    {
+      "t": "要求",
+      "py": "yāoqiú",
+      "g": "requirements"
+    },
+    {
+      "t": "她",
+      "py": "tā",
+      "g": "she"
+    },
+    {
+      "t": "阻止",
+      "py": "zǔzhǐ",
+      "g": "prevent"
+    },
+    {
+      "t": "儿子",
+      "py": "érzi",
+      "g": "son"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "陈叔",
+      "py": "Chén shū",
+      "g": "Uncle Chen",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "说",
+      "py": "shuō",
+      "g": "said"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "Zhou Lan",
+      "name": true
+    },
+    {
+      "t": "隐瞒",
+      "py": "yǐnmán",
+      "g": "conceal"
+    },
+    {
+      "t": "了",
+      "py": "le",
+      "g": "(aspect)"
+    },
+    {
+      "t": "一半"
+    },
+    {
+      "t": "真相",
+      "py": "zhēnxiàng",
+      "g": "truth"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "陈叔",
+      "py": "Chén shū",
+      "g": "Uncle Chen",
+      "name": true
+    },
+    {
+      "t": "拿出",
+      "py": "náchū",
+      "g": "take out"
+    },
+    {
+      "t": "一段"
+    },
+    {
+      "t": "旧",
+      "py": "jiù",
+      "g": "old"
+    },
+    {
+      "t": "录像",
+      "py": "lùxiàng",
+      "g": "video recording"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "画面"
+    },
+    {
+      "t": "里",
+      "py": "lǐ",
+      "g": "inside"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "Lin Ye",
+      "name": true
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "父亲",
+      "py": "fùqīn",
+      "g": "father"
+    },
+    {
+      "t": "在",
+      "py": "zài",
+      "g": "(in progress)"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "前"
+    },
+    {
+      "t": "已经",
+      "py": "yǐjīng",
+      "g": "already"
+    },
+    {
+      "t": "捂着"
+    },
+    {
+      "t": "肩膀",
+      "py": "jiānbǎng",
+      "g": "shoulders"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "Zhou Lan",
+      "name": true
+    },
+    {
+      "t": "要求",
+      "py": "yāoqiú",
+      "g": "requirements"
+    },
+    {
+      "t": "他",
+      "py": "tā",
+      "g": "he"
+    },
+    {
+      "t": "退赛",
+      "py": "tuìsài",
+      "g": "withdraw from a competition"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他",
+      "py": "tā",
+      "g": "he"
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "说",
+      "py": "shuō",
+      "g": "said"
+    },
+    {
+      "t": "自己",
+      "py": "zìjǐ",
+      "g": "oneself"
+    },
+    {
+      "t": "有",
+      "py": "yǒu",
+      "g": "have"
+    },
+    {
+      "t": "资格",
+      "py": "zīgé",
+      "g": "qualification"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "开始",
+      "py": "kāishǐ",
+      "g": "began"
+    },
+    {
+      "t": "不久"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "旧伤",
+      "py": "jiùshāng",
+      "g": "old injury"
+    },
+    {
+      "t": "就",
+      "py": "jiù",
+      "g": "immediately"
+    },
+    {
+      "t": "变得"
+    },
+    {
+      "t": "更严重"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "Lin Ye",
+      "name": true
+    },
+    {
+      "t": "看完"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "问"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "父亲",
+      "py": "fùqīn",
+      "g": "father"
+    },
+    {
+      "t": "后来",
+      "py": "hòulái",
+      "g": "later"
+    },
+    {
+      "t": "为什么",
+      "py": "wèishéme",
+      "g": "why"
+    },
+    {
+      "t": "只怪"
+    },
+    {
+      "t": "自己",
+      "py": "zìjǐ",
+      "g": "oneself"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "陈叔",
+      "py": "Chén shū",
+      "g": "Uncle Chen",
+      "name": true
+    },
+    {
+      "t": "说",
+      "py": "shuō",
+      "g": "said"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "那场",
+      "py": "nà chǎng",
+      "g": "that match"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "奖金",
+      "py": "jiǎngjīn",
+      "g": "prize money"
+    },
+    {
+      "t": "本来",
+      "py": "běnlái",
+      "g": "inherently"
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "是",
+      "py": "shì",
+      "g": "is"
+    },
+    {
+      "t": "为了",
+      "py": "wèile",
+      "g": "in order to"
+    },
+    {
+      "t": "救"
+    },
+    {
+      "t": "拳馆",
+      "py": "quánguǎn",
+      "g": "boxing gym"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他",
+      "py": "tā",
+      "g": "he"
+    },
+    {
+      "t": "不是",
+      "py": "bùshì",
+      "g": "not"
+    },
+    {
+      "t": "遗憾",
+      "py": "yíhàn",
+      "g": "regret"
+    },
+    {
+      "t": "上台"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "而是",
+      "py": "érshì",
+      "g": "but rather"
+    },
+    {
+      "t": "遗憾",
+      "py": "yíhàn",
+      "g": "regret"
+    },
+    {
+      "t": "把",
+      "py": "bǎ",
+      "g": "(object)"
+    },
+    {
+      "t": "所有人"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "希望"
+    },
+    {
+      "t": "都",
+      "py": "dōu",
+      "g": "all"
+    },
+    {
+      "t": "放在",
+      "py": "fàngzài",
+      "g": "place on"
+    },
+    {
+      "t": "一场"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "上",
+      "py": "shàng",
+      "g": "(aspect)"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "Zhou Lan",
+      "name": true
+    },
+    {
+      "t": "终于"
+    },
+    {
+      "t": "开口"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "我",
+      "py": "wǒ",
+      "g": "I"
+    },
+    {
+      "t": "没有",
+      "py": "méiyǒu",
+      "g": "without"
+    },
+    {
+      "t": "告诉"
+    },
+    {
+      "t": "你",
+      "py": "nǐ",
+      "g": "you"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "是",
+      "py": "shì",
+      "g": "is"
+    },
+    {
+      "t": "怕",
+      "py": "pà",
+      "g": "be afraid of"
+    },
+    {
+      "t": "你",
+      "py": "nǐ",
+      "g": "you"
+    },
+    {
+      "t": "觉得",
+      "py": "juéde",
+      "g": "think"
+    },
+    {
+      "t": "自己",
+      "py": "zìjǐ",
+      "g": "oneself"
+    },
+    {
+      "t": "必须",
+      "py": "bìxū",
+      "g": "must"
+    },
+    {
+      "t": "完成",
+      "py": "wánchéng",
+      "g": "complete"
+    },
+    {
+      "t": "他",
+      "py": "tā",
+      "g": "he"
+    },
+    {
+      "t": "没做完"
+    },
+    {
+      "t": "的",
+      "py": "de",
+      "g": "(particle)"
+    },
+    {
+      "t": "事",
+      "py": "shì",
+      "g": "thing"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "Lin Ye",
+      "name": true
+    },
+    {
+      "t": "很",
+      "py": "hěn",
+      "g": "very"
+    },
+    {
+      "t": "生气"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但",
+      "py": "dàn",
+      "g": "but"
+    },
+    {
+      "t": "没有",
+      "py": "méiyǒu",
+      "g": "without"
+    },
+    {
+      "t": "立刻",
+      "py": "lìkè",
+      "g": "immediately"
+    },
+    {
+      "t": "反驳",
+      "py": "fǎnbó",
+      "g": "refute"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他",
+      "py": "tā",
+      "g": "he"
+    },
+    {
+      "t": "明白",
+      "py": "míngbái",
+      "g": "understand"
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "Zhou Lan",
+      "name": true
+    },
+    {
+      "t": "隐瞒",
+      "py": "yǐnmán",
+      "g": "conceal"
+    },
+    {
+      "t": "真相",
+      "py": "zhēnxiàng",
+      "g": "truth"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也",
+      "py": "yě",
+      "g": "also"
+    },
+    {
+      "t": "明白",
+      "py": "míngbái",
+      "g": "understand"
+    },
+    {
+      "t": "她",
+      "py": "tā",
+      "g": "she"
+    },
+    {
+      "t": "害怕"
+    },
+    {
+      "t": "历史",
+      "py": "lìshǐ",
+      "g": "historical"
+    },
+    {
+      "t": "重复",
+      "py": "chóngfù",
+      "g": "repetition"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "第二天"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "Lin Ye",
+      "name": true
+    },
+    {
+      "t": "主动",
+      "py": "zhǔdòng",
+      "g": "proactively/on one's own initiative"
+    },
+    {
+      "t": "接受",
+      "py": "jiēshòu",
+      "g": "accept"
+    },
+    {
+      "t": "肩膀",
+      "py": "jiānbǎng",
+      "g": "shoulders"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "并",
+      "py": "bìng",
+      "g": "and"
+    },
+    {
+      "t": "承诺",
+      "py": "chéngnuò",
+      "g": "promise"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "如果",
+      "py": "rúguǒ",
+      "g": "if"
+    },
+    {
+      "t": "医生"
+    },
+    {
+      "t": "认为",
+      "py": "rènwéi",
+      "g": "believe"
+    },
+    {
+      "t": "安全"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他",
+      "py": "tā",
+      "g": "he"
+    },
+    {
+      "t": "才",
+      "py": "cái",
+      "g": "only then"
+    },
+    {
+      "t": "参加"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "；",
+      "punct": true
+    },
+    {
+      "t": "同时",
+      "py": "tóngshí",
+      "g": "at the same time"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "三个人"
+    },
+    {
+      "t": "一起",
+      "py": "yīqǐ",
+      "g": "together"
+    },
+    {
+      "t": "寻找"
+    },
+    {
+      "t": "其他",
+      "py": "qítā",
+      "g": "other"
+    },
+    {
+      "t": "收入",
+      "py": "shōurù",
+      "g": "revenue"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "Zhou Lan",
+      "name": true
+    },
+    {
+      "t": "看了",
+      "py": "kànle",
+      "g": "watched"
+    },
+    {
+      "t": "很久",
+      "py": "hěn jiǔ",
+      "g": "a long time"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "最后",
+      "py": "zuìhòu",
+      "g": "at the end"
+    },
+    {
+      "t": "在",
+      "py": "zài",
+      "g": "(in progress)"
+    },
+    {
+      "t": "报名表",
+      "py": "bàomíngbiǎo",
+      "g": "entry form"
+    },
+    {
+      "t": "上",
+      "py": "shàng",
+      "g": "(aspect)"
+    },
+    {
+      "t": "签了"
+    },
+    {
+      "t": "名",
+      "py": "míng",
+      "g": "(people measure)"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "stretch_words": [
+    "隐瞒",
+    "退赛",
+    "旧伤"
+  ],
+  "review_words": [
+    "报名表",
+    "检查",
+    "承诺"
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  },
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "录像显示林野的父亲比赛前肩膀已经有伤。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "父亲真正遗憾的是什么？",
+      "options": [
+        "没有拿到比赛的资格",
+        "把希望全放在一场比赛",
+        "没有让周岚参加比赛",
+        "把旧录像交给了陈叔"
+      ],
+      "answer_index": 1
+    },
+    {
+      "type": "multiple_choice",
+      "q": "周岚最后为什么愿意签名？",
+      "options": [
+        "林野保证一定获得奖金",
+        "林野提出了更安全的计划",
+        "陈叔决定代替林野比赛",
+        "医生已经取消所有的检查"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
