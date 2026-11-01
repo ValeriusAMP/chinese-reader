@@ -1,0 +1,1103 @@
+{
+  "id": "w10d6",
+  "week": 10,
+  "day": 6,
+  "type": "story",
+  "topic": "fighter/martial-artist",
+  "register": "narrative",
+  "target_level": "HSK5",
+  "title": "《逆风拳馆》第四章：门还开着",
+  "stretch_words": [
+    "兑现",
+    "分担",
+    "转机"
+  ],
+  "review_words": [
+    "承诺",
+    "遗憾",
+    "经营"
+  ],
+  "recap_paragraphs": 1,
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "林野看完检查报告后，自己取消了报名。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "周末基础课开始以后，林野负责什么？",
+      "options": [
+        "代替周岚上课教学",
+        "整理器材和报名资料",
+        "联系以前的老学员",
+        "参加比赛争取奖金"
+      ],
+      "answer_index": 1
+    },
+    {
+      "type": "multiple_choice",
+      "q": "第一个周末的学费带来了什么结果？",
+      "options": [
+        "付清拳馆所有欠款",
+        "够买全新的训练器材",
+        "够付林野的比赛费用",
+        "够付一部分的房租"
+      ],
+      "answer_index": 3
+    }
+  ],
+  "tokens": [
+    {
+      "t": "【",
+      "punct": true
+    },
+    {
+      "t": "前情提要",
+      "py": "qiánqíng tíyào",
+      "g": "previously"
+    },
+    {
+      "t": "】",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "young boxer",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "得知",
+      "py": "dézhī",
+      "g": "learn"
+    },
+    {
+      "t": "父亲",
+      "py": "fùqīn",
+      "g": "father"
+    },
+    {
+      "t": "带伤",
+      "py": "dàishāng",
+      "g": "while injured"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "真相",
+      "py": "zhēnxiàng",
+      "g": "truth"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "接受",
+      "py": "jiēshòu",
+      "g": "accept"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "并"
+    },
+    {
+      "t": "与"
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "coach",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "陈叔",
+      "py": "Chén shū",
+      "g": "Uncle Chen",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "一起"
+    },
+    {
+      "t": "寻找",
+      "py": "xúnzhǎo",
+      "g": "look for"
+    },
+    {
+      "t": "拳馆",
+      "py": "quánguǎn",
+      "g": "boxing gym",
+      "domain": true
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "新"
+    },
+    {
+      "t": "收入",
+      "py": "shōurù",
+      "g": "revenue"
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "医生",
+      "py": "yīshēng",
+      "g": "doctor"
+    },
+    {
+      "t": "建议",
+      "py": "jiànyì",
+      "g": "recommend"
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "young boxer",
+      "name": true
+    },
+    {
+      "t": "暂时",
+      "py": "zànshí",
+      "g": "temporarily"
+    },
+    {
+      "t": "不要",
+      "py": "búyào",
+      "g": "do not"
+    },
+    {
+      "t": "参加",
+      "py": "cānjiā",
+      "g": "participate"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "拿着"
+    },
+    {
+      "t": "报告",
+      "py": "bàogào",
+      "g": "report"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "拳馆",
+      "py": "quánguǎn",
+      "g": "boxing gym",
+      "domain": true
+    },
+    {
+      "t": "门口",
+      "py": "ménkǒu",
+      "g": "entrance"
+    },
+    {
+      "t": "站"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "很久"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "coach",
+      "name": true
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "催",
+      "py": "cuī",
+      "g": "urge"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "只是"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "报名表",
+      "py": "bàomíngbiǎo",
+      "g": "entry form"
+    },
+    {
+      "t": "放在"
+    },
+    {
+      "t": "桌上"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "最后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "打电话"
+    },
+    {
+      "t": "取消",
+      "py": "qǔxiāo",
+      "g": "cancel"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "报名",
+      "py": "bàomíng",
+      "g": "register"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "答应",
+      "py": "dāying",
+      "g": "agree"
+    },
+    {
+      "t": "过"
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "拿",
+      "py": "ná",
+      "g": "take"
+    },
+    {
+      "t": "身体",
+      "py": "shēntǐ",
+      "g": "body"
+    },
+    {
+      "t": "冒险",
+      "py": "màoxiǎn",
+      "g": "take a risk"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "young boxer",
+      "name": true
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "兑现",
+      "py": "duìxiàn",
+      "g": "fulfill"
+    },
+    {
+      "t": "承诺",
+      "py": "chéngnuò",
+      "g": "promise"
+    },
+    {
+      "t": "比"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "出",
+      "py": "chū",
+      "g": "out"
+    },
+    {
+      "t": "承诺",
+      "py": "chéngnuò",
+      "g": "promise"
+    },
+    {
+      "t": "难",
+      "py": "nán",
+      "g": "hard"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "仍然",
+      "py": "réngrán",
+      "g": "still"
+    },
+    {
+      "t": "遗憾",
+      "py": "yíhàn",
+      "g": "regret"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "拳馆",
+      "py": "quánguǎn",
+      "g": "boxing gym",
+      "domain": true
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "未来",
+      "py": "wèilái",
+      "g": "future"
+    },
+    {
+      "t": "压在",
+      "py": "yā zài",
+      "g": "pressed inside"
+    },
+    {
+      "t": "一场",
+      "py": "yī chǎng",
+      "g": "one event"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "陈叔",
+      "py": "Chén shū",
+      "g": "Uncle Chen",
+      "name": true
+    },
+    {
+      "t": "找",
+      "py": "zhǎo",
+      "g": "find"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "几位"
+    },
+    {
+      "t": "老",
+      "py": "lǎo",
+      "g": "old"
+    },
+    {
+      "t": "学员",
+      "py": "xuéyuán",
+      "g": "trainee"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "开"
+    },
+    {
+      "t": "周末",
+      "py": "zhōumò",
+      "g": "weekend"
+    },
+    {
+      "t": "基础",
+      "py": "jīchǔ",
+      "g": "foundation"
+    },
+    {
+      "t": "课"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "coach",
+      "name": true
+    },
+    {
+      "t": "负责",
+      "py": "fùzé",
+      "g": "take responsibility"
+    },
+    {
+      "t": "教学",
+      "py": "jiàoxué",
+      "g": "teaching"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "陈叔",
+      "py": "Chén shū",
+      "g": "Uncle Chen",
+      "name": true
+    },
+    {
+      "t": "联系",
+      "py": "liánxì",
+      "g": "connection"
+    },
+    {
+      "t": "学员",
+      "py": "xuéyuán",
+      "g": "trainee"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "young boxer",
+      "name": true
+    },
+    {
+      "t": "整理",
+      "py": "zhěnglǐ",
+      "g": "organize"
+    },
+    {
+      "t": "器材",
+      "py": "qìcái",
+      "g": "equipment"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "报名",
+      "py": "bàomíng",
+      "g": "register"
+    },
+    {
+      "t": "资料",
+      "py": "zīliào",
+      "g": "materials/information"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "过去",
+      "py": "guòqù",
+      "g": "go over"
+    },
+    {
+      "t": "总是",
+      "py": "zǒngshì",
+      "g": "always"
+    },
+    {
+      "t": "一个人",
+      "py": "yīgè rén",
+      "g": "a person"
+    },
+    {
+      "t": "承担",
+      "py": "chéngdān",
+      "g": "take on/bear"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "压力",
+      "py": "yālì",
+      "g": "pressure"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "现在"
+    },
+    {
+      "t": "由"
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "分担",
+      "py": "fēndān",
+      "g": "share a burden"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "第"
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "周末",
+      "py": "zhōumò",
+      "g": "weekend"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "不多"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "学费",
+      "py": "xuéfèi",
+      "g": "tuition fee"
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "刚好",
+      "py": "gānghǎo",
+      "g": "just enough"
+    },
+    {
+      "t": "够"
+    },
+    {
+      "t": "付",
+      "py": "fù",
+      "g": "pay"
+    },
+    {
+      "t": "一部分",
+      "py": "yī bùfen",
+      "g": "a portion"
+    },
+    {
+      "t": "房租",
+      "py": "fángzū",
+      "g": "rent"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "不是"
+    },
+    {
+      "t": "奇迹",
+      "py": "qíjì",
+      "g": "miracle"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "只是"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "转机",
+      "py": "zhuǎnjī",
+      "g": "turning point"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "young boxer",
+      "name": true
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "每笔"
+    },
+    {
+      "t": "收入",
+      "py": "shōurù",
+      "g": "revenue"
+    },
+    {
+      "t": "写"
+    },
+    {
+      "t": "进",
+      "py": "jìn",
+      "g": "into"
+    },
+    {
+      "t": "本子"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "开始",
+      "py": "kāishǐ",
+      "g": "begin"
+    },
+    {
+      "t": "学习",
+      "py": "xuéxí",
+      "g": "learn"
+    },
+    {
+      "t": "怎样",
+      "py": "zěnyàng",
+      "g": "how"
+    },
+    {
+      "t": "经营",
+      "py": "jīngyíng",
+      "g": "run a business"
+    },
+    {
+      "t": "拳馆",
+      "py": "quánguǎn",
+      "g": "boxing gym",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "晚上"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "周岚",
+      "py": "Zhōu Lán",
+      "g": "coach",
+      "name": true
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "想不想"
+    },
+    {
+      "t": "比赛",
+      "py": "bǐsài",
+      "g": "competition"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "young boxer",
+      "name": true
+    },
+    {
+      "t": "点头",
+      "py": "diǎntóu",
+      "g": "nod"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "身体",
+      "py": "shēntǐ",
+      "g": "body"
+    },
+    {
+      "t": "准备",
+      "py": "zhǔnbèi",
+      "g": "prepare"
+    },
+    {
+      "t": "好"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "门口",
+      "py": "ménkǒu",
+      "g": "entrance"
+    },
+    {
+      "t": "又"
+    },
+    {
+      "t": "传",
+      "py": "chuán",
+      "g": "come through"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "敲门声",
+      "py": "qiāoménshēng",
+      "g": "knocking"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "女孩"
+    },
+    {
+      "t": "抱",
+      "py": "bào",
+      "g": "hold"
+    },
+    {
+      "t": "着"
+    },
+    {
+      "t": "旧"
+    },
+    {
+      "t": "拳套",
+      "py": "quántào",
+      "g": "boxing gloves"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "爸"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "这里"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "教",
+      "py": "jiāo",
+      "g": "teach"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "怎样",
+      "py": "zěnyàng",
+      "g": "how"
+    },
+    {
+      "t": "重新",
+      "py": "chóngxīn",
+      "g": "anew"
+    },
+    {
+      "t": "开始",
+      "py": "kāishǐ",
+      "g": "begin"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "林野",
+      "py": "Lín Yě",
+      "g": "young boxer",
+      "name": true
+    },
+    {
+      "t": "打开"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "门"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

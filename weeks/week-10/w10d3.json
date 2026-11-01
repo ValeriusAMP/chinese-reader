@@ -1,0 +1,986 @@
+{
+  "id": "w10d3",
+  "week": 10,
+  "day": 3,
+  "type": "article",
+  "topic": "geopolitics",
+  "register": "formal",
+  "target_level": "HSK5",
+  "title": "小国一起买设备，能改变什么？",
+  "stretch_words": [
+    "联合",
+    "议价",
+    "互补"
+  ],
+  "review_words": [
+    "重塑",
+    "博弈",
+    "分散"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "三国联合购买以后，就不需要考虑维修的问题了。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "三国为什么要求培训当地人员？",
+      "options": [
+        "为了扩大当地人口",
+        "为了减少维修依赖",
+        "为了取消设备采购",
+        "为了减少天气变化"
+      ],
+      "answer_index": 1
+    },
+    {
+      "type": "multiple_choice",
+      "q": "三国怎样为未来保留更多选择？",
+      "options": [
+        "保留其他供应商信息",
+        "扩大同一公司的订单",
+        "停止交换观察的结果",
+        "让一国决定全部安排"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "tokens": [
+    {
+      "t": "设想",
+      "py": "shèxiǎng",
+      "g": "imagine"
+    },
+    {
+      "t": "三"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "相邻",
+      "py": "xiānglín",
+      "g": "neighboring"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "小国",
+      "py": "xiǎoguó",
+      "g": "small state"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "更新",
+      "py": "gēngxīn",
+      "g": "update"
+    },
+    {
+      "t": "观察",
+      "py": "guānchá",
+      "g": "observe"
+    },
+    {
+      "t": "天气",
+      "py": "tiānqì",
+      "g": "weather"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "设备",
+      "py": "shèbèi",
+      "g": "equipment"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "每个"
+    },
+    {
+      "t": "国家",
+      "py": "guójiā",
+      "g": "nations"
+    },
+    {
+      "t": "需要"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "数量",
+      "py": "shùliàng",
+      "g": "number"
+    },
+    {
+      "t": "不多"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "单独",
+      "py": "dāndú",
+      "g": "alone"
+    },
+    {
+      "t": "购买",
+      "py": "gòumǎi",
+      "g": "purchase"
+    },
+    {
+      "t": "很"
+    },
+    {
+      "t": "贵",
+      "py": "guì",
+      "g": "expensive"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "维修",
+      "py": "wéixiū",
+      "g": "repair"
+    },
+    {
+      "t": "又"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "外国",
+      "py": "wàiguó",
+      "g": "foreign country"
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "派",
+      "py": "pài",
+      "g": "send"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "它们",
+      "py": "tāmen",
+      "g": "they"
+    },
+    {
+      "t": "因此",
+      "py": "yīncǐ",
+      "g": "therefore"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "联合",
+      "py": "liánhé",
+      "g": "join together"
+    },
+    {
+      "t": "购买",
+      "py": "gòumǎi",
+      "g": "purchase"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "一起"
+    },
+    {
+      "t": "谈",
+      "py": "tán",
+      "g": "discuss"
+    },
+    {
+      "t": "价格",
+      "py": "jiàgé",
+      "g": "price"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "服务",
+      "py": "fúwù",
+      "g": "serve"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "订单",
+      "py": "dìngdān",
+      "g": "order"
+    },
+    {
+      "t": "合",
+      "py": "hé",
+      "g": "combine"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "一起"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "买方",
+      "py": "mǎifāng",
+      "g": "buyer"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "议价",
+      "py": "yìjià",
+      "g": "negotiate a price",
+      "domain": true
+    },
+    {
+      "t": "能力",
+      "py": "nénglì",
+      "g": "capacity"
+    },
+    {
+      "t": "提高",
+      "py": "tígāo",
+      "g": "raise"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "价格",
+      "py": "jiàgé",
+      "g": "price"
+    },
+    {
+      "t": "只是"
+    },
+    {
+      "t": "开始",
+      "py": "kāishǐ",
+      "g": "begin"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果"
+    },
+    {
+      "t": "只有"
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "家",
+      "py": "jiā",
+      "g": "company measure"
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "懂得",
+      "py": "dǒngde",
+      "g": "know how"
+    },
+    {
+      "t": "维修",
+      "py": "wéixiū",
+      "g": "repair"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "三"
+    },
+    {
+      "t": "国",
+      "py": "guó",
+      "g": "country"
+    },
+    {
+      "t": "仍然",
+      "py": "réngrán",
+      "g": "still"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "依赖",
+      "py": "yīlài",
+      "g": "dependence"
+    },
+    {
+      "t": "它"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "所以"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "它们",
+      "py": "tāmen",
+      "g": "they"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "要求",
+      "py": "yāoqiú",
+      "g": "requirements"
+    },
+    {
+      "t": "卖方",
+      "py": "màifāng",
+      "g": "seller"
+    },
+    {
+      "t": "培训",
+      "py": "péixùn",
+      "g": "train"
+    },
+    {
+      "t": "当地",
+      "py": "dāngdì",
+      "g": "local"
+    },
+    {
+      "t": "人员",
+      "py": "rényuán",
+      "g": "personnel"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "并"
+    },
+    {
+      "t": "提供",
+      "py": "tígōng",
+      "g": "provide"
+    },
+    {
+      "t": "维修",
+      "py": "wéixiū",
+      "g": "repair"
+    },
+    {
+      "t": "资料",
+      "py": "zīliào",
+      "g": "materials/information"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "合作",
+      "py": "hézuò",
+      "g": "cooperation"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "带来",
+      "py": "dàilái",
+      "g": "bring"
+    },
+    {
+      "t": "新"
+    },
+    {
+      "t": "问题"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "出钱",
+      "py": "chūqián",
+      "g": "contribute money"
+    },
+    {
+      "t": "最多",
+      "py": "zuìduō",
+      "g": "most"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "设备",
+      "py": "shèbèi",
+      "g": "equipment"
+    },
+    {
+      "t": "放",
+      "py": "fàng",
+      "g": "put"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "哪里"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "三"
+    },
+    {
+      "t": "国",
+      "py": "guó",
+      "g": "country"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "不同",
+      "py": "bùtóng",
+      "g": "different"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "需求",
+      "py": "xūqiú",
+      "g": "demand"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "按",
+      "py": "àn",
+      "g": "according to"
+    },
+    {
+      "t": "人口",
+      "py": "rénkǒu",
+      "g": "people"
+    },
+    {
+      "t": "分配",
+      "py": "fēnpèi",
+      "g": "allocate"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "它们",
+      "py": "tāmen",
+      "g": "they"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "共同",
+      "py": "gòngtóng",
+      "g": "jointly"
+    },
+    {
+      "t": "讨论",
+      "py": "tǎolùn",
+      "g": "discussion"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "设备",
+      "py": "shèbèi",
+      "g": "equipment"
+    },
+    {
+      "t": "互补",
+      "py": "hùbǔ",
+      "g": "complement each other"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "各国",
+      "py": "gèguó",
+      "g": "each country"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "分享",
+      "py": "fēnxiǎng",
+      "g": "share in"
+    },
+    {
+      "t": "观察",
+      "py": "guānchá",
+      "g": "observe"
+    },
+    {
+      "t": "结果"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "为了",
+      "py": "wèile",
+      "g": "in order to"
+    },
+    {
+      "t": "分散",
+      "py": "fēnsàn",
+      "g": "diversify"
+    },
+    {
+      "t": "风险",
+      "py": "fēngxiǎn",
+      "g": "risk"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "三"
+    },
+    {
+      "t": "国",
+      "py": "guó",
+      "g": "country"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "保留",
+      "py": "bǎoliú",
+      "g": "retain"
+    },
+    {
+      "t": "其他"
+    },
+    {
+      "t": "供应商",
+      "py": "gōngyìngshāng",
+      "g": "supplier"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "信息",
+      "py": "xìnxī",
+      "g": "information"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "它们",
+      "py": "tāmen",
+      "g": "they"
+    },
+    {
+      "t": "希望"
+    },
+    {
+      "t": "维持",
+      "py": "wéichí",
+      "g": "maintained"
+    },
+    {
+      "t": "合作",
+      "py": "hézuò",
+      "g": "cooperation"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "同时",
+      "py": "tóngshí",
+      "g": "at the same time"
+    },
+    {
+      "t": "避免",
+      "py": "bìmiǎn",
+      "g": "avoid"
+    },
+    {
+      "t": "以后"
+    },
+    {
+      "t": "只能",
+      "py": "zhǐnéng",
+      "g": "can only"
+    },
+    {
+      "t": "接受",
+      "py": "jiēshòu",
+      "g": "accept"
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "家",
+      "py": "jiā",
+      "g": "company measure"
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "条件",
+      "py": "tiáojiàn",
+      "g": "conditions"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这种",
+      "py": "zhèzhǒng",
+      "g": "this kind of"
+    },
+    {
+      "t": "选择",
+      "py": "xuǎnzé",
+      "g": "options"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也是",
+      "py": "yěshì",
+      "g": "also just"
+    },
+    {
+      "t": "国际",
+      "py": "guójì",
+      "g": "international"
+    },
+    {
+      "t": "博弈",
+      "py": "bóyì",
+      "g": "game/rivalry"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "一部分",
+      "py": "yī bùfen",
+      "g": "a portion"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "这个"
+    },
+    {
+      "t": "假设",
+      "py": "jiǎshè",
+      "g": "assumption"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "shows"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "小国",
+      "py": "xiǎoguó",
+      "g": "small state"
+    },
+    {
+      "t": "未必",
+      "py": "wèibì",
+      "g": "not necessarily"
+    },
+    {
+      "t": "只能",
+      "py": "zhǐnéng",
+      "g": "can only"
+    },
+    {
+      "t": "被动",
+      "py": "bèidòng",
+      "g": "passive"
+    },
+    {
+      "t": "等待",
+      "py": "děngdài",
+      "g": "wait"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "联合",
+      "py": "liánhé",
+      "g": "join together"
+    },
+    {
+      "t": "行动",
+      "py": "xíngdòng",
+      "g": "action"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "重塑",
+      "py": "chóngsù",
+      "g": "reshape"
+    },
+    {
+      "t": "谈判",
+      "py": "tánpàn",
+      "g": "negotiation"
+    },
+    {
+      "t": "中"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "关系",
+      "py": "guānxi",
+      "g": "relationship"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "真正",
+      "py": "zhēnzhèng",
+      "g": "actually"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "好处",
+      "py": "hǎochu",
+      "g": "benefit"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "靠",
+      "py": "kào",
+      "g": "by"
+    },
+    {
+      "t": "清楚"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "分工",
+      "py": "fēngōng",
+      "g": "division of work"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "持续",
+      "py": "chíxù",
+      "g": "continued"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "协商",
+      "py": "xiéshāng",
+      "g": "negotiate"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "实现",
+      "py": "shíxiàn",
+      "g": "achieve"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

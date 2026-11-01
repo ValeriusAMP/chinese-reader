@@ -1,0 +1,469 @@
+{
+  "articles": [
+    {
+      "day": 4,
+      "type": "article",
+      "topic": "astrophysics",
+      "register": "formal",
+      "target_level": "HSK5",
+      "title": "恒星轻轻摇晃，谁在拉它？",
+      "stretch_words": [
+        "摆动",
+        "光谱",
+        "干扰"
+      ],
+      "review_words": [
+        "轨道",
+        "预言",
+        "观察"
+      ],
+      "domain_words": [
+        "恒星",
+        "行星",
+        "引力",
+        "轨道",
+        "光谱"
+      ],
+      "paragraphs": [
+        "寻找 遥远 的 行星 ， 不 一定 要 先 拍 到 它 的 照片 。 有时 ， 科学家 观察 一颗 恒星 ， 发现 它 在 轻轻 摆动 。 这 可能 是 旁边 的 行星 留下 的 线索 ， 而 不是 恒星 自己 想 换个 地方 。",
+        "引力 的 作用 是 相互 的 。 恒星 拉着 行星 ， 行星 也 在 拉 恒星 。 两者 都 在 运动 ， 只是 恒星 通常 重 得 多 ， 移动 的 范围 比较 小 。 随着 行星 沿 轨道 运行 ， 这种 摆动 会 反复 出现 。",
+        "我们 很 难 直接 看清 这样 微小 的 运动 ， 却 可以 分析 恒星 的 光谱 。 当 恒星 朝 我们 靠近 或 远离 时 ， 光谱 中 的 线 会 稍微 移动 ， 像 一把 尺子 ， 帮助 人们 发现 速度 的 变化 。",
+        "不过 ， 一个 信号 还 不能 证明 行星 存在 。 恒星 表面 的 活动 也 会 造成 干扰 。 科学家 必须 多次 观察 ， 检查 信号 是否 按 同样 的 周期 重复 ， 并 排除 其他 原因 。",
+        "这 不是 只 凭 想象 作出 的 预言 。 研究者 先 提出 解释 ， 再 用 新 记录 验证 。 我们 虽然 没有 直接 看见 那颗 行星 ， 却 可以 一步步 检查 它 留下 的 影响 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "行星也能通过引力影响恒星的运动。",
+          "answer": true
+        },
+        {
+          "type": "multiple_choice",
+          "q": "科学家分析光谱，主要是为了发现什么？",
+          "options": [
+            "恒星表面的形状",
+            "行星表面的颜色",
+            "恒星速度的变化",
+            "行星照片的大小"
+          ],
+          "answer_index": 2
+        },
+        {
+          "type": "multiple_choice",
+          "q": "为什么发现一个信号以后还要继续观察？",
+          "options": [
+            "因为行星只出现一次",
+            "因为引力总是在减弱",
+            "因为恒星从来不移动",
+            "因为信号可能受干扰"
+          ],
+          "answer_index": 3
+        }
+      ],
+      "sources": [
+        {
+          "title": "NASA: How We Find and Characterize Exoplanets",
+          "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"
+        },
+        {
+          "title": "NASA: Exoplanet Science Strategy",
+          "url": "https://science.nasa.gov/wp-content/uploads/2023/05/3a.201809_ExoplanetScienceStrategy.pdf"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "type": "dialogue",
+      "topic": "compliance",
+      "register": "professional",
+      "target_level": "HSK5",
+      "title": "内容被删除以后，一句解释够不够？",
+      "stretch_words": [
+        "申诉",
+        "依据",
+        "复核"
+      ],
+      "review_words": [
+        "证据",
+        "延迟",
+        "合规"
+      ],
+      "domain_words": [
+        "合规",
+        "申诉",
+        "复核"
+      ],
+      "names": {
+        "李敏": "compliance manager"
+      },
+      "paragraphs": [
+        "一家 在 欧洲 运营 的 大型 平台 删除 了 用户 的 视频 ， 通知 上 只 写着 “ 不 符合 规则 ” 。 中国 产品 经理 问 合规 经理 李敏 ： “ 我们 已经 解释 了 ， 还 缺 什么 呢 ？ ”",
+        "李敏 说 ： “ 用户 连 哪 段 内容 有 问题 都 不知道 。 通知 应该 说明 处理 的 依据 ， 比如 哪 条 规则 适用 ， 哪些 事实 支持 这个 决定 。 如果 使用 了 自动 工具 ， 也 要 说明 。 ”",
+        "“ 那 用户 不 同意 怎么办 ？ ” “ 他 可以 提出 申诉 ， 请 平台 重新 检查 。 我们 得 让 入口 容易 找到 ， 不能 把 申诉 按钮 藏 在 几层 页面 后面 。 ” 李敏 打开 手机 ， 请 同事 自己 试试 。",
+        "经理 担心 ： “ 多 一道 复核 ， 会 不 会 延迟 处理 ？ ” 李敏 回答 ： “ 先 保存 相关 内容 和 判断 的 证据 ， 后面 才 不用 从头 寻找 。 复核 的 人 要 认真 看 理由 ， 不能 只是 重复 原来 的 答案 。 ”",
+        "团队 决定 先 改 一份 通知 ， 再 请 不 熟悉 产品 的 同事 阅读 。 如果 他 能 说 清楚 删除 原因 ， 也 能 找到 申诉 入口 ， 这 份 说明 才 真正 帮 到 用户 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "李敏认为只写“不符合规则”就已经足够清楚。",
+          "answer": false
+        },
+        {
+          "type": "multiple_choice",
+          "q": "李敏为什么建议先保存相关内容和证据？",
+          "options": [
+            "方便以后重新检查",
+            "保证用户不再申诉",
+            "代替同事阅读通知",
+            "减少通知中的理由"
+          ],
+          "answer_index": 0
+        },
+        {
+          "type": "multiple_choice",
+          "q": "团队请不熟悉产品的同事阅读通知，是为了检查什么？",
+          "options": [
+            "视频是否足够有趣",
+            "产品是否可以付费",
+            "说明和入口是否清楚",
+            "手机和页面是否好看"
+          ],
+          "answer_index": 2
+        }
+      ],
+      "sources": [
+        {
+          "title": "European Commission: DSA transparency",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-brings-transparency"
+        },
+        {
+          "title": "Digital Services Act, Articles 17 and 20",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "type": "story",
+      "topic": "fighter/martial-artist",
+      "register": "narrative",
+      "target_level": "HSK5",
+      "title": "《逆风拳馆》第四章：门还开着",
+      "stretch_words": [
+        "兑现",
+        "分担",
+        "转机"
+      ],
+      "review_words": [
+        "承诺",
+        "遗憾",
+        "经营"
+      ],
+      "domain_words": [
+        "拳馆"
+      ],
+      "names": {
+        "林野": "young boxer",
+        "周岚": "coach",
+        "陈叔": "Uncle Chen"
+      },
+      "recap_paragraphs": 1,
+      "paragraphs": [
+        "【 前情提要 】 林野 得知 父亲 带伤 比赛 的 真相 后 决定 先 接受 检查 并 与 周岚 和 陈叔 一起 寻找 拳馆 的 新 收入",
+        "检查 后 ， 医生 建议 林野 暂时 不要 参加 比赛 。 他 拿着 报告 ， 在 拳馆 门口 站 了 很久 。 周岚 没有 催 他 ， 只是 把 报名表 放在 桌上 。 最后 ， 他 自己 打电话 取消 了 报名 。",
+        "“ 我 答应 过 你 ， 不能 拿 身体 冒险 。 ” 林野 说 。 兑现 承诺 比 说 出 承诺 难 得 多 。 他 仍然 遗憾 ， 却 不 想 再 把 拳馆 的 未来 压在 一场 比赛 上 。",
+        "陈叔 找 来 几位 老 学员 ， 大家 决定 开 周末 基础 课 。 周岚 负责 教学 ， 陈叔 联系 学员 ， 林野 整理 器材 和 报名 资料 。 过去 总是 一个人 承担 的 压力 ， 现在 由 大家 分担 。",
+        "第 一 个 周末 ， 来 的 人 不多 ， 学费 却 刚好 够 付 一部分 房租 。 这 不是 奇迹 ， 只是 一个 转机 。 林野 把 每笔 收入 写 进 本子 ， 开始 学习 怎样 经营 拳馆 。",
+        "晚上 ， 周岚 问 他 还 想不想 比赛 。 林野 点头 ： “ 想 ， 但 要 等 身体 准备 好 。 ” 门口 又 传 来 敲门声 ， 一个 女孩 抱 着 旧 拳套 说 ： “ 我 爸 说 ， 这里 能 教 人 怎样 重新 开始 。 ” 林野 打开 了 门 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "林野看完检查报告后，自己取消了报名。",
+          "answer": true
+        },
+        {
+          "type": "multiple_choice",
+          "q": "周末基础课开始以后，林野负责什么？",
+          "options": [
+            "代替周岚上课教学",
+            "整理器材和报名资料",
+            "联系以前的老学员",
+            "参加比赛争取奖金"
+          ],
+          "answer_index": 1
+        },
+        {
+          "type": "multiple_choice",
+          "q": "第一个周末的学费带来了什么结果？",
+          "options": [
+            "付清拳馆所有欠款",
+            "够买全新的训练器材",
+            "够付林野的比赛费用",
+            "够付一部分的房租"
+          ],
+          "answer_index": 3
+        }
+      ]
+    }
+  ],
+  "lexicon": {
+    "摆动": [
+      "bǎidòng",
+      "sway"
+    ],
+    "光谱": [
+      "guāngpǔ",
+      "spectrum"
+    ],
+    "干扰": [
+      "gānrǎo",
+      "interference"
+    ],
+    "相互": [
+      "xiānghù",
+      "mutual"
+    ],
+    "两者": [
+      "liǎngzhě",
+      "both"
+    ],
+    "微小": [
+      "wēixiǎo",
+      "tiny"
+    ],
+    "运行": [
+      "yùnxíng",
+      "move along"
+    ],
+    "远离": [
+      "yuǎnlí",
+      "move away"
+    ],
+    "尺子": [
+      "chǐzi",
+      "ruler"
+    ],
+    "排除": [
+      "páichú",
+      "rule out"
+    ],
+    "研究者": [
+      "yánjiūzhě",
+      "researcher"
+    ],
+    "作出": [
+      "zuòchū",
+      "make"
+    ],
+    "预言": [
+      "yùyán",
+      "prediction"
+    ],
+    "轨道": [
+      "guǐdào",
+      "orbit"
+    ],
+    "观察": [
+      "guānchá",
+      "observe"
+    ],
+    "轻轻": [
+      "qīngqīng",
+      "gently"
+    ],
+    "线索": [
+      "xiànsuǒ",
+      "clue"
+    ],
+    "范围": [
+      "fànwéi",
+      "range"
+    ],
+    "线": [
+      "xiàn",
+      "line"
+    ],
+    "重复": [
+      "chóngfù",
+      "repeat"
+    ],
+    "多次": [
+      "duōcì",
+      "many times"
+    ],
+    "一步步": [
+      "yī bù bù",
+      "step by step"
+    ],
+    "想象": [
+      "xiǎngxiàng",
+      "imagination"
+    ],
+    "申诉": [
+      "shēnsù",
+      "appeal"
+    ],
+    "依据": [
+      "yījù",
+      "basis"
+    ],
+    "复核": [
+      "fùhé",
+      "review again"
+    ],
+    "合规": [
+      "héguī",
+      "compliance"
+    ],
+    "李敏": [
+      "Lǐ Mǐn",
+      "compliance manager"
+    ],
+    "删除": [
+      "shānchú",
+      "delete"
+    ],
+    "视频": [
+      "shìpín",
+      "video"
+    ],
+    "通知": [
+      "tōngzhī",
+      "notification"
+    ],
+    "符合": [
+      "fúhé",
+      "conform to"
+    ],
+    "适用": [
+      "shìyòng",
+      "apply"
+    ],
+    "自动": [
+      "zìdòng",
+      "automatic"
+    ],
+    "入口": [
+      "rùkǒu",
+      "entry point"
+    ],
+    "按钮": [
+      "ànniǔ",
+      "button"
+    ],
+    "页面": [
+      "yèmiàn",
+      "page"
+    ],
+    "藏": [
+      "cáng",
+      "hide"
+    ],
+    "从头": [
+      "cóngtóu",
+      "from the beginning"
+    ],
+    "相关": [
+      "xiāngguān",
+      "relevant"
+    ],
+    "林野": [
+      "Lín Yě",
+      "young boxer"
+    ],
+    "周岚": [
+      "Zhōu Lán",
+      "coach"
+    ],
+    "陈叔": [
+      "Chén shū",
+      "Uncle Chen"
+    ],
+    "前情提要": [
+      "qiánqíng tíyào",
+      "previously"
+    ],
+    "带伤": [
+      "dàishāng",
+      "while injured"
+    ],
+    "得知": [
+      "dézhī",
+      "learn"
+    ],
+    "兑现": [
+      "duìxiàn",
+      "fulfill"
+    ],
+    "分担": [
+      "fēndān",
+      "share a burden"
+    ],
+    "转机": [
+      "zhuǎnjī",
+      "turning point"
+    ],
+    "遗憾": [
+      "yíhàn",
+      "regret"
+    ],
+    "承诺": [
+      "chéngnuò",
+      "promise"
+    ],
+    "经营": [
+      "jīngyíng",
+      "run a business"
+    ],
+    "拳馆": [
+      "quánguǎn",
+      "boxing gym"
+    ],
+    "催": [
+      "cuī",
+      "urge"
+    ],
+    "冒险": [
+      "màoxiǎn",
+      "take a risk"
+    ],
+    "学员": [
+      "xuéyuán",
+      "trainee"
+    ],
+    "教学": [
+      "jiàoxué",
+      "teaching"
+    ],
+    "奇迹": [
+      "qíjì",
+      "miracle"
+    ],
+    "敲门声": [
+      "qiāoménshēng",
+      "knocking"
+    ],
+    "拳套": [
+      "quántào",
+      "boxing gloves"
+    ],
+    "压": [
+      "yā",
+      "stake"
+    ],
+    "房租": [
+      "fángzū",
+      "rent"
+    ],
+    "学费": [
+      "xuéfèi",
+      "tuition fee"
+    ],
+    "报告": [
+      "bàogào",
+      "report"
+    ]
+  }
+}

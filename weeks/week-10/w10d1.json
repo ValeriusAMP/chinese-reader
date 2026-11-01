@@ -1,0 +1,967 @@
+{
+  "id": "w10d1",
+  "week": 10,
+  "day": 1,
+  "type": "dialogue",
+  "topic": "philosophy",
+  "register": "informal",
+  "target_level": "HSK5",
+  "title": "守住承诺，也能改变做法吗？",
+  "stretch_words": [
+    "履行",
+    "初衷",
+    "变通"
+  ],
+  "review_words": [
+    "承诺",
+    "固执",
+    "修正"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "最近没有孩子来，主要是因为阅览室不再安静。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "阿哲建议改时间之前先做什么？",
+      "options": [
+        "询问家长的意见",
+        "更换室内的桌椅",
+        "增加周末的活动",
+        "取消所有的通知"
+      ],
+      "answer_index": 0
+    },
+    {
+      "type": "multiple_choice",
+      "q": "两人最后决定怎样做？",
+      "options": [
+        "保持时间不作改变",
+        "先作调查再试时间",
+        "把工作交给了学校",
+        "等到明年重新开放"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "tokens": [
+    {
+      "t": "小雨",
+      "py": "Xiǎo Yǔ",
+      "g": "Xiao Yu",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "答应",
+      "py": "dāying",
+      "g": "agree"
+    },
+    {
+      "t": "每个"
+    },
+    {
+      "t": "星期六",
+      "py": "xīngqīliù",
+      "g": "Saturday"
+    },
+    {
+      "t": "上午",
+      "py": "shàngwǔ",
+      "g": "morning"
+    },
+    {
+      "t": "帮"
+    },
+    {
+      "t": "社区",
+      "py": "shèqū",
+      "g": "community"
+    },
+    {
+      "t": "开放",
+      "py": "kāifàng",
+      "g": "open"
+    },
+    {
+      "t": "阅览室",
+      "py": "yuèlǎnshì",
+      "g": "reading room"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "可是",
+      "py": "kěshì",
+      "g": "but"
+    },
+    {
+      "t": "最近",
+      "py": "zuìjìn",
+      "g": "recently"
+    },
+    {
+      "t": "学校"
+    },
+    {
+      "t": "增加",
+      "py": "zēngjiā",
+      "g": "increase"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "周末",
+      "py": "zhōumò",
+      "g": "weekend"
+    },
+    {
+      "t": "活动",
+      "py": "huódòng",
+      "g": "activity"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "连续",
+      "py": "liánxù",
+      "g": "consecutively"
+    },
+    {
+      "t": "三"
+    },
+    {
+      "t": "周"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "孩子"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "仍然",
+      "py": "réngrán",
+      "g": "still"
+    },
+    {
+      "t": "按时",
+      "py": "ànshí",
+      "g": "on time"
+    },
+    {
+      "t": "开门",
+      "py": "kāimén",
+      "g": "open the doors"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "开始",
+      "py": "kāishǐ",
+      "g": "begin"
+    },
+    {
+      "t": "怀疑",
+      "py": "huáiyí",
+      "g": "doubt"
+    },
+    {
+      "t": "这样"
+    },
+    {
+      "t": "坚持",
+      "py": "jiānchí",
+      "g": "persist"
+    },
+    {
+      "t": "有没有",
+      "py": "yǒu méi yǒu",
+      "g": "whether or not there is"
+    },
+    {
+      "t": "意义",
+      "py": "yìyì",
+      "g": "significance"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "阿哲",
+      "py": "Ā Zhé",
+      "g": "A Zhe",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "当初",
+      "py": "dāngchū",
+      "g": "originally"
+    },
+    {
+      "t": "为什么",
+      "py": "wèishéme",
+      "g": "why"
+    },
+    {
+      "t": "答应",
+      "py": "dāying",
+      "g": "agree"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "小雨",
+      "py": "Xiǎo Yǔ",
+      "g": "Xiao Yu",
+      "name": true
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "这里"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "孩子"
+    },
+    {
+      "t": "缺少",
+      "py": "quēshǎo",
+      "g": "lack"
+    },
+    {
+      "t": "安静",
+      "py": "ānjìng",
+      "g": "calm"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "阅读",
+      "py": "yuèdú",
+      "g": "read"
+    },
+    {
+      "t": "空间",
+      "py": "kōngjiān",
+      "g": "space"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "既然",
+      "py": "jìrán",
+      "g": "since"
+    },
+    {
+      "t": "作出",
+      "py": "zuòchū",
+      "g": "make"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "承诺",
+      "py": "chéngnuò",
+      "g": "promise"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "该"
+    },
+    {
+      "t": "履行",
+      "py": "lǚxíng",
+      "g": "fulfill"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "因为"
+    },
+    {
+      "t": "没人",
+      "py": "méirén",
+      "g": "nobody"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "放弃",
+      "py": "fàngqì",
+      "g": "give up"
+    },
+    {
+      "t": "吧"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "开放",
+      "py": "kāifàng",
+      "g": "open"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "下午",
+      "py": "xiàwǔ",
+      "g": "afternoon"
+    },
+    {
+      "t": "呢"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "可是",
+      "py": "kěshì",
+      "g": "but"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "已经"
+    },
+    {
+      "t": "公布",
+      "py": "gōngbù",
+      "g": "announce"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "随便",
+      "py": "suíbiàn",
+      "g": "casually"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "不是"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "负责",
+      "py": "fùzé",
+      "g": "take responsibility"
+    },
+    {
+      "t": "吗"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "阿哲",
+      "py": "Ā Zhé",
+      "g": "A Zhe",
+      "name": true
+    },
+    {
+      "t": "点头",
+      "py": "diǎntóu",
+      "g": "nod"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "所以"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "家长",
+      "py": "jiāzhǎng",
+      "g": "parent"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "提前",
+      "py": "tíqián",
+      "g": "in advance"
+    },
+    {
+      "t": "通知",
+      "py": "tōngzhī",
+      "g": "notification"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "变通",
+      "py": "biàntōng",
+      "g": "adapt flexibly"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "考虑",
+      "py": "kǎolǜ",
+      "g": "considering"
+    },
+    {
+      "t": "别人"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "安排",
+      "py": "ānpái",
+      "g": "arrangement"
+    },
+    {
+      "t": "嘛"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "小雨",
+      "py": "Xiǎo Yǔ",
+      "g": "Xiao Yu",
+      "name": true
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "帮"
+    },
+    {
+      "t": "孩子"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "还是"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "证明",
+      "py": "zhèngmíng",
+      "g": "prove"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "坚持",
+      "py": "jiānchí",
+      "g": "persist"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "阿哲",
+      "py": "Ā Zhé",
+      "g": "A Zhe",
+      "name": true
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "初衷",
+      "py": "chūzhōng",
+      "g": "original intention"
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "变",
+      "py": "biàn",
+      "g": "change"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "根据",
+      "py": "gēnjù",
+      "g": "according to"
+    },
+    {
+      "t": "实际",
+      "py": "shíjì",
+      "g": "practical"
+    },
+    {
+      "t": "情况",
+      "py": "qíngkuàng",
+      "g": "situation"
+    },
+    {
+      "t": "修正",
+      "py": "xiūzhèng",
+      "g": "revise/correct"
+    },
+    {
+      "t": "做法",
+      "py": "zuòfǎ",
+      "g": "approach"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "承诺",
+      "py": "chéngnuò",
+      "g": "promise"
+    },
+    {
+      "t": "负责",
+      "py": "fùzé",
+      "g": "take responsibility"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "固执",
+      "py": "gùzhí",
+      "g": "stubborn"
+    },
+    {
+      "t": "地"
+    },
+    {
+      "t": "守"
+    },
+    {
+      "t": "着"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "倒",
+      "py": "dào",
+      "g": "actually"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "possibly"
+    },
+    {
+      "t": "忘"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "目的",
+      "py": "mùdì",
+      "g": "purpose"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "孩子"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "时候"
+    },
+    {
+      "t": "有空",
+      "py": "yǒukòng",
+      "g": "have free time"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "试行",
+      "py": "shìxíng",
+      "g": "try out"
+    },
+    {
+      "t": "新"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "月"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他们"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "回来",
+      "py": "huílái",
+      "g": "come back"
+    },
+    {
+      "t": "看看"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "是否",
+      "py": "shìfǒu",
+      "g": "whether"
+    },
+    {
+      "t": "真正",
+      "py": "zhēnzhèng",
+      "g": "actually"
+    },
+    {
+      "t": "帮"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "需要"
+    },
+    {
+      "t": "帮助",
+      "py": "bāngzhù",
+      "g": "helps"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

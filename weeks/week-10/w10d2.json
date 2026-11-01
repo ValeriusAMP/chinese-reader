@@ -1,0 +1,964 @@
+{
+  "id": "w10d2",
+  "week": 10,
+  "day": 2,
+  "type": "article",
+  "topic": "finance",
+  "register": "formal",
+  "target_level": "HSK5",
+  "title": "订单赚钱，为什么还会缺钱？",
+  "stretch_words": [
+    "垫付",
+    "周转",
+    "缺口"
+  ],
+  "review_words": [
+    "预算",
+    "调整",
+    "余地"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "公司缺钱是因为这笔订单的成本高于收入。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "公司为什么会出现资金缺口？",
+      "options": [
+        "客户要求降低价格",
+        "员工要求提高工资",
+        "材料先付客户后付",
+        "材料用量超过预计"
+      ],
+      "answer_index": 2
+    },
+    {
+      "type": "multiple_choice",
+      "q": "老板最后作出了哪项调整？",
+      "options": [
+        "决定增加家具售价",
+        "决定推迟员工工资",
+        "要求材料一次买齐",
+        "商量分次收到货款"
+      ],
+      "answer_index": 3
+    }
+  ],
+  "tokens": [
+    {
+      "t": "一家"
+    },
+    {
+      "t": "做"
+    },
+    {
+      "t": "家具",
+      "py": "jiājù",
+      "g": "furniture"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "小"
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "接到",
+      "py": "jiēdào",
+      "g": "receive"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "大"
+    },
+    {
+      "t": "订单",
+      "py": "dìngdān",
+      "g": "order"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "老板",
+      "py": "lǎobǎn",
+      "g": "boss"
+    },
+    {
+      "t": "算",
+      "py": "suàn",
+      "g": "calculate"
+    },
+    {
+      "t": "过"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "收入",
+      "py": "shōurù",
+      "g": "revenue"
+    },
+    {
+      "t": "比"
+    },
+    {
+      "t": "成本",
+      "py": "chéngběn",
+      "g": "cost"
+    },
+    {
+      "t": "高",
+      "py": "gāo",
+      "g": "high"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "笔",
+      "py": "bǐ",
+      "g": "transaction measure"
+    },
+    {
+      "t": "生意",
+      "py": "shēngyi",
+      "g": "business"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "赚钱",
+      "py": "zhuànqián",
+      "g": "earn money"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "可是",
+      "py": "kěshì",
+      "g": "but"
+    },
+    {
+      "t": "负责",
+      "py": "fùzé",
+      "g": "take responsibility"
+    },
+    {
+      "t": "预算",
+      "py": "yùsuàn",
+      "g": "budget"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "提醒",
+      "py": "tíxǐng",
+      "g": "remind"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "下周"
+    },
+    {
+      "t": "发",
+      "py": "fā",
+      "g": "send"
+    },
+    {
+      "t": "工资",
+      "py": "gōngzī",
+      "g": "salary"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "钱"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "possibly"
+    },
+    {
+      "t": "不够",
+      "py": "bùgòu",
+      "g": "not enough"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "原来",
+      "py": "yuánlái",
+      "g": "as it happens"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "客户",
+      "py": "kèhù",
+      "g": "customer"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "月"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "付款",
+      "py": "fùkuǎn",
+      "g": "make payment"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "买"
+    },
+    {
+      "t": "材料",
+      "py": "cáiliào",
+      "g": "materials"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "钱"
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "现在"
+    },
+    {
+      "t": "垫付",
+      "py": "diànfù",
+      "g": "pay in advance",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "收入",
+      "py": "shōurù",
+      "g": "revenue"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "支出",
+      "py": "zhīchū",
+      "g": "expenditure"
+    },
+    {
+      "t": "发生",
+      "py": "fāshēng",
+      "g": "undergo"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "不同",
+      "py": "bùtóng",
+      "g": "different"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "中间",
+      "py": "zhōngjiān",
+      "g": "middle"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "出现",
+      "py": "chūxiàn",
+      "g": "appeared"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "缺口",
+      "py": "quēkǒu",
+      "g": "shortfall"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "赚钱",
+      "py": "zhuànqián",
+      "g": "earn money"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "订单",
+      "py": "dìngdān",
+      "g": "order"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "possibly"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "资金",
+      "py": "zījīn",
+      "g": "capital/funds"
+    },
+    {
+      "t": "周转",
+      "py": "zhōuzhuǎn",
+      "g": "cash turnover",
+      "domain": true
+    },
+    {
+      "t": "变得",
+      "py": "biànde",
+      "g": "become"
+    },
+    {
+      "t": "紧张",
+      "py": "jǐngzhāng",
+      "g": "nerves"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "每周"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "收入",
+      "py": "shōurù",
+      "g": "revenue"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "支出",
+      "py": "zhīchū",
+      "g": "expenditure"
+    },
+    {
+      "t": "画",
+      "py": "huà",
+      "g": "draw"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "表",
+      "py": "biǎo",
+      "g": "watch"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "只看"
+    },
+    {
+      "t": "最后"
+    },
+    {
+      "t": "剩"
+    },
+    {
+      "t": "多少"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "而是",
+      "py": "érshì",
+      "g": "but rather"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "每笔"
+    },
+    {
+      "t": "钱"
+    },
+    {
+      "t": "何时"
+    },
+    {
+      "t": "到账",
+      "py": "dàozhàng",
+      "g": "reach an account"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "即使",
+      "py": "jíshǐ",
+      "g": "even if"
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "月"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "钱"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "下周"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "工资",
+      "py": "gōngzī",
+      "g": "salary"
+    },
+    {
+      "t": "仍然",
+      "py": "réngrán",
+      "g": "still"
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "着落",
+      "py": "zhuóluò",
+      "g": "secured arrangement"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "老板",
+      "py": "lǎobǎn",
+      "g": "boss"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "跟",
+      "py": "gēn",
+      "g": "with"
+    },
+    {
+      "t": "客户",
+      "py": "kèhù",
+      "g": "customer"
+    },
+    {
+      "t": "商量",
+      "py": "shāngliang",
+      "g": "discuss"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "付款",
+      "py": "fùkuǎn",
+      "g": "make payment"
+    },
+    {
+      "t": "分成",
+      "py": "fēnchéng",
+      "g": "divide into"
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "次",
+      "py": "cì",
+      "g": "time"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "同时",
+      "py": "tóngshí",
+      "g": "at the same time"
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjusted"
+    },
+    {
+      "t": "买"
+    },
+    {
+      "t": "材料",
+      "py": "cáiliào",
+      "g": "materials"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "客户",
+      "py": "kèhù",
+      "g": "customer"
+    },
+    {
+      "t": "同意",
+      "py": "tóngyì",
+      "g": "agree"
+    },
+    {
+      "t": "先付"
+    },
+    {
+      "t": "一部分",
+      "py": "yī bùfen",
+      "g": "a portion"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "暂时",
+      "py": "zànshí",
+      "g": "temporarily"
+    },
+    {
+      "t": "不用",
+      "py": "búyòng",
+      "g": "need not"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "材料",
+      "py": "cáiliào",
+      "g": "materials"
+    },
+    {
+      "t": "留",
+      "py": "liú",
+      "g": "leave"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "下月"
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "买"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这样"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "下周"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "余地",
+      "py": "yúdì",
+      "g": "room/margin"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "次",
+      "py": "cì",
+      "g": "time"
+    },
+    {
+      "t": "经历",
+      "py": "jīnglì",
+      "g": "experiencing"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "看清"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "现金流",
+      "py": "xiànjīnliú",
+      "g": "cash flow",
+      "domain": true
+    },
+    {
+      "t": "关注",
+      "py": "guānzhù",
+      "g": "focus on"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "钱"
+    },
+    {
+      "t": "什么时候"
+    },
+    {
+      "t": "进来"
+    },
+    {
+      "t": "、",
+      "punct": true
+    },
+    {
+      "t": "什么时候"
+    },
+    {
+      "t": "出去"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "后来",
+      "py": "hòulái",
+      "g": "later"
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "接",
+      "py": "jiē",
+      "g": "accept"
+    },
+    {
+      "t": "订单",
+      "py": "dìngdān",
+      "g": "order"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他们"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "确认",
+      "py": "quèrèn",
+      "g": "to confirm"
+    },
+    {
+      "t": "账期",
+      "py": "zhàngqī",
+      "g": "payment period",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "预算",
+      "py": "yùsuàn",
+      "g": "budget"
+    },
+    {
+      "t": "能否",
+      "py": "néngfǒu",
+      "g": "whether can"
+    },
+    {
+      "t": "支撑",
+      "py": "zhīchēng",
+      "g": "support/sustain"
+    },
+    {
+      "t": "等待",
+      "py": "děngdài",
+      "g": "wait"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "week": 10,
+  "articles": [
+    {
+      "id": "w10d1",
+      "day": 1,
+      "type": "dialogue",
+      "topic": "philosophy",
+      "title": "守住承诺，也能改变做法吗？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w10d2",
+      "day": 2,
+      "type": "article",
+      "topic": "finance",
+      "title": "订单赚钱，为什么还会缺钱？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w10d3",
+      "day": 3,
+      "type": "article",
+      "topic": "geopolitics",
+      "title": "小国一起买设备，能改变什么？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w10d4",
+      "day": 4,
+      "type": "article",
+      "topic": "astrophysics",
+      "title": "恒星轻轻摇晃，谁在拉它？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w10d5",
+      "day": 5,
+      "type": "dialogue",
+      "topic": "compliance",
+      "title": "内容被删除以后，一句解释够不够？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w10d6",
+      "day": 6,
+      "type": "story",
+      "topic": "fighter/martial-artist",
+      "title": "《逆风拳馆》第四章：门还开着",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w10d7",
+      "day": 7,
+      "type": "review",
+      "title": "复习"
+    }
+  ]
+}

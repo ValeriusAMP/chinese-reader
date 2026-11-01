@@ -1,0 +1,1003 @@
+{
+  "id": "w10d5",
+  "week": 10,
+  "day": 5,
+  "type": "dialogue",
+  "topic": "compliance",
+  "register": "professional",
+  "target_level": "HSK5",
+  "title": "内容被删除以后，一句解释够不够？",
+  "stretch_words": [
+    "申诉",
+    "依据",
+    "复核"
+  ],
+  "review_words": [
+    "证据",
+    "延迟",
+    "合规"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "李敏认为只写“不符合规则”就已经足够清楚。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "李敏为什么建议先保存相关内容和证据？",
+      "options": [
+        "方便以后重新检查",
+        "保证用户不再申诉",
+        "代替同事阅读通知",
+        "减少通知中的理由"
+      ],
+      "answer_index": 0
+    },
+    {
+      "type": "multiple_choice",
+      "q": "团队请不熟悉产品的同事阅读通知，是为了检查什么？",
+      "options": [
+        "视频是否足够有趣",
+        "产品是否可以付费",
+        "说明和入口是否清楚",
+        "手机和页面是否好看"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "European Commission: DSA transparency",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-brings-transparency"
+    },
+    {
+      "title": "Digital Services Act, Articles 17 and 20",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"
+    }
+  ],
+  "tokens": [
+    {
+      "t": "一家"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "欧洲",
+      "py": "Ōuzhōu",
+      "g": "Europe"
+    },
+    {
+      "t": "运营",
+      "py": "yùnyíng",
+      "g": "operate"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "大型",
+      "py": "dàxíng",
+      "g": "large-scale"
+    },
+    {
+      "t": "平台",
+      "py": "píngtái",
+      "g": "platform"
+    },
+    {
+      "t": "删除",
+      "py": "shānchú",
+      "g": "delete"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "用户",
+      "py": "yònghù",
+      "g": "user"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "视频",
+      "py": "shìpín",
+      "g": "video"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "通知",
+      "py": "tōngzhī",
+      "g": "notification"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "写着",
+      "py": "xiězhe",
+      "g": "written"
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "符合",
+      "py": "fúhé",
+      "g": "conform to"
+    },
+    {
+      "t": "规则",
+      "py": "guīzé",
+      "g": "rules"
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "中国",
+      "py": "Zhōngguó",
+      "g": "China"
+    },
+    {
+      "t": "产品",
+      "py": "chǎnpǐn",
+      "g": "product"
+    },
+    {
+      "t": "经理",
+      "py": "jīnglǐ",
+      "g": "manager"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "合规",
+      "py": "héguī",
+      "g": "compliance",
+      "domain": true
+    },
+    {
+      "t": "经理",
+      "py": "jīnglǐ",
+      "g": "manager"
+    },
+    {
+      "t": "李敏",
+      "py": "Lǐ Mǐn",
+      "g": "compliance manager",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "我们"
+    },
+    {
+      "t": "已经"
+    },
+    {
+      "t": "解释",
+      "py": "jiěshì",
+      "g": "explain"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "缺",
+      "py": "quē",
+      "g": "lack"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "呢"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "李敏",
+      "py": "Lǐ Mǐn",
+      "g": "compliance manager",
+      "name": true
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "用户",
+      "py": "yònghù",
+      "g": "user"
+    },
+    {
+      "t": "连",
+      "py": "lián",
+      "g": "even"
+    },
+    {
+      "t": "哪"
+    },
+    {
+      "t": "段",
+      "py": "duàn",
+      "g": "section measure"
+    },
+    {
+      "t": "内容",
+      "py": "nèiróng",
+      "g": "content"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "问题"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "不知道",
+      "py": "bùzhīdào",
+      "g": "don't know"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "通知",
+      "py": "tōngzhī",
+      "g": "notification"
+    },
+    {
+      "t": "应该"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "shows"
+    },
+    {
+      "t": "处理",
+      "py": "chǔlǐ",
+      "g": "handle"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "依据",
+      "py": "yījù",
+      "g": "basis"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "比如",
+      "py": "bǐrú",
+      "g": "for example"
+    },
+    {
+      "t": "哪"
+    },
+    {
+      "t": "条",
+      "py": "tiáo",
+      "g": "item measure"
+    },
+    {
+      "t": "规则",
+      "py": "guīzé",
+      "g": "rules"
+    },
+    {
+      "t": "适用",
+      "py": "shìyòng",
+      "g": "apply"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "哪些",
+      "py": "nǎxiē",
+      "g": "which ones"
+    },
+    {
+      "t": "事实",
+      "py": "shìshí",
+      "g": "fact"
+    },
+    {
+      "t": "支持",
+      "py": "zhīchí",
+      "g": "supporting"
+    },
+    {
+      "t": "这个"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果"
+    },
+    {
+      "t": "使用",
+      "py": "shǐyòng",
+      "g": "use"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "自动",
+      "py": "zìdòng",
+      "g": "automatic"
+    },
+    {
+      "t": "工具",
+      "py": "gōngjù",
+      "g": "tool"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "shows"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "用户",
+      "py": "yònghù",
+      "g": "user"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "同意",
+      "py": "tóngyì",
+      "g": "agree"
+    },
+    {
+      "t": "怎么办",
+      "py": "zěnmebàn",
+      "g": "what to do"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "提出",
+      "py": "tíchū",
+      "g": "put forward"
+    },
+    {
+      "t": "申诉",
+      "py": "shēnsù",
+      "g": "appeal",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "平台",
+      "py": "píngtái",
+      "g": "platform"
+    },
+    {
+      "t": "重新",
+      "py": "chóngxīn",
+      "g": "anew"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我们"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "入口",
+      "py": "rùkǒu",
+      "g": "entry point"
+    },
+    {
+      "t": "容易"
+    },
+    {
+      "t": "找到"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "申诉",
+      "py": "shēnsù",
+      "g": "appeal",
+      "domain": true
+    },
+    {
+      "t": "按钮",
+      "py": "ànniǔ",
+      "g": "button"
+    },
+    {
+      "t": "藏",
+      "py": "cáng",
+      "g": "hide"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "几层"
+    },
+    {
+      "t": "页面",
+      "py": "yèmiàn",
+      "g": "page"
+    },
+    {
+      "t": "后面",
+      "py": "hòumiàn",
+      "g": "behind"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "李敏",
+      "py": "Lǐ Mǐn",
+      "g": "compliance manager",
+      "name": true
+    },
+    {
+      "t": "打开"
+    },
+    {
+      "t": "手机"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "试试"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "经理",
+      "py": "jīnglǐ",
+      "g": "manager"
+    },
+    {
+      "t": "担心",
+      "py": "dānxīn",
+      "g": "worry"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "一道"
+    },
+    {
+      "t": "复核",
+      "py": "fùhé",
+      "g": "review again",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "延迟",
+      "py": "yánchí",
+      "g": "delay"
+    },
+    {
+      "t": "处理",
+      "py": "chǔlǐ",
+      "g": "handle"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "李敏",
+      "py": "Lǐ Mǐn",
+      "g": "compliance manager",
+      "name": true
+    },
+    {
+      "t": "回答",
+      "py": "huídá",
+      "g": "answer"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "保存",
+      "py": "bǎocún",
+      "g": "save"
+    },
+    {
+      "t": "相关",
+      "py": "xiāngguān",
+      "g": "relevant"
+    },
+    {
+      "t": "内容",
+      "py": "nèiróng",
+      "g": "content"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "判断",
+      "py": "pànduàn",
+      "g": "judge"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "证据",
+      "py": "zhèngjù",
+      "g": "evidence"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "后面",
+      "py": "hòumiàn",
+      "g": "behind"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "不用",
+      "py": "búyòng",
+      "g": "need not"
+    },
+    {
+      "t": "从头",
+      "py": "cóngtóu",
+      "g": "from the beginning"
+    },
+    {
+      "t": "寻找",
+      "py": "xúnzhǎo",
+      "g": "look for"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "复核",
+      "py": "fùhé",
+      "g": "review again",
+      "domain": true
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "认真",
+      "py": "rènzhēn",
+      "g": "careful"
+    },
+    {
+      "t": "看"
+    },
+    {
+      "t": "理由",
+      "py": "lǐyóu",
+      "g": "reason"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "只是"
+    },
+    {
+      "t": "重复",
+      "py": "chóngfù",
+      "g": "repeat"
+    },
+    {
+      "t": "原来",
+      "py": "yuánlái",
+      "g": "as it happens"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "答案",
+      "py": "dá'àn",
+      "g": "answer"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "一份"
+    },
+    {
+      "t": "通知",
+      "py": "tōngzhī",
+      "g": "notification"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "熟悉",
+      "py": "shúxī",
+      "g": "familiar"
+    },
+    {
+      "t": "产品",
+      "py": "chǎnpǐn",
+      "g": "product"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "阅读",
+      "py": "yuèdú",
+      "g": "read"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "清楚"
+    },
+    {
+      "t": "删除",
+      "py": "shānchú",
+      "g": "delete"
+    },
+    {
+      "t": "原因",
+      "py": "yuányīn",
+      "g": "reason"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "找到"
+    },
+    {
+      "t": "申诉",
+      "py": "shēnsù",
+      "g": "appeal",
+      "domain": true
+    },
+    {
+      "t": "入口",
+      "py": "rùkǒu",
+      "g": "entry point"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "份",
+      "py": "fèn",
+      "g": "copy measure"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "shows"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "真正",
+      "py": "zhēnzhèng",
+      "g": "actually"
+    },
+    {
+      "t": "帮"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "用户",
+      "py": "yònghù",
+      "g": "user"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

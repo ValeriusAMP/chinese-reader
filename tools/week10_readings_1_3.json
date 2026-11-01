@@ -1,0 +1,749 @@
+{
+  "articles": [
+    {
+      "day": 1,
+      "type": "dialogue",
+      "topic": "philosophy",
+      "register": "informal",
+      "target_level": "HSK5",
+      "title": "守住承诺，也能改变做法吗？",
+      "stretch_words": [
+        "履行",
+        "初衷",
+        "变通"
+      ],
+      "review_words": [
+        "承诺",
+        "固执",
+        "修正"
+      ],
+      "names": {
+        "小雨": "Xiao Yu",
+        "阿哲": "A Zhe"
+      },
+      "paragraphs": [
+        "小雨 答应 每个 星期六 上午 帮 社区 开放 阅览室 。 可是 最近 学校 增加 了 周末 活动 ， 连续 三 周 都 没有 孩子 来 。 她 仍然 按时 开门 ， 却 开始 怀疑 这样 坚持 有没有 意义 。",
+        "阿哲 问 ： “ 你 当初 为什么 答应 ？ ” 小雨 说 ： “ 这里 的 孩子 缺少 安静 的 阅读 空间 。 我 既然 作出 了 承诺 ， 就 该 履行 ， 不能 因为 没人 来 就 放弃 吧 ？ ”",
+        "“ 那 把 开放 时间 改 到 下午 呢 ？ ” “ 可是 我 已经 公布 了 时间 ， 随便 改 不是 不 负责 吗 ？ ” 阿哲 点头 ： “ 所以 要 先 问 家长 ， 再 提前 通知 。 变通 也 要 考虑 别人 的 安排 嘛 。 ”",
+        "小雨 想 了 想 ： “ 我 是 在 帮 孩子 ， 还是 只 想 证明 自己 能 坚持 ？ ” 阿哲 说 ： “ 你 的 初衷 没有 变 。 根据 实际 情况 修正 做法 ， 也 可以 是 对 承诺 负责 。 固执 地 守 着 时间 ， 倒 可能 忘 了 目的 。 ”",
+        "两 人 决定 先 问 孩子 什么 时候 有空 ， 再 试行 新 时间 。 一 个 月 后 ， 他们 还 会 回来 看看 ， 变化 是否 真正 帮 到 了 需要 帮助 的 人 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "最近没有孩子来，主要是因为阅览室不再安静。",
+          "answer": false
+        },
+        {
+          "type": "multiple_choice",
+          "q": "阿哲建议改时间之前先做什么？",
+          "options": [
+            "询问家长的意见",
+            "更换室内的桌椅",
+            "增加周末的活动",
+            "取消所有的通知"
+          ],
+          "answer_index": 0
+        },
+        {
+          "type": "multiple_choice",
+          "q": "两人最后决定怎样做？",
+          "options": [
+            "保持时间不作改变",
+            "先作调查再试时间",
+            "把工作交给了学校",
+            "等到明年重新开放"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "article",
+      "topic": "finance",
+      "register": "formal",
+      "target_level": "HSK5",
+      "title": "订单赚钱，为什么还会缺钱？",
+      "stretch_words": [
+        "垫付",
+        "周转",
+        "缺口"
+      ],
+      "review_words": [
+        "预算",
+        "调整",
+        "余地"
+      ],
+      "domain_words": [
+        "垫付",
+        "周转",
+        "现金流",
+        "账期"
+      ],
+      "paragraphs": [
+        "一家 做 家具 的 小 公司 接到 了 大 订单 。 老板 算 过 ， 收入 比 成本 高 ， 这 笔 生意 能 赚钱 。 可是 负责 预算 的 同事 却 提醒 他 ： 下周 发 工资 时 ， 公司 的 钱 可能 不够 。",
+        "原来 ， 客户 要 在 两 个 月 后 才 付款 ， 买 材料 的 钱 却 得 现在 垫付 。 收入 和 支出 发生 在 不同 时间 ， 中间 就 出现 了 缺口 。 赚钱 的 订单 ， 也 可能 让 资金 周转 变得 紧张 。",
+        "同事 把 每周 的 收入 和 支出 画 在 一 张 表 上 。 他 没有 只看 最后 剩 多少 ， 而是 检查 每笔 钱 何时 到账 。 这 才 发现 ， 即使 两 个 月 后 有 钱 ， 下周 的 工资 仍然 没有 着落 。",
+        "老板 决定 先 跟 客户 商量 ， 把 付款 分成 两 次 ， 同时 调整 买 材料 的 时间 。 客户 同意 先付 一部分 ， 公司 也 把 暂时 不用 的 材料 留 到 下月 再 买 。 这样 ， 下周 就 有 了 余地 。",
+        "这 次 经历 让 团队 看清 ， 现金流 关注 的 是 钱 什么时候 进来 、 什么时候 出去 。 后来 再 接 订单 ， 他们 都 会 先 确认 账期 ， 再 检查 预算 能否 支撑 等待 的 时间 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "公司缺钱是因为这笔订单的成本高于收入。",
+          "answer": false
+        },
+        {
+          "type": "multiple_choice",
+          "q": "公司为什么会出现资金缺口？",
+          "options": [
+            "客户要求降低价格",
+            "员工要求提高工资",
+            "材料先付客户后付",
+            "材料用量超过预计"
+          ],
+          "answer_index": 2
+        },
+        {
+          "type": "multiple_choice",
+          "q": "老板最后作出了哪项调整？",
+          "options": [
+            "决定增加家具售价",
+            "决定推迟员工工资",
+            "要求材料一次买齐",
+            "商量分次收到货款"
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "article",
+      "topic": "geopolitics",
+      "register": "formal",
+      "target_level": "HSK5",
+      "title": "小国一起买设备，能改变什么？",
+      "stretch_words": [
+        "联合",
+        "议价",
+        "互补"
+      ],
+      "review_words": [
+        "重塑",
+        "博弈",
+        "分散"
+      ],
+      "domain_words": [
+        "议价"
+      ],
+      "paragraphs": [
+        "设想 三 个 相邻 的 小国 ， 都 想 更新 观察 天气 的 设备 。 每个 国家 需要 的 数量 不多 ， 单独 购买 很 贵 ， 维修 又 要 等 外国 公司 派 人 来 。 它们 因此 决定 联合 购买 ， 一起 谈 价格 和 服务 。",
+        "订单 合 在 一起 后 ， 买方 的 议价 能力 提高 了 。 但 价格 只是 开始 。 如果 只有 一 家 公司 懂得 维修 ， 三 国 仍然 要 依赖 它 。 所以 ， 它们 还 要求 卖方 培训 当地 人员 ， 并 提供 维修 资料 。",
+        "合作 也 带来 新 问题 ： 谁 出钱 最多 ， 谁 来 决定 设备 放 在 哪里 ？ 三 国 有 不同 的 需求 ， 不能 只 按 人口 分配 。 它们 决定 共同 讨论 ， 让 设备 互补 ， 各国 都 能 分享 观察 结果 。",
+        "为了 分散 风险 ， 三 国 还 保留 其他 供应商 的 信息 。 它们 希望 维持 合作 ， 同时 避免 以后 只能 接受 一 家 公司 的 条件 。 这种 选择 ， 也是 国际 博弈 的 一部分 。",
+        "这个 假设 说明 ， 小国 未必 只能 被动 等待 。 联合 行动 可以 重塑 谈判 中 的 关系 ， 但 真正 的 好处 ， 还 要 靠 清楚 的 分工 和 持续 的 协商 来 实现 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "三国联合购买以后，就不需要考虑维修的问题了。",
+          "answer": false
+        },
+        {
+          "type": "multiple_choice",
+          "q": "三国为什么要求培训当地人员？",
+          "options": [
+            "为了扩大当地人口",
+            "为了减少维修依赖",
+            "为了取消设备采购",
+            "为了减少天气变化"
+          ],
+          "answer_index": 1
+        },
+        {
+          "type": "multiple_choice",
+          "q": "三国怎样为未来保留更多选择？",
+          "options": [
+            "保留其他供应商信息",
+            "扩大同一公司的订单",
+            "停止交换观察的结果",
+            "让一国决定全部安排"
+          ],
+          "answer_index": 0
+        }
+      ]
+    }
+  ],
+  "lexicon": {
+    "答应": [
+      "dāying",
+      "agree"
+    ],
+    "社区": [
+      "shèqū",
+      "community"
+    ],
+    "阅览室": [
+      "yuèlǎnshì",
+      "reading room"
+    ],
+    "按时": [
+      "ànshí",
+      "on time"
+    ],
+    "怀疑": [
+      "huáiyí",
+      "doubt"
+    ],
+    "坚持": [
+      "jiānchí",
+      "persist"
+    ],
+    "当初": [
+      "dāngchū",
+      "originally"
+    ],
+    "既然": [
+      "jìrán",
+      "since"
+    ],
+    "履行": [
+      "lǚxíng",
+      "fulfill"
+    ],
+    "公布": [
+      "gōngbù",
+      "announce"
+    ],
+    "随便": [
+      "suíbiàn",
+      "casually"
+    ],
+    "家长": [
+      "jiāzhǎng",
+      "parent"
+    ],
+    "变通": [
+      "biàntōng",
+      "adapt flexibly"
+    ],
+    "安排": [
+      "ānpái",
+      "arrangement"
+    ],
+    "初衷": [
+      "chūzhōng",
+      "original intention"
+    ],
+    "目的": [
+      "mùdì",
+      "purpose"
+    ],
+    "试行": [
+      "shìxíng",
+      "try out"
+    ],
+    "家具": [
+      "jiājù",
+      "furniture"
+    ],
+    "接到": [
+      "jiēdào",
+      "receive"
+    ],
+    "订单": [
+      "dìngdān",
+      "order"
+    ],
+    "老板": [
+      "lǎobǎn",
+      "boss"
+    ],
+    "赚钱": [
+      "zhuànqián",
+      "earn money"
+    ],
+    "提醒": [
+      "tíxǐng",
+      "remind"
+    ],
+    "工资": [
+      "gōngzī",
+      "salary"
+    ],
+    "原来": [
+      "yuánlái",
+      "as it happens"
+    ],
+    "材料": [
+      "cáiliào",
+      "materials"
+    ],
+    "垫付": [
+      "diànfù",
+      "pay in advance"
+    ],
+    "支出": [
+      "zhīchū",
+      "expenditure"
+    ],
+    "缺口": [
+      "quēkǒu",
+      "shortfall"
+    ],
+    "周转": [
+      "zhōuzhuǎn",
+      "cash turnover"
+    ],
+    "变得": [
+      "biànde",
+      "become"
+    ],
+    "到账": [
+      "dàozhàng",
+      "reach an account"
+    ],
+    "着落": [
+      "zhuóluò",
+      "secured arrangement"
+    ],
+    "商量": [
+      "shāngliang",
+      "discuss"
+    ],
+    "同意": [
+      "tóngyì",
+      "agree"
+    ],
+    "关注": [
+      "guānzhù",
+      "focus on"
+    ],
+    "能否": [
+      "néngfǒu",
+      "whether can"
+    ],
+    "等待": [
+      "děngdài",
+      "wait"
+    ],
+    "设想": [
+      "shèxiǎng",
+      "imagine"
+    ],
+    "相邻": [
+      "xiānglín",
+      "neighboring"
+    ],
+    "更新": [
+      "gēngxīn",
+      "update"
+    ],
+    "单独": [
+      "dāndú",
+      "alone"
+    ],
+    "维修": [
+      "wéixiū",
+      "repair"
+    ],
+    "联合": [
+      "liánhé",
+      "join together"
+    ],
+    "买方": [
+      "mǎifāng",
+      "buyer"
+    ],
+    "议价": [
+      "yìjià",
+      "negotiate a price"
+    ],
+    "懂得": [
+      "dǒngde",
+      "know how"
+    ],
+    "卖方": [
+      "màifāng",
+      "seller"
+    ],
+    "培训": [
+      "péixùn",
+      "train"
+    ],
+    "当地": [
+      "dāngdì",
+      "local"
+    ],
+    "人员": [
+      "rényuán",
+      "personnel"
+    ],
+    "分配": [
+      "fēnpèi",
+      "allocate"
+    ],
+    "互补": [
+      "hùbǔ",
+      "complement each other"
+    ],
+    "各国": [
+      "gèguó",
+      "each country"
+    ],
+    "供应商": [
+      "gōngyìngshāng",
+      "supplier"
+    ],
+    "行动": [
+      "xíngdòng",
+      "action"
+    ],
+    "好处": [
+      "hǎochu",
+      "benefit"
+    ],
+    "分工": [
+      "fēngōng",
+      "division of work"
+    ],
+    "协商": [
+      "xiéshāng",
+      "negotiate"
+    ],
+    "寻找": [
+      "xúnzhǎo",
+      "look for"
+    ],
+    "留下": [
+      "liúxià",
+      "leave behind"
+    ],
+    "作用": [
+      "zuòyòng",
+      "effect"
+    ],
+    "造成": [
+      "zàochéng",
+      "cause"
+    ],
+    "回答": [
+      "huídá",
+      "answer"
+    ],
+    "保存": [
+      "bǎocún",
+      "save"
+    ],
+    "理由": [
+      "lǐyóu",
+      "reason"
+    ],
+    "熟悉": [
+      "shúxī",
+      "familiar"
+    ],
+    "问": [
+      "wèn",
+      "ask"
+    ],
+    "改": [
+      "gǎi",
+      "change"
+    ],
+    "变": [
+      "biàn",
+      "change"
+    ],
+    "倒": [
+      "dào",
+      "actually"
+    ],
+    "算": [
+      "suàn",
+      "calculate"
+    ],
+    "笔": [
+      "bǐ",
+      "transaction measure"
+    ],
+    "画": [
+      "huà",
+      "draw"
+    ],
+    "张": [
+      "zhāng",
+      "sheet measure"
+    ],
+    "次": [
+      "cì",
+      "time"
+    ],
+    "不用": [
+      "búyòng",
+      "need not"
+    ],
+    "接": [
+      "jiē",
+      "accept"
+    ],
+    "天气": [
+      "tiānqì",
+      "weather"
+    ],
+    "贵": [
+      "guì",
+      "expensive"
+    ],
+    "外国": [
+      "wàiguó",
+      "foreign country"
+    ],
+    "派": [
+      "pài",
+      "send"
+    ],
+    "谈": [
+      "tán",
+      "discuss"
+    ],
+    "合": [
+      "hé",
+      "combine"
+    ],
+    "家": [
+      "jiā",
+      "company measure"
+    ],
+    "国": [
+      "guó",
+      "country"
+    ],
+    "带来": [
+      "dàilái",
+      "bring"
+    ],
+    "出钱": [
+      "chūqián",
+      "contribute money"
+    ],
+    "放": [
+      "fàng",
+      "put"
+    ],
+    "只能": [
+      "zhǐnéng",
+      "can only"
+    ],
+    "拉": [
+      "lā",
+      "pull"
+    ],
+    "沿": [
+      "yán",
+      "along"
+    ],
+    "朝": [
+      "cháo",
+      "toward"
+    ],
+    "人们": [
+      "rénmen",
+      "people"
+    ],
+    "同样": [
+      "tóngyàng",
+      "same"
+    ],
+    "那颗": [
+      "nà kē",
+      "that star"
+    ],
+    "缺": [
+      "quē",
+      "lack"
+    ],
+    "段": [
+      "duàn",
+      "section measure"
+    ],
+    "条": [
+      "tiáo",
+      "item measure"
+    ],
+    "比如": [
+      "bǐrú",
+      "for example"
+    ],
+    "请": [
+      "qǐng",
+      "ask"
+    ],
+    "后面": [
+      "hòumiàn",
+      "behind"
+    ],
+    "份": [
+      "fèn",
+      "copy measure"
+    ],
+    "不要": [
+      "búyào",
+      "do not"
+    ],
+    "门口": [
+      "ménkǒu",
+      "entrance"
+    ],
+    "拿": [
+      "ná",
+      "take"
+    ],
+    "出": [
+      "chū",
+      "out"
+    ],
+    "一场": [
+      "yī chǎng",
+      "one event"
+    ],
+    "大家": [
+      "dàjiā",
+      "everyone"
+    ],
+    "付": [
+      "fù",
+      "pay"
+    ],
+    "进": [
+      "jìn",
+      "into"
+    ],
+    "传": [
+      "chuán",
+      "come through"
+    ],
+    "抱": [
+      "bào",
+      "hold"
+    ],
+    "教": [
+      "jiāo",
+      "teach"
+    ],
+    "拍": [
+      "pāi",
+      "take a photograph"
+    ],
+    "活动": [
+      "huódòng",
+      "activity"
+    ],
+    "阅读": [
+      "yuèdú",
+      "read"
+    ],
+    "原因": [
+      "yuányīn",
+      "reason"
+    ],
+    "经理": [
+      "jīnglǐ",
+      "manager"
+    ],
+    "工具": [
+      "gōngjù",
+      "tool"
+    ],
+    "认真": [
+      "rènzhēn",
+      "careful"
+    ],
+    "参加": [
+      "cānjiā",
+      "participate"
+    ],
+    "取消": [
+      "qǔxiāo",
+      "cancel"
+    ],
+    "准备": [
+      "zhǔnbèi",
+      "prepare"
+    ],
+    "可能": [
+      "kěnéng",
+      "possibly"
+    ],
+    "最近": [
+      "zuìjìn",
+      "recently"
+    ],
+    "周末": [
+      "zhōumò",
+      "weekend"
+    ],
+    "点头": [
+      "diǎntóu",
+      "nod"
+    ],
+    "有空": [
+      "yǒukòng",
+      "have free time"
+    ],
+    "回来": [
+      "huílái",
+      "come back"
+    ],
+    "开门": [
+      "kāimén",
+      "open the doors"
+    ],
+    "开始": [
+      "kāishǐ",
+      "begin"
+    ],
+    "同事": [
+      "tóngshì",
+      "colleague"
+    ],
+    "不同": [
+      "bùtóng",
+      "different"
+    ],
+    "一部分": [
+      "yī bùfen",
+      "a portion"
+    ],
+    "身体": [
+      "shēntǐ",
+      "body"
+    ],
+    "医生": [
+      "yīshēng",
+      "doctor"
+    ],
+    "整理": [
+      "zhěnglǐ",
+      "organize"
+    ],
+    "刚好": [
+      "gānghǎo",
+      "just enough"
+    ],
+    "上午": [
+      "shàngwǔ",
+      "morning"
+    ],
+    "下午": [
+      "xiàwǔ",
+      "afternoon"
+    ],
+    "星期六": [
+      "xīngqīliù",
+      "Saturday"
+    ]
+  }
+}
