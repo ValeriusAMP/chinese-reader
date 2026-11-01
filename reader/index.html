@@ -3,25 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>中文阅读器</title>
+<title>中文阅读器 · V·C</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg:          #0c0d14;
-  --surface:     #15161f;
-  --surface-2:   #1c1e2b;
+  --bg:          #0A0A0C;
+  --surface:     #16151c;
+  --surface-2:   #201e29;
   --border:      rgba(255,255,255,0.08);
-  --text:        #e8e8f0;
-  --text-muted:  #9a9ab2;
+  --text:        #EDE8DE;
+  --text-muted:  #aaa5b5;
   --accent:      #8b7cf6;
-  --accent-2:    #6ea8fe;
-  --accent-grad: linear-gradient(135deg, #8b7cf6, #6ea8fe);
+  --accent-2:    #b8a9e8;
+  --accent-grad: linear-gradient(135deg, #8070dd, #6854bf);
   --r:           12px;
   --zh: "PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",
         "Microsoft YaHei UI","Microsoft YaHei","STHeiti",
         "WenQuanYi Micro Hei",sans-serif;
-  --en: -apple-system,"Segoe UI","Helvetica Neue",sans-serif;
+  --en: Inter,-apple-system,"Segoe UI","Helvetica Neue",sans-serif;
 }
 
 html { font-size: 16px; }
@@ -37,7 +38,7 @@ body {
 #week-view {
   max-width: 660px;
   margin: 0 auto;
-  padding: 0 16px 100px;
+  padding: 0 20px max(28px, env(safe-area-inset-bottom));
 }
 
 .wk-hdr {
@@ -176,9 +177,9 @@ body {
   font-family: var(--en);
 }
 .tag.lvl {
-  background: rgba(110,168,254,0.1);
+  background: rgba(184,169,232,0.1);
   color: var(--accent-2);
-  border-color: rgba(110,168,254,0.2);
+  border-color: rgba(184,169,232,0.2);
 }
 .tag.done {
   background: rgba(139,124,246,0.15);
@@ -190,11 +191,13 @@ body {
 .day-card.done .done-icon { color: var(--accent); }
 
 .wk-foot {
-  position: fixed; bottom: 0; left: 0; right: 0;
-  padding: 12px 16px 20px;
+  position: relative;
+  margin-top: 24px;
+  padding: 20px 0 8px;
   display: flex; justify-content: center; align-items: center;
   gap: 10px; flex-wrap: wrap;
-  background: linear-gradient(to top, var(--bg) 70%, transparent);
+  background: transparent;
+  border-top: 1px solid var(--border);
   pointer-events: none;
 }
 .wk-foot button { pointer-events: all; }
@@ -242,7 +245,7 @@ body {
 
 .rd-hdr {
   position: sticky; top: 0; z-index: 5;
-  background: rgba(12,13,20,0.82);
+  background: rgba(10,10,12,0.96);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
@@ -311,14 +314,14 @@ ruby.word-name rt { color: var(--accent-2); }
 .word.unk {
   background: rgba(139,124,246,0.15);
   border-bottom: 2px solid var(--accent);
-  text-shadow: 0 0 14px rgba(139,124,246,0.55);
+  text-shadow: none;
 }
 
 /* Name tokens */
 .word.word-name {
   color: var(--accent-2);
 }
-.word.word-name:hover { background: rgba(110,168,254,0.11); }
+.word.word-name:hover { background: rgba(184,169,232,0.11); }
 .word.word-name.unk {
   color: var(--accent);
   background: rgba(139,124,246,0.15);
@@ -491,7 +494,7 @@ ruby.word-name rt { color: var(--accent-2); }
 .def-zh {
   font-size: 36px; font-weight: 700; line-height: 1.1;
   color: var(--accent);
-  text-shadow: 0 0 22px rgba(139,124,246,0.45);
+  text-shadow: none;
 }
 .def-py   { font-size: 16px; color: var(--accent-2); font-family: var(--en); margin-top: 5px; letter-spacing: .02em; }
 .def-gl   { font-size: 14px; color: var(--text-muted); font-family: var(--en); margin-top: 2px; }
@@ -521,7 +524,7 @@ ruby.word-name rt { color: var(--accent-2); }
 
 .rv-hdr {
   position: sticky; top: 0; z-index: 5;
-  background: rgba(12,13,20,0.82);
+  background: rgba(10,10,12,0.96);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
@@ -554,7 +557,7 @@ ruby.word-name rt { color: var(--accent-2); }
 .rv-zh-large {
   font-size: 56px; font-weight: 700;
   color: var(--accent); text-align: center;
-  text-shadow: 0 0 28px rgba(139,124,246,0.4);
+  text-shadow: none;
   padding: 20px 0 6px;
 }
 .rv-zh-py {
@@ -696,6 +699,61 @@ ruby.word-name rt { color: var(--accent-2); }
   color: #fbbf24;
   border-color: rgba(251,191,36,0.25);
 }
+
+/* V·C identity: crimson structure, lavender learning cues. */
+.day-num,.day-card.done .day-num{color:#f18b9e;background:rgba(200,16,46,.13);border:1px solid rgba(230,57,86,.30);box-shadow:0 0 14px rgba(200,16,46,.07)}
+.day-card{border-left:2px solid rgba(200,16,46,.32)}
+.day-card:hover{border-left-color:#e63956}
+.blk-lbl,.rv-format-lbl{color:#e997a6}
+.comp-block,.comment-blk{border-top:1px solid rgba(230,57,86,.30)}
+.art-title{border-left:2px solid #c8102e;padding-left:14px}
+#reading-view{isolation:isolate}
+#reading-view::before{content:'';position:fixed;right:max(20px,calc((100vw - 660px)/2 + 20px));top:28vh;width:clamp(180px,48vw,320px);aspect-ratio:1;background:url('assets/seal.svg') center/contain no-repeat;opacity:.035;pointer-events:none;z-index:-1}
+.art-wrap{position:relative}
+.wk-foot{border-top-color:rgba(200,16,46,.28)}
+@media(max-width:420px){#reading-view::before{right:12px;top:30vh;width:210px;opacity:.028}}
+
+@font-face{font-family:Inter;src:url('assets/fonts/inter-latin-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url('assets/fonts/inter-latin-500.woff2') format('woff2');font-weight:500 700;font-display:swap}
+@font-face{font-family:Playfair;src:url('assets/fonts/playfair-display-latin-500.woff2') format('woff2');font-weight:500;font-display:swap}
+:root{--border:rgba(237,232,222,.13);--crimson:#c8102e;--review-header-height:64px}
+body{background:radial-gradient(ellipse at 100% 100%,rgba(100,73,155,.10),transparent 65%),linear-gradient(135deg,#0a0a0c 10%,#0d0c12 55%,#14101e);background-attachment:fixed}
+.wk-hdr{gap:16px;padding:30px 0 24px;margin-bottom:24px;border-bottom:1px solid rgba(237,232,222,.13)}
+.wk-hdr::before{top:auto;bottom:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,#c8102e,rgba(200,16,46,.3) 45%,transparent);}
+
+.brand{display:flex;align-items:center;gap:14px;min-width:0;position:relative;z-index:1}
+.brand-logo{width:46px;height:44px;object-fit:contain;flex-shrink:0}
+.brand-caption{display:block;font-family:Playfair,Georgia,serif;font-size:18px;color:var(--text);margin-bottom:5px}
+.wk-hdr h1{font-size:19px;font-weight:600;line-height:1.4}
+.pill{flex-shrink:0;position:relative;z-index:1}
+.day-card{padding:18px 16px;border-width:1px;border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.16)}
+.card-title{white-space:normal;overflow:visible;line-height:1.6;overflow-wrap:anywhere}
+.card-tags{gap:6px;margin-top:7px}.tag{line-height:1.5}
+.day-card.done{box-shadow:0 0 16px rgba(139,124,246,.035)}
+.btn-export,.btn-copy{min-height:48px;border-radius:12px;font-size:14px;padding:12px 18px}
+.btn-export{box-shadow:0 3px 18px rgba(139,124,246,.18)}
+.btn-copy{box-shadow:none}.btn-rate.sel{box-shadow:0 0 12px rgba(139,124,246,.16)}
+.week-select{min-height:44px;font-size:16px}.week-picker{max-width:100%}
+.rd-hdr,.rv-hdr{padding:10px 16px;gap:12px;flex-wrap:wrap}
+.btn-back,.btn-close{min-width:44px;min-height:44px}.btn-back{display:inline-flex;align-items:center}
+.mini-logo{width:28px;height:28px;object-fit:contain;margin-left:auto;flex-shrink:0}
+.rd-tags{flex:1;min-width:0}.rv-prog-text{flex:1;min-width:0}
+.rv-prog-bar{top:var(--review-header-height)}
+#reading-view,#rv-view{background:linear-gradient(145deg,#0a0a0c,#100e17)}
+.art-text{color:#ede8de}.word.unk{background:rgba(139,124,246,.14)}
+.art-wrap{padding-bottom:calc(var(--definition-height,0px) + 40px + env(safe-area-inset-bottom,0px))}
+#reading-view{scroll-padding-bottom:calc(var(--definition-height,0px) + 24px)}
+#def-panel{max-height:52dvh;overflow-y:auto;transition:transform .2s ease}
+.def-row>div{min-width:0}.def-zh{overflow-wrap:anywhere;font-size:clamp(24px,6vw,36px);line-height:1.4}.def-gl,.def-py{overflow-wrap:anywhere}
+.rv-match-cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.rv-match-item,.rv-opt{overflow-wrap:anywhere;min-height:48px}
+.rv-si{flex-wrap:wrap}.rv-si-g{min-width:120px;overflow-wrap:anywhere}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #e63956;outline-offset:4px}
+@keyframes card-arrive{from{opacity:.25;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.day-card.arrive{animation:card-arrive .65s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--arrival-delay,0ms)}
+@media(max-width:420px){#week-view{padding-left:16px;padding-right:16px}.brand{gap:10px}.brand-logo{width:36px;height:38px}.brand-caption{font-size:16px}.wk-hdr h1{font-size:18px}.wk-foot{display:grid;grid-template-columns:1fr}.wk-foot button{width:100%}.day-card{gap:10px;padding:15px 12px}.pill{font-size:12px;padding:4px 9px}.rd-hdr,.rv-hdr{padding-left:12px;padding-right:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
 </style>
 </head>
 <body>
@@ -703,7 +761,7 @@ ruby.word-name rt { color: var(--accent-2); }
 <!-- ══ WEEK VIEW ═══════════════════════════════════════════ -->
 <div id="week-view">
   <div class="wk-hdr">
-    <h1 id="wk-title">中文阅读器</h1>
+    <div class="brand"><img class="brand-logo" src="assets/logo.svg" alt="V·C"><div><span class="brand-caption">Chinese Reading</span><h1 id="wk-title">中文阅读器</h1></div></div>
     <span class="pill" id="wk-pill">— / —</span>
   </div>
   <div class="week-picker" id="week-picker">
@@ -725,7 +783,7 @@ ruby.word-name rt { color: var(--accent-2); }
 <div id="reading-view">
   <div class="rd-hdr">
     <button class="btn-back" id="btn-back">← 返回</button>
-    <div class="rd-tags" id="rd-tags"></div>
+    <div class="rd-tags" id="rd-tags"></div><img class="mini-logo" src="assets/logo.svg" alt="V·C">
   </div>
   <div class="art-wrap">
     <h2 class="art-title" id="art-title"></h2>
@@ -740,7 +798,7 @@ ruby.word-name rt { color: var(--accent-2); }
 <div id="rv-view">
   <div class="rv-hdr">
     <button class="btn-back" id="btn-back-rv">← 返回</button>
-    <span class="rv-prog-text" id="rv-prog-text"></span>
+    <span class="rv-prog-text" id="rv-prog-text"></span><img class="mini-logo" src="assets/logo.svg" alt="V·C">
   </div>
   <div class="rv-prog-bar"><div class="rv-prog-fill" id="rv-prog-fill" style="width:0%"></div></div>
   <div class="rv-body" id="rv-body"></div>
@@ -1796,6 +1854,20 @@ document.getElementById('art-text').addEventListener('click', function(e) {
 
 init();
 }());
+</script>
+
+<script>
+(function(){
+ var list=document.getElementById('day-list');
+ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('arrive');observer.unobserve(entry.target);}});},{threshold:.05});
+  function observeCards(){list.querySelectorAll('.day-card:not([data-observed])').forEach(function(card,index){card.dataset.observed='true';card.style.setProperty('--arrival-delay',Math.min(index*55,220)+'ms');observer.observe(card);});}
+  new MutationObserver(observeCards).observe(list,{childList:true});observeCards();
+ }
+ function sizes(){var header=document.querySelector('.rv-hdr'),panel=document.getElementById('def-panel');document.documentElement.style.setProperty('--review-header-height',header.getBoundingClientRect().height+'px');document.documentElement.style.setProperty('--definition-height',panel.classList.contains('open')?panel.getBoundingClientRect().height+'px':'0px');}
+ if('ResizeObserver' in window){var resize=new ResizeObserver(sizes);resize.observe(document.querySelector('.rv-hdr'));resize.observe(document.getElementById('def-panel'));}
+ new MutationObserver(sizes).observe(document.getElementById('def-panel'),{attributes:true,attributeFilter:['class']});window.addEventListener('resize',sizes);sizes();
+})();
 </script>
 </body>
 </html>
