@@ -1,0 +1,59 @@
+{
+  "week": 11,
+  "articles": [
+    {
+      "id": "w11d1",
+      "day": 1,
+      "type": "dialogue",
+      "topic": "philosophy",
+      "title": "改口，就是没有立场吗？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w11d2",
+      "day": 2,
+      "type": "article",
+      "topic": "finance",
+      "title": "月费便宜，为什么账单却变多了？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w11d3",
+      "day": 3,
+      "type": "article",
+      "topic": "geopolitics",
+      "title": "多一条运输路线，就能少一点被动吗？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w11d4",
+      "day": 4,
+      "type": "dialogue",
+      "topic": "AI",
+      "title": "这周的AI新闻：世界模型在学什么？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w11d5",
+      "day": 5,
+      "type": "article",
+      "topic": "compliance",
+      "title": "项目结束了，谁还能打开文件？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w11d6",
+      "day": 6,
+      "type": "story",
+      "topic": "history",
+      "title": "《雨夜驿站》第一章：没有送出的信",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w11d7",
+      "day": 7,
+      "type": "review",
+      "title": "复习"
+    }
+  ]
+}

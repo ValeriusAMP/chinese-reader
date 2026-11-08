@@ -1,0 +1,973 @@
+{
+  "id": "w11d3",
+  "week": 11,
+  "day": 3,
+  "type": "article",
+  "topic": "geopolitics",
+  "register": "formal",
+  "target_level": "HSK5",
+  "title": "多一条运输路线，就能少一点被动吗？",
+  "stretch_words": [
+    "试运",
+    "衔接",
+    "备选"
+  ],
+  "review_words": [
+    "分散",
+    "重塑",
+    "依赖"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "公司一开始就把所有订单转到了新港口。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "试走新路线时，团队遇到了什么问题？",
+      "options": [
+        "客户突然取消订单",
+        "卡车全都无法出发",
+        "家具全部需要维修",
+        "仓库没有准备就绪"
+      ],
+      "answer_index": 3
+    },
+    {
+      "type": "multiple_choice",
+      "q": "新旧路线都能使用，主要给公司带来什么？",
+      "options": [
+        "运输受阻时多一种选择",
+        "所有运输费用自动下降",
+        "不必再与供应商联系",
+        "从此不用安排运输时间"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "scenario_note": "Fictional business example illustrating route diversification; no current country-specific claim.",
+  "tokens": [
+    {
+      "t": "一家"
+    },
+    {
+      "t": "出口",
+      "py": "chūkǒu",
+      "g": "export"
+    },
+    {
+      "t": "家具",
+      "py": "jiājù",
+      "g": "furniture"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "过去",
+      "py": "guòqù",
+      "g": "go over"
+    },
+    {
+      "t": "总",
+      "py": "zǒng",
+      "g": "always"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "货物",
+      "py": "huòwù",
+      "g": "goods"
+    },
+    {
+      "t": "送"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "同"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "港口",
+      "py": "gǎngkǒu",
+      "g": "port/harbor",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这条",
+      "py": "zhè tiáo",
+      "g": "this"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "最近",
+      "py": "zuìjìn",
+      "g": "recently"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "运费",
+      "py": "yùnfèi",
+      "g": "shipping cost"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "最低",
+      "py": "zuìdī",
+      "g": "lowest"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "可是",
+      "py": "kěshì",
+      "g": "but"
+    },
+    {
+      "t": "一次"
+    },
+    {
+      "t": "道路",
+      "py": "dàolù",
+      "g": "road"
+    },
+    {
+      "t": "维修",
+      "py": "wéixiū",
+      "g": "repair"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "卡车",
+      "py": "kǎchē",
+      "g": "truck"
+    },
+    {
+      "t": "停"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "天"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "太"
+    },
+    {
+      "t": "依赖",
+      "py": "yīlài",
+      "g": "dependence"
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "条",
+      "py": "tiáo",
+      "g": "item measure"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "经理",
+      "py": "jīnglǐ",
+      "g": "manager"
+    },
+    {
+      "t": "设想",
+      "py": "shèxiǎng",
+      "g": "imagine"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "如果"
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "找",
+      "py": "zhǎo",
+      "g": "find"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "港口",
+      "py": "gǎngkǒu",
+      "g": "port/harbor",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "风险",
+      "py": "fēngxiǎn",
+      "g": "risk"
+    },
+    {
+      "t": "分散",
+      "py": "fēnsàn",
+      "g": "spread out; diversify"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "另"
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "座"
+    },
+    {
+      "t": "港口",
+      "py": "gǎngkǒu",
+      "g": "port/harbor",
+      "domain": true
+    },
+    {
+      "t": "更"
+    },
+    {
+      "t": "远"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "绕行",
+      "py": "ràoxíng",
+      "g": "take a detour"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "增加",
+      "py": "zēngjiā",
+      "g": "increase"
+    },
+    {
+      "t": "费用",
+      "py": "fèiyòng",
+      "g": "expense"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "立刻",
+      "py": "lìkè",
+      "g": "immediately"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "所有",
+      "py": "suǒyǒu",
+      "g": "all"
+    },
+    {
+      "t": "订单",
+      "py": "dìngdān",
+      "g": "order"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "转过去",
+      "py": "zhuǎn guòqu",
+      "g": "transfer over"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "而是",
+      "py": "érshì",
+      "g": "but rather"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "安排",
+      "py": "ānpái",
+      "g": "arrangement"
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "小"
+    },
+    {
+      "t": "批"
+    },
+    {
+      "t": "货物",
+      "py": "huòwù",
+      "g": "goods"
+    },
+    {
+      "t": "试走",
+      "py": "shì zǒu",
+      "g": "try a route"
+    },
+    {
+      "t": "这条",
+      "py": "zhè tiáo",
+      "g": "this"
+    },
+    {
+      "t": "备选",
+      "py": "bèixuǎn",
+      "g": "alternative"
+    },
+    {
+      "t": "路线",
+      "py": "lùxiàn",
+      "g": "route"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "试运",
+      "py": "shìyùn",
+      "g": "trial shipment"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "卡车",
+      "py": "kǎchē",
+      "g": "truck"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "仓库",
+      "py": "cāngkù",
+      "g": "warehouse"
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "准备",
+      "py": "zhǔnbèi",
+      "g": "prepare"
+    },
+    {
+      "t": "好"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "换"
+    },
+    {
+      "t": "条",
+      "py": "tiáo",
+      "g": "item measure"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "并"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "等于",
+      "py": "děngyú",
+      "g": "equal; mean"
+    },
+    {
+      "t": "问题"
+    },
+    {
+      "t": "全部",
+      "py": "quánbù",
+      "g": "all"
+    },
+    {
+      "t": "解决",
+      "py": "jiějué",
+      "g": "solve"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "港口",
+      "py": "gǎngkǒu",
+      "g": "port/harbor",
+      "domain": true
+    },
+    {
+      "t": "、",
+      "punct": true
+    },
+    {
+      "t": "仓库",
+      "py": "cāngkù",
+      "g": "warehouse"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "供应商",
+      "py": "gōngyìngshāng",
+      "g": "supplier",
+      "domain": true
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "必须"
+    },
+    {
+      "t": "衔接",
+      "py": "xiánjiē",
+      "g": "coordinate; link"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "中间",
+      "py": "zhōngjiān",
+      "g": "middle"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "留出",
+      "py": "liúchū",
+      "g": "leave room"
+    },
+    {
+      "t": "缓冲",
+      "py": "huǎnchōng",
+      "g": "buffer"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "几"
+    },
+    {
+      "t": "次",
+      "py": "cì",
+      "g": "time"
+    },
+    {
+      "t": "测试",
+      "py": "cèshì",
+      "g": "test"
+    },
+    {
+      "t": "以后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "哪些",
+      "py": "nǎxiē",
+      "g": "which ones"
+    },
+    {
+      "t": "订单",
+      "py": "dìngdān",
+      "g": "order"
+    },
+    {
+      "t": "走"
+    },
+    {
+      "t": "旧"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "哪些",
+      "py": "nǎxiē",
+      "g": "which ones"
+    },
+    {
+      "t": "走"
+    },
+    {
+      "t": "新"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这种",
+      "py": "zhèzhǒng",
+      "g": "this kind of"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "不会",
+      "py": "bú huì",
+      "g": "will not"
+    },
+    {
+      "t": "一夜",
+      "py": "yī yè",
+      "g": "overnight"
+    },
+    {
+      "t": "之间",
+      "py": "zhījiān",
+      "g": "between"
+    },
+    {
+      "t": "重塑",
+      "py": "chóngsù",
+      "g": "reshape"
+    },
+    {
+      "t": "整个",
+      "py": "zhěnggè",
+      "g": "whole"
+    },
+    {
+      "t": "地区",
+      "py": "dìqū",
+      "g": "region"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "贸易",
+      "py": "màoyì",
+      "g": "trade"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "一家"
+    },
+    {
+      "t": "企业",
+      "py": "qǐyè",
+      "g": "enterprise"
+    },
+    {
+      "t": "少"
+    },
+    {
+      "t": "一点"
+    },
+    {
+      "t": "被动",
+      "py": "bèidòng",
+      "g": "passive"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "一些"
+    },
+    {
+      "t": "国家",
+      "py": "guójiā",
+      "g": "nations"
+    },
+    {
+      "t": "来说",
+      "py": "láishuō",
+      "g": "for"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "建设",
+      "py": "jiànshè",
+      "g": "construction"
+    },
+    {
+      "t": "新"
+    },
+    {
+      "t": "港口",
+      "py": "gǎngkǒu",
+      "g": "port/harbor",
+      "domain": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "类似",
+      "py": "lèisì",
+      "g": "similar"
+    },
+    {
+      "t": "考虑",
+      "py": "kǎolǜ",
+      "g": "considering"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "离"
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "更"
+    },
+    {
+      "t": "近"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "遇到",
+      "py": "yùdào",
+      "g": "encounter"
+    },
+    {
+      "t": "问题"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "有没有",
+      "py": "yǒu méi yǒu",
+      "g": "whether or not there is"
+    },
+    {
+      "t": "别的",
+      "py": "bié de",
+      "g": "other"
+    },
+    {
+      "t": "选择",
+      "py": "xuǎnzé",
+      "g": "options"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "选择",
+      "py": "xuǎnzé",
+      "g": "options"
+    },
+    {
+      "t": "增加",
+      "py": "zēngjiā",
+      "g": "increase"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "仍然",
+      "py": "réngrán",
+      "g": "still"
+    },
+    {
+      "t": "需要"
+    },
+    {
+      "t": "比较",
+      "py": "bǐjiào",
+      "g": "relatively"
+    },
+    {
+      "t": "成本",
+      "py": "chéngběn",
+      "g": "cost"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "实际",
+      "py": "shíjì",
+      "g": "practical"
+    },
+    {
+      "t": "效果",
+      "py": "xiàoguǒ",
+      "g": "results"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

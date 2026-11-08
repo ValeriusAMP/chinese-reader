@@ -1,0 +1,1015 @@
+{
+  "id": "w11d5",
+  "week": 11,
+  "day": 5,
+  "type": "article",
+  "topic": "compliance",
+  "register": "professional",
+  "target_level": "HSK5",
+  "title": "项目结束了，谁还能打开文件？",
+  "stretch_words": [
+    "权限",
+    "留痕",
+    "撤回"
+  ],
+  "review_words": [
+    "依据",
+    "保存",
+    "处理"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "员工以前因为参加合作而得到了访问权限。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "按照团队的新规则，项目延长时应该怎样做？",
+      "options": [
+        "永久开放所有文件",
+        "立即删除客户资料",
+        "让员工自行决定",
+        "重新确认访问需要"
+      ],
+      "answer_index": 3
+    },
+    {
+      "type": "multiple_choice",
+      "q": "经理所说的“留痕”主要是指什么？",
+      "options": [
+        "留下关键决定的记录",
+        "保留每个闲置的账户",
+        "增加所有同事的权限",
+        "把文件放在公开网页"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "scenario_note": "Fictional internal access-management case; this is an illustrative company process, not a statement of legal requirements.",
+  "tokens": [
+    {
+      "t": "项目",
+      "py": "xiàngmù",
+      "g": "project"
+    },
+    {
+      "t": "结束",
+      "py": "jiéshù",
+      "g": "end"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "一位",
+      "py": "yīwèi",
+      "g": "a"
+    },
+    {
+      "t": "员工",
+      "py": "yuángōng",
+      "g": "employee"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "仍然",
+      "py": "réngrán",
+      "g": "still"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "打开"
+    },
+    {
+      "t": "另一个",
+      "py": "lìng yī ge",
+      "g": "another"
+    },
+    {
+      "t": "部门",
+      "py": "bùmén",
+      "g": "department"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "客户",
+      "py": "kèhù",
+      "g": "customer"
+    },
+    {
+      "t": "文件",
+      "py": "wénjiàn",
+      "g": "document"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "以前"
+    },
+    {
+      "t": "参加",
+      "py": "cānjiā",
+      "g": "participate"
+    },
+    {
+      "t": "过"
+    },
+    {
+      "t": "合作",
+      "py": "hézuò",
+      "g": "cooperation"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "所以"
+    },
+    {
+      "t": "得到"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "访问",
+      "py": "fǎngwèn",
+      "g": "access"
+    },
+    {
+      "t": "权限",
+      "py": "quánxiàn",
+      "g": "access permission",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "可是",
+      "py": "kěshì",
+      "g": "but"
+    },
+    {
+      "t": "合作",
+      "py": "hézuò",
+      "g": "cooperation"
+    },
+    {
+      "t": "早已",
+      "py": "zǎoyǐ",
+      "g": "long since"
+    },
+    {
+      "t": "结束",
+      "py": "jiéshù",
+      "g": "end"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "这项",
+      "py": "zhè xiàng",
+      "g": "this item"
+    },
+    {
+      "t": "权限",
+      "py": "quánxiàn",
+      "g": "access permission",
+      "domain": true
+    },
+    {
+      "t": "是否",
+      "py": "shìfǒu",
+      "g": "whether"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "需要"
+    },
+    {
+      "t": "保留",
+      "py": "bǎoliú",
+      "g": "retain"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "开会",
+      "py": "kāihuì",
+      "g": "hold a meeting"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "经理",
+      "py": "jīnglǐ",
+      "g": "manager"
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "应该"
+    },
+    {
+      "t": "负责",
+      "py": "fùzé",
+      "g": "take responsibility"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "而是",
+      "py": "érshì",
+      "g": "but rather"
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "shows"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "文件",
+      "py": "wénjiàn",
+      "g": "document"
+    },
+    {
+      "t": "放在"
+    },
+    {
+      "t": "哪里"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "打开"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "当初",
+      "py": "dāngchū",
+      "g": "originally"
+    },
+    {
+      "t": "批准",
+      "py": "pīzhǔn",
+      "g": "approve"
+    },
+    {
+      "t": "访问",
+      "py": "fǎngwèn",
+      "g": "access"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "依据",
+      "py": "yījù",
+      "g": "basis"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "处理",
+      "py": "chǔlǐ",
+      "g": "handle"
+    },
+    {
+      "t": "不再",
+      "py": "bù zài",
+      "g": "no longer"
+    },
+    {
+      "t": "需要"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "访问",
+      "py": "fǎngwèn",
+      "g": "access"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "其他"
+    },
+    {
+      "t": "项目",
+      "py": "xiàngmù",
+      "g": "project"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "为了",
+      "py": "wèile",
+      "g": "in order to"
+    },
+    {
+      "t": "避免",
+      "py": "bìmiǎn",
+      "g": "avoid"
+    },
+    {
+      "t": "以后"
+    },
+    {
+      "t": "重复",
+      "py": "chóngfù",
+      "g": "repeat"
+    },
+    {
+      "t": "出现",
+      "py": "chūxiàn",
+      "g": "appeared"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "制定",
+      "py": "zhìdìng",
+      "g": "setting"
+    },
+    {
+      "t": "一条"
+    },
+    {
+      "t": "内部",
+      "py": "nèibù",
+      "g": "interior"
+    },
+    {
+      "t": "规则",
+      "py": "guīzé",
+      "g": "rules"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "开通",
+      "py": "kāitōng",
+      "g": "enable access"
+    },
+    {
+      "t": "权限",
+      "py": "quánxiàn",
+      "g": "access permission",
+      "domain": true
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "写明",
+      "py": "xiěmíng",
+      "g": "state in writing"
+    },
+    {
+      "t": "用途",
+      "py": "yòngtú",
+      "g": "purpose"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "结束",
+      "py": "jiéshù",
+      "g": "end"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果"
+    },
+    {
+      "t": "项目",
+      "py": "xiàngmù",
+      "g": "project"
+    },
+    {
+      "t": "延长",
+      "py": "yáncháng",
+      "g": "extend"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "重新",
+      "py": "chóngxīn",
+      "g": "anew"
+    },
+    {
+      "t": "确认",
+      "py": "quèrèn",
+      "g": "to confirm"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果"
+    },
+    {
+      "t": "工作"
+    },
+    {
+      "t": "已经"
+    },
+    {
+      "t": "完成",
+      "py": "wánchéng",
+      "g": "complete"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "及时",
+      "py": "jíshí",
+      "g": "promptly"
+    },
+    {
+      "t": "撤回",
+      "py": "chèhuí",
+      "g": "withdraw"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "而"
+    },
+    {
+      "t": "不是"
+    },
+    {
+      "t": "一直"
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "员工",
+      "py": "yuángōng",
+      "g": "employee"
+    },
+    {
+      "t": "主动",
+      "py": "zhǔdòng",
+      "g": "proactively/on one's own initiative"
+    },
+    {
+      "t": "提醒",
+      "py": "tíxǐng",
+      "g": "remind"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "这样"
+    },
+    {
+      "t": "会不会",
+      "py": "huì bu huì",
+      "g": "will it"
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "很多"
+    },
+    {
+      "t": "手续",
+      "py": "shǒuxù",
+      "g": "procedure"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "经理",
+      "py": "jīnglǐ",
+      "g": "manager"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "recording"
+    },
+    {
+      "t": "不必",
+      "py": "búbì",
+      "g": "need not"
+    },
+    {
+      "t": "复杂",
+      "py": "fùzá",
+      "g": "complex"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "关键",
+      "py": "guānjiàn",
+      "g": "critical"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "留痕",
+      "py": "liúhén",
+      "g": "leave a record",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "批准",
+      "py": "pīzhǔn",
+      "g": "approve"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "应该"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "查到",
+      "py": "chádào",
+      "g": "find in records"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "相关",
+      "py": "xiāngguān",
+      "g": "relevant"
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "recording"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "按",
+      "py": "àn",
+      "g": "according to"
+    },
+    {
+      "t": "公司"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "规则",
+      "py": "guīzé",
+      "g": "rules"
+    },
+    {
+      "t": "保存",
+      "py": "bǎocún",
+      "g": "save"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "一周",
+      "py": "yī zhōu",
+      "g": "one week"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "旧"
+    },
+    {
+      "t": "项目",
+      "py": "xiàngmù",
+      "g": "project"
+    },
+    {
+      "t": "测试",
+      "py": "cèshì",
+      "g": "test"
+    },
+    {
+      "t": "新"
+    },
+    {
+      "t": "方法"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他们"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "清楚",
+      "py": "qīngchu",
+      "g": "clear"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "结束",
+      "py": "jiéshù",
+      "g": "end"
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "比"
+    },
+    {
+      "t": "一句",
+      "py": "yī jù",
+      "g": "one sentence"
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "注意",
+      "py": "zhùyì",
+      "g": "pay attention to"
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "更"
+    },
+    {
+      "t": "有用",
+      "py": "yǒuyòng",
+      "g": "useful"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "工作"
+    },
+    {
+      "t": "流程",
+      "py": "liúchéng",
+      "g": "process"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "改进",
+      "py": "gǎijìn",
+      "g": "improve"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "接下来",
+      "py": "jiēxiàlái",
+      "g": "next"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "观察",
+      "py": "guānchá",
+      "g": "observe"
+    },
+    {
+      "t": "是否",
+      "py": "shìfǒu",
+      "g": "whether"
+    },
+    {
+      "t": "方便",
+      "py": "fāngbiàn",
+      "g": "convenient"
+    },
+    {
+      "t": "执行",
+      "py": "zhíxíng",
+      "g": "carrying out"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

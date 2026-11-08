@@ -1,0 +1,1142 @@
+{
+  "id": "w11d1",
+  "week": 11,
+  "day": 1,
+  "type": "dialogue",
+  "topic": "philosophy",
+  "register": "informal",
+  "target_level": "HSK5",
+  "title": "改口，就是没有立场吗？",
+  "stretch_words": [
+    "武断",
+    "核实",
+    "措辞"
+  ],
+  "review_words": [
+    "证据",
+    "固执",
+    "调整"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "朋友后来发现，照片里的是装修通知。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "朋友为什么说自己昨天太武断了？",
+      "options": [
+        "没有核实就下判断",
+        "没有拍照就去书店",
+        "没有通知就改时间",
+        "没有立场就换工作"
+      ],
+      "answer_index": 0
+    },
+    {
+      "type": "multiple_choice",
+      "q": "两人最后打算怎么处理已经转发的消息？",
+      "options": [
+        "等待书店主动回复",
+        "向收到消息的人解释",
+        "要求家人保留照片",
+        "把装修通知藏起来"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "tokens": [
+    {
+      "t": "午饭",
+      "py": "wǔfàn",
+      "g": "lunch"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "昨天"
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "家",
+      "py": "jiā",
+      "g": "company measure"
+    },
+    {
+      "t": "书店",
+      "py": "shūdiàn",
+      "g": "bookshop"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "关门",
+      "py": "guānmén",
+      "g": "close down"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "今天"
+    },
+    {
+      "t": "又"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "不会",
+      "py": "bú huì",
+      "g": "will not"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "怎么"
+    },
+    {
+      "t": "总",
+      "py": "zǒng",
+      "g": "always"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "改口",
+      "py": "gǎikǒu",
+      "g": "change what one says"
+    },
+    {
+      "t": "呀"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "朋友",
+      "py": "péngyou",
+      "g": "friend"
+    },
+    {
+      "t": "放下",
+      "py": "fàngxià",
+      "g": "let go"
+    },
+    {
+      "t": "手机",
+      "py": "shǒujī",
+      "g": "mobile phone"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "当初",
+      "py": "dāngchū",
+      "g": "originally"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "看"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一张"
+    },
+    {
+      "t": "照片",
+      "py": "zhàopiàn",
+      "g": "photograph"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "后来",
+      "py": "hòulái",
+      "g": "later"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "装修",
+      "py": "zhuāngxiū",
+      "g": "renovate"
+    },
+    {
+      "t": "通知",
+      "py": "tōngzhī",
+      "g": "notification"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "可"
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "昨天"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "很"
+    },
+    {
+      "t": "肯定",
+      "py": "kěndìng",
+      "g": "certain"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "太"
+    },
+    {
+      "t": "武断",
+      "py": "wǔduàn",
+      "g": "jump to conclusions"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "核实",
+      "py": "héshí",
+      "g": "verify"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "下"
+    },
+    {
+      "t": "判断",
+      "py": "pànduàn",
+      "g": "judge"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "转给",
+      "py": "zhuǎn gěi",
+      "g": "forward to"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "别人"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "告诉"
+    },
+    {
+      "t": "他们"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "原来",
+      "py": "yuánlái",
+      "g": "as it happens"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "说法",
+      "py": "shuōfǎ",
+      "g": "idea"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "准确",
+      "py": "zhǔnquè",
+      "g": "accurate"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "以后"
+    },
+    {
+      "t": "是不是",
+      "py": "shìbushì",
+      "g": "is it or not"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "别"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "朋友",
+      "py": "péngyou",
+      "g": "friend"
+    },
+    {
+      "t": "摇头",
+      "py": "yáotóu",
+      "g": "shake one’s head"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "不用",
+      "py": "búyòng",
+      "g": "need not"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "看"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "shows"
+    },
+    {
+      "t": "哪些",
+      "py": "nǎxiē",
+      "g": "which ones"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "清楚",
+      "py": "qīngchu",
+      "g": "clear"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "措辞",
+      "py": "cuòcí",
+      "g": "wording"
+    },
+    {
+      "t": "留",
+      "py": "liú",
+      "g": "leave"
+    },
+    {
+      "t": "一点"
+    },
+    {
+      "t": "余地",
+      "py": "yúdì",
+      "g": "room/margin"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "别"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "猜测",
+      "py": "cāicè",
+      "g": "guess"
+    },
+    {
+      "t": "当成",
+      "py": "dàngchéng",
+      "g": "treat as"
+    },
+    {
+      "t": "事实",
+      "py": "shìshí",
+      "g": "fact"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "所以"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "改口",
+      "py": "gǎikǒu",
+      "g": "change what one says"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "一定"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "立场",
+      "py": "lìchǎng",
+      "g": "position/stance"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "啊"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "新"
+    },
+    {
+      "t": "证据",
+      "py": "zhèngjù",
+      "g": "evidence"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjusted"
+    },
+    {
+      "t": "看法",
+      "py": "kànfǎ",
+      "g": "viewpoint"
+    },
+    {
+      "t": "很"
+    },
+    {
+      "t": "正常",
+      "py": "zhèngcháng",
+      "g": "normal"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "为了",
+      "py": "wèile",
+      "g": "in order to"
+    },
+    {
+      "t": "显得",
+      "py": "xiǎnde",
+      "g": "appear"
+    },
+    {
+      "t": "一直"
+    },
+    {
+      "t": "正确",
+      "py": "zhèngquè",
+      "g": "correct"
+    },
+    {
+      "t": "而"
+    },
+    {
+      "t": "拒绝",
+      "py": "jùjué",
+      "g": "reject"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "容易",
+      "py": "róngyì",
+      "g": "tend to"
+    },
+    {
+      "t": "变得",
+      "py": "biànde",
+      "g": "become"
+    },
+    {
+      "t": "固执",
+      "py": "gùzhí",
+      "g": "stubborn"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "昨天"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "发给",
+      "py": "fā gěi",
+      "g": "send to"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "家人",
+      "py": "jiārén",
+      "g": "family members"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "一起"
+    },
+    {
+      "t": "解释",
+      "py": "jiěshì",
+      "g": "explain"
+    },
+    {
+      "t": "清楚",
+      "py": "qīngchu",
+      "g": "clear"
+    },
+    {
+      "t": "吧"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "承认",
+      "py": "chéngrèn",
+      "g": "admit"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "弄错",
+      "py": "nòngcuò",
+      "g": "get wrong"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "虽然"
+    },
+    {
+      "t": "有点",
+      "py": "yǒudiǎn",
+      "g": "somewhat"
+    },
+    {
+      "t": "不好意思",
+      "py": "bù hǎoyìsi",
+      "g": "embarrassed"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "比"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "继续",
+      "py": "jìxù",
+      "g": "continue"
+    },
+    {
+      "t": "相信",
+      "py": "xiāngxìn",
+      "g": "believe"
+    },
+    {
+      "t": "错误",
+      "py": "cuòwù",
+      "g": "mistake"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "好"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "约定",
+      "py": "yuēdìng",
+      "g": "agree"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "下次",
+      "py": "xià cì",
+      "g": "next time"
+    },
+    {
+      "t": "转发",
+      "py": "zhuǎnfā",
+      "g": "forward a message"
+    },
+    {
+      "t": "前"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "日期",
+      "py": "rìqī",
+      "g": "date"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "来源",
+      "py": "láiyuán",
+      "g": "source"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "遇到",
+      "py": "yùdào",
+      "g": "encounter"
+    },
+    {
+      "t": "模糊",
+      "py": "móhu",
+      "g": "blurry/unclear"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "照片",
+      "py": "zhàopiàn",
+      "g": "photograph"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "直接",
+      "py": "zhíjiē",
+      "g": "directly"
+    },
+    {
+      "t": "联系",
+      "py": "liánxì",
+      "g": "connection"
+    },
+    {
+      "t": "书店",
+      "py": "shūdiàn",
+      "g": "bookshop"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "核实",
+      "py": "héshí",
+      "g": "verify"
+    },
+    {
+      "t": "通知",
+      "py": "tōngzhī",
+      "g": "notification"
+    },
+    {
+      "t": "内容",
+      "py": "nèiróng",
+      "g": "content"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "判断",
+      "py": "pànduàn",
+      "g": "judge"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "是否",
+      "py": "shìfǒu",
+      "g": "whether"
+    },
+    {
+      "t": "可靠",
+      "py": "kěkào",
+      "g": "reliable"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "需要"
+    },
+    {
+      "t": "具体",
+      "py": "jùtǐ",
+      "g": "specific"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "依据",
+      "py": "yījù",
+      "g": "basis"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "看"
+    },
+    {
+      "t": "语气",
+      "py": "yǔqì",
+      "g": "tone of voice"
+    },
+    {
+      "t": "是否",
+      "py": "shìfǒu",
+      "g": "whether"
+    },
+    {
+      "t": "肯定",
+      "py": "kěndìng",
+      "g": "certain"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

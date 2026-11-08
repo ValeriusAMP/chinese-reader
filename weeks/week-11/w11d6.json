@@ -1,0 +1,1083 @@
+{
+  "id": "w11d6",
+  "week": 11,
+  "day": 6,
+  "type": "story",
+  "topic": "history",
+  "register": "narrative",
+  "target_level": "HSK5",
+  "title": "《雨夜驿站》第一章：没有送出的信",
+  "stretch_words": [
+    "浸湿",
+    "辨认",
+    "迟疑"
+  ],
+  "review_words": [
+    "线索",
+    "怀疑",
+    "承诺"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "沈宁到达驿站时，前方的桥已经被大水冲坏。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "许伯提出的另一条路有什么特点？",
+      "options": [
+        "可以直接走过坏桥",
+        "需要多走两个时辰",
+        "必须等到雨停才能走",
+        "通向城里的另一家店"
+      ],
+      "answer_index": 1
+    },
+    {
+      "type": "multiple_choice",
+      "q": "沈宁在灯下发现了什么异常？",
+      "options": [
+        "地图已经不在包裹里",
+        "毛巾上写着收信人姓名",
+        "公文上有两处不同印章",
+        "许伯手里的灯早已熄灭"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "setting_note": "The Ming-dynasty relay-station function is historical; characters, damaged bridge and letter mystery are fictional.",
+  "tokens": [
+    {
+      "t": "明代",
+      "py": "Míngdài",
+      "g": "Ming dynasty"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "雨夜",
+      "py": "yǔyè",
+      "g": "rainy night"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "年轻",
+      "py": "niánqīng",
+      "g": "young"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "信使",
+      "py": "xìnshǐ",
+      "g": "courier",
+      "domain": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "赶到",
+      "py": "gǎndào",
+      "g": "hurry to arrive"
+    },
+    {
+      "t": "城外",
+      "py": "chéngwài",
+      "g": "outside the city"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "驿站",
+      "py": "yìzhàn",
+      "g": "relay station",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "当时",
+      "py": "dāngshí",
+      "g": "at that time"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "驿站",
+      "py": "yìzhàn",
+      "g": "relay station",
+      "domain": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "为"
+    },
+    {
+      "t": "传递",
+      "py": "chuándì",
+      "g": "transmit"
+    },
+    {
+      "t": "公文",
+      "py": "gōngwén",
+      "g": "official dispatch",
+      "domain": true
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "提供",
+      "py": "tígōng",
+      "g": "provide"
+    },
+    {
+      "t": "食宿",
+      "py": "shísù",
+      "g": "food and lodging"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "天亮",
+      "py": "tiānliàng",
+      "g": "daybreak"
+    },
+    {
+      "t": "前"
+    },
+    {
+      "t": "送"
+    },
+    {
+      "t": "出",
+      "py": "chū",
+      "g": "out"
+    },
+    {
+      "t": "一份"
+    },
+    {
+      "t": "公文",
+      "py": "gōngwén",
+      "g": "official dispatch",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "可"
+    },
+    {
+      "t": "前方",
+      "py": "qiánfāng",
+      "g": "up ahead"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "桥"
+    },
+    {
+      "t": "被"
+    },
+    {
+      "t": "大水",
+      "py": "dàshuǐ",
+      "g": "floodwater"
+    },
+    {
+      "t": "冲坏",
+      "py": "chōnghuài",
+      "g": "damage by flooding"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "城门",
+      "py": "chéngmén",
+      "g": "city gate"
+    },
+    {
+      "t": "已经"
+    },
+    {
+      "t": "关闭",
+      "py": "guānbì",
+      "g": "close"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "路上",
+      "py": "lùshang",
+      "g": "on the road"
+    },
+    {
+      "t": "几乎",
+      "py": "jīhū",
+      "g": "almost"
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "行人",
+      "py": "xíngrén",
+      "g": "pedestrian"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "只有"
+    },
+    {
+      "t": "驿站",
+      "py": "yìzhàn",
+      "g": "relay station",
+      "domain": true
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "灯",
+      "py": "dēng",
+      "g": "lantern"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "亮着",
+      "py": "liàngzhe",
+      "g": "lit"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "守门",
+      "py": "shǒumén",
+      "g": "guard the entrance"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ bó",
+      "g": "station keeper",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "一条"
+    },
+    {
+      "t": "干"
+    },
+    {
+      "t": "毛巾",
+      "py": "máojīn",
+      "g": "towel"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "擦掉",
+      "py": "cādiào",
+      "g": "wipe off"
+    },
+    {
+      "t": "脸上",
+      "py": "liǎn shàng",
+      "g": "face"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "雨水",
+      "py": "yǔshuǐ",
+      "g": "rainwater"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "坐下",
+      "py": "zuòxià",
+      "g": "sit down"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "有没有",
+      "py": "yǒu méi yǒu",
+      "g": "whether or not there is"
+    },
+    {
+      "t": "别的",
+      "py": "bié de",
+      "g": "other"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "记得",
+      "py": "jìde",
+      "g": "remember"
+    },
+    {
+      "t": "出发",
+      "py": "chūfā",
+      "g": "setting off"
+    },
+    {
+      "t": "前"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "承诺",
+      "py": "chéngnuò",
+      "g": "promise"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "可"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "知道"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "摸黑",
+      "py": "mōhēi",
+      "g": "in the dark"
+    },
+    {
+      "t": "过河",
+      "py": "guòhé",
+      "g": "cross the river"
+    },
+    {
+      "t": "太"
+    },
+    {
+      "t": "危险",
+      "py": "wēixiǎn",
+      "g": "dangers"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ bó",
+      "g": "station keeper",
+      "name": true
+    },
+    {
+      "t": "拿",
+      "py": "ná",
+      "g": "take"
+    },
+    {
+      "t": "出",
+      "py": "chū",
+      "g": "out"
+    },
+    {
+      "t": "地图",
+      "py": "dìtú",
+      "g": "map"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "指着",
+      "py": "zhǐzhe",
+      "g": "pointing at"
+    },
+    {
+      "t": "北边",
+      "py": "běibian",
+      "g": "to the north"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "小路",
+      "py": "xiǎolù",
+      "g": "small path"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "绕过去",
+      "py": "rào guòqu",
+      "g": "go around"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "走"
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "时辰",
+      "py": "shíchen",
+      "g": "two-hour period",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true
+    },
+    {
+      "t": "正要",
+      "py": "zhèngyào",
+      "g": "just about to"
+    },
+    {
+      "t": "收好",
+      "py": "shōuhǎo",
+      "g": "put away safely"
+    },
+    {
+      "t": "公文",
+      "py": "gōngwén",
+      "g": "official dispatch",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "忽然",
+      "py": "hūrán",
+      "g": "suddenly"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "包裹",
+      "py": "bāoguǒ",
+      "g": "package"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "一角",
+      "py": "yī jiǎo",
+      "g": "one corner"
+    },
+    {
+      "t": "被"
+    },
+    {
+      "t": "雨水",
+      "py": "yǔshuǐ",
+      "g": "rainwater"
+    },
+    {
+      "t": "浸湿",
+      "py": "jìnshī",
+      "g": "soak through"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "外面",
+      "py": "wàimian",
+      "g": "outside"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "字"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "模糊",
+      "py": "móhu",
+      "g": "blurry/unclear"
+    },
+    {
+      "t": "起来",
+      "py": "qǐlái",
+      "g": "up"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "靠近",
+      "py": "kàojìn",
+      "g": "draw near"
+    },
+    {
+      "t": "灯火",
+      "py": "dēnghuǒ",
+      "g": "lamplight"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "仔细",
+      "py": "zǐxì",
+      "g": "carefully"
+    },
+    {
+      "t": "辨认",
+      "py": "biànrèn",
+      "g": "make out"
+    },
+    {
+      "t": "收信",
+      "py": "shōuxìn",
+      "g": "receive a letter"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "姓名",
+      "py": "xìngmíng",
+      "g": "full name"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "看见"
+    },
+    {
+      "t": "纸上",
+      "py": "zhǐshàng",
+      "g": "on paper"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "两处",
+      "py": "liǎng chù",
+      "g": "two places"
+    },
+    {
+      "t": "不同",
+      "py": "bùtóng",
+      "g": "different"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "印章",
+      "py": "yìnzhāng",
+      "g": "seal; stamp",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "出发",
+      "py": "chūfā",
+      "g": "setting off"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "明明",
+      "py": "míngmíng",
+      "g": "clearly"
+    },
+    {
+      "t": "只有"
+    },
+    {
+      "t": "一处",
+      "py": "yī chù",
+      "g": "one place"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "低声",
+      "py": "dīshēng",
+      "g": "quietly"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ bó",
+      "g": "station keeper",
+      "name": true
+    },
+    {
+      "t": "伸手",
+      "py": "shēnshǒu",
+      "g": "reach out"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "看"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "迟疑",
+      "py": "chíyí",
+      "g": "hesitate"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一下"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "交出去",
+      "py": "jiāo chūqu",
+      "g": "hand over"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "这点",
+      "py": "zhè diǎn",
+      "g": "this small amount"
+    },
+    {
+      "t": "线索",
+      "py": "xiànsuǒ",
+      "g": "clue"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "证明",
+      "py": "zhèngmíng",
+      "g": "prove"
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "动过",
+      "py": "dòngguo",
+      "g": "tampered with"
+    },
+    {
+      "t": "公文",
+      "py": "gōngwén",
+      "g": "official dispatch",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true
+    },
+    {
+      "t": "不愿",
+      "py": "bùyuàn",
+      "g": "unwilling"
+    },
+    {
+      "t": "只凭",
+      "py": "zhǐ píng",
+      "g": "based only on"
+    },
+    {
+      "t": "怀疑",
+      "py": "huáiyí",
+      "g": "doubt"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "责怪",
+      "py": "zéguài",
+      "g": "blame"
+    },
+    {
+      "t": "别人"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "这时",
+      "py": "zhè shí",
+      "g": "at this moment"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "门外",
+      "py": "ménwài",
+      "g": "outside the door"
+    },
+    {
+      "t": "传来",
+      "py": "chuánlái",
+      "g": "come from afar"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "声音",
+      "py": "shēngyīn",
+      "g": "voice"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "封"
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "千万",
+      "py": "qiānwàn",
+      "g": "by all means"
+    },
+    {
+      "t": "别"
+    },
+    {
+      "t": "送"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ bó",
+      "g": "station keeper",
+      "name": true
+    },
+    {
+      "t": "手里",
+      "py": "shǒulǐ",
+      "g": "in one’s hand"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "灯",
+      "py": "dēng",
+      "g": "lantern"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "忽然",
+      "py": "hūrán",
+      "g": "suddenly"
+    },
+    {
+      "t": "晃",
+      "py": "huàng",
+      "g": "sway"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一下"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  },
+  "sources": [
+    {
+      "title": "福建省地方志编纂委员会：福建省历史地图集·明代驿路分布",
+      "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E7%A6%8F%E5%BB%BA%E7%9C%81%E5%8E%86%E5%8F%B2%E5%9C%B0%E5%9B%BE%E9%9B%86/epub/ops/91.htm",
+      "accessed_at": "2026-11-08"
+    },
+    {
+      "title": "临夏州博物馆：河州驿道与驿站",
+      "url": "https://www.lxzbwg.cn/Article/Content?ItemID=67b7e936-06b4-44af-8267-5d0d57ffdb11",
+      "accessed_at": "2026-11-08"
+    }
+  ]
+}

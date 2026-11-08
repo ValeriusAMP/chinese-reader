@@ -1,0 +1,1001 @@
+{
+  "id": "w11d4",
+  "week": 11,
+  "day": 4,
+  "type": "dialogue",
+  "topic": "AI",
+  "register": "informal",
+  "target_level": "HSK5",
+  "title": "这周的AI新闻：世界模型在学什么？",
+  "stretch_words": [
+    "世界模型",
+    "生成",
+    "失真"
+  ],
+  "review_words": [
+    "预测",
+    "调整",
+    "设备"
+  ],
+  "news_date": "2026-11-05",
+  "news_checked_at": "2026-11-08",
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "对话认为，视频看起来真实就能证明设备安全。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "对话怎样解释世界模型？",
+      "options": [
+        "整理公司全部付款记录",
+        "预测场景接下来的变化",
+        "保证机器人永远不出错",
+        "把新闻翻译成四种语言"
+      ],
+      "answer_index": 1
+    },
+    {
+      "type": "multiple_choice",
+      "q": "对话中的“训练”主要是什么意思？",
+      "options": [
+        "把同一条新闻反复转发",
+        "让机器人每天参加比赛",
+        "让系统通过例子学规律",
+        "把设备放进仓库里保管"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "NVIDIA: New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
+      "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
+      "published_at": "2026-11-05",
+      "accessed_at": "2026-11-08"
+    }
+  ],
+  "source_note": "Release facts come from NVIDIA’s November 5 post. The dialogue and simple explanations are original teaching examples; no claim that generated video proves real-world safety.",
+  "conversation_phrases": [
+    "简单说，它主要用来……",
+    "你说的模型，是指什么？",
+    "看起来真实，不代表结果一定可靠。"
+  ],
+  "tokens": [
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "周"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "人工智能",
+      "py": "réngōng zhìnéng",
+      "g": "artificial intelligence",
+      "domain": true
+    },
+    {
+      "t": "新闻",
+      "py": "xīnwén",
+      "g": "news"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "十一"
+    },
+    {
+      "t": "月"
+    },
+    {
+      "t": "五"
+    },
+    {
+      "t": "日"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "英伟达",
+      "py": "Yīngwěidá",
+      "g": "NVIDIA"
+    },
+    {
+      "t": "介绍"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "Cosmos",
+      "py": "Cosmos",
+      "g": "NVIDIA model family"
+    },
+    {
+      "t": "3"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "四"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "新"
+    },
+    {
+      "t": "模型",
+      "py": "móxíng",
+      "g": "model",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "用来",
+      "py": "yònglái",
+      "g": "used to"
+    },
+    {
+      "t": "生成",
+      "py": "shēngchéng",
+      "g": "generate"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "互动",
+      "py": "hùdòng",
+      "g": "interact"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "场景",
+      "py": "chǎngjǐng",
+      "g": "scene"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "其中",
+      "py": "qízhōng",
+      "g": "among them"
+    },
+    {
+      "t": "有的",
+      "py": "yǒu de",
+      "g": "some"
+    },
+    {
+      "t": "服务",
+      "py": "fúwù",
+      "g": "serve"
+    },
+    {
+      "t": "于"
+    },
+    {
+      "t": "驾驶",
+      "py": "jiàshǐ",
+      "g": "drive"
+    },
+    {
+      "t": "模拟",
+      "py": "mónǐ",
+      "g": "simulate"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "有的",
+      "py": "yǒu de",
+      "g": "some"
+    },
+    {
+      "t": "根据",
+      "py": "gēnjù",
+      "g": "according to"
+    },
+    {
+      "t": "机器人",
+      "py": "jīqìrén",
+      "g": "robot"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "动作",
+      "py": "dòngzuò",
+      "g": "movement"
+    },
+    {
+      "t": "生成",
+      "py": "shēngchéng",
+      "g": "generate"
+    },
+    {
+      "t": "视频",
+      "py": "shìpín",
+      "g": "video"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "世界模型",
+      "py": "shìjiè móxíng",
+      "g": "world model",
+      "domain": true
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "呀"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "简单"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "这类",
+      "py": "zhè lèi",
+      "g": "this type of"
+    },
+    {
+      "t": "模型",
+      "py": "móxíng",
+      "g": "model",
+      "domain": true
+    },
+    {
+      "t": "尝试",
+      "py": "chángshì",
+      "g": "to try"
+    },
+    {
+      "t": "预测",
+      "py": "yùcè",
+      "g": "predict"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "场景",
+      "py": "chǎngjǐng",
+      "g": "scene"
+    },
+    {
+      "t": "接下来",
+      "py": "jiēxiàlái",
+      "g": "next"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "怎样",
+      "py": "zěnyàng",
+      "g": "how"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "改变",
+      "py": "gǎibiàn",
+      "g": "change"
+    },
+    {
+      "t": "动作",
+      "py": "dòngzuò",
+      "g": "movement"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "画面",
+      "py": "huàmiàn",
+      "g": "visual scene"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "跟着",
+      "py": "gēnzhe",
+      "g": "following along"
+    },
+    {
+      "t": "变",
+      "py": "biàn",
+      "g": "change"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这里"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "模型",
+      "py": "móxíng",
+      "g": "model",
+      "domain": true
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "一种",
+      "py": "yīzhǒng",
+      "g": "a form of"
+    },
+    {
+      "t": "计算机",
+      "py": "jìsuànjī",
+      "g": "computer"
+    },
+    {
+      "t": "系统",
+      "py": "xìtǒng",
+      "g": "system"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不是"
+    },
+    {
+      "t": "桌上"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "玩具",
+      "py": "wánjù",
+      "g": "toy"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "训练",
+      "py": "xùnliàn",
+      "g": "train"
+    },
+    {
+      "t": "呢"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "理解",
+      "py": "lǐjiě",
+      "g": "understand"
+    },
+    {
+      "t": "为"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "系统",
+      "py": "xìtǒng",
+      "g": "system"
+    },
+    {
+      "t": "通过",
+      "py": "tōngguò",
+      "g": "through"
+    },
+    {
+      "t": "大量",
+      "py": "dàliàng",
+      "g": "a large number of"
+    },
+    {
+      "t": "例子",
+      "py": "lìzi",
+      "g": "example"
+    },
+    {
+      "t": "学习",
+      "py": "xuéxí",
+      "g": "learn"
+    },
+    {
+      "t": "规律",
+      "py": "guīlǜ",
+      "g": "pattern/regularity"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "比如",
+      "py": "bǐrú",
+      "g": "for example"
+    },
+    {
+      "t": "学习",
+      "py": "xuéxí",
+      "g": "learn"
+    },
+    {
+      "t": "画面",
+      "py": "huàmiàn",
+      "g": "visual scene"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "动作",
+      "py": "dòngzuò",
+      "g": "movement"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "联系",
+      "py": "liánxì",
+      "g": "connection"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "尝试",
+      "py": "chángshì",
+      "g": "to try"
+    },
+    {
+      "t": "生成",
+      "py": "shēngchéng",
+      "g": "generate"
+    },
+    {
+      "t": "后面",
+      "py": "hòumiàn",
+      "g": "behind"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "画面",
+      "py": "huàmiàn",
+      "g": "visual scene"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "简化",
+      "py": "jiǎnhuà",
+      "g": "simplify"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "解释",
+      "py": "jiěshì",
+      "g": "explain"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "等于",
+      "py": "děngyú",
+      "g": "equal; mean"
+    },
+    {
+      "t": "它"
+    },
+    {
+      "t": "像",
+      "py": "xiàng",
+      "g": "similar"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "一样"
+    },
+    {
+      "t": "理解",
+      "py": "lǐjiě",
+      "g": "understand"
+    },
+    {
+      "t": "世界"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "视频",
+      "py": "shìpín",
+      "g": "video"
+    },
+    {
+      "t": "看着",
+      "py": "kànzhe",
+      "g": "look; seem"
+    },
+    {
+      "t": "真"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "证明",
+      "py": "zhèngmíng",
+      "g": "prove"
+    },
+    {
+      "t": "设备",
+      "py": "shèbèi",
+      "g": "equipment"
+    },
+    {
+      "t": "安全",
+      "py": "ānquán",
+      "g": "safe"
+    },
+    {
+      "t": "吗"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "画面",
+      "py": "huàmiàn",
+      "g": "visual scene"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "possibly"
+    },
+    {
+      "t": "失真",
+      "py": "shīzhēn",
+      "g": "distortion"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "小"
+    },
+    {
+      "t": "错误",
+      "py": "cuòwù",
+      "g": "mistake"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "possibly"
+    },
+    {
+      "t": "越积越多",
+      "py": "yuè jī yuè duō",
+      "g": "accumulate more and more"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "研究者",
+      "py": "yánjiūzhě",
+      "g": "researcher"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjusted"
+    },
+    {
+      "t": "系统",
+      "py": "xìtǒng",
+      "g": "system"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "并"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "这种",
+      "py": "zhèzhǒng",
+      "g": "this kind of"
+    },
+    {
+      "t": "模拟",
+      "py": "mónǐ",
+      "g": "simulate"
+    },
+    {
+      "t": "到底",
+      "py": "dàodǐ",
+      "g": "exactly"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "可靠",
+      "py": "kěkào",
+      "g": "reliable"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "点头",
+      "py": "diǎntóu",
+      "g": "nod"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "这样"
+    },
+    {
+      "t": "介绍"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "它"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "模拟",
+      "py": "mónǐ",
+      "g": "simulate"
+    },
+    {
+      "t": "动作",
+      "py": "dòngzuò",
+      "g": "movement"
+    },
+    {
+      "t": "带来",
+      "py": "dàilái",
+      "g": "bring"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "变化",
+      "py": "biànhuà",
+      "g": "change"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "生成",
+      "py": "shēngchéng",
+      "g": "generate"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "场景",
+      "py": "chǎngjǐng",
+      "g": "scene"
+    },
+    {
+      "t": "里"
+    },
+    {
+      "t": "测试",
+      "py": "cèshì",
+      "g": "test"
+    },
+    {
+      "t": "想法",
+      "py": "xiǎngfǎ",
+      "g": "thoughts"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "结果"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "验证",
+      "py": "yànzhèng",
+      "g": "validate"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

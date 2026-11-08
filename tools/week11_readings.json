@@ -1,0 +1,1436 @@
+{
+  "articles": [
+    {
+      "day": 1,
+      "type": "dialogue",
+      "topic": "philosophy",
+      "register": "informal",
+      "target_level": "HSK5",
+      "title": "改口，就是没有立场吗？",
+      "stretch_words": [
+        "武断",
+        "核实",
+        "措辞"
+      ],
+      "review_words": [
+        "证据",
+        "固执",
+        "调整"
+      ],
+      "paragraphs": [
+        "午饭 时 ， 同事 问 ： “ 昨天 你 说 那 家 书店 要 关门 ， 今天 又 说 不会 。 你 怎么 总 在 改口 呀 ？ ” 朋友 放下 手机 ： “ 我 当初 只 看 了 一张 照片 ， 后来 才 发现 ， 那 是 装修 通知 。 ”",
+        "“ 可 你 昨天 说 得 很 肯定 。 ” “ 对 ， 是 我 太 武断 了 。 没有 核实 就 下 判断 ， 还 把 消息 转给 了 别人 。 我 得 告诉 他们 ， 原来 的 说法 不 准确 。 ”",
+        "同事 说 ： “ 那 以后 是不是 什么 都 别 说 了 ？ ” 朋友 摇头 ： “ 也 不用 。 可以 先 说 我 看 到 什么 ， 再 说明 哪些 还 不 清楚 。 措辞 留 一点 余地 ， 别 把 猜测 当成 事实 。 ”",
+        "“ 所以 ， 改口 不 一定 是 没有 立场 ？ ” “ 是 啊 。 如果 有 新 证据 ， 调整 看法 很 正常 。 为了 显得 一直 正确 而 拒绝 检查 ， 才 容易 变得 固执 。 ”",
+        "同事 想 了 想 ： “ 我 昨天 也 把 消息 发给 了 家人 。 ” “ 那 就 一起 解释 清楚 吧 。 承认 自己 弄错 了 ， 虽然 有点 不好意思 ， 却 比 让 大家 继续 相信 错误 的 消息 好 。 ”",
+        "两 人 约定 ， 下次 转发 前 检查 日期 和 来源 ， 遇到 模糊 的 照片 就 直接 联系 书店 ， 核实 通知 内容 。 判断 消息 是否 可靠 ， 需要 具体 的 依据 ， 不能 只 看 语气 是否 肯定 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "朋友后来发现，照片里的是装修通知。",
+          "answer": true
+        },
+        {
+          "type": "multiple_choice",
+          "q": "朋友为什么说自己昨天太武断了？",
+          "options": [
+            "没有核实就下判断",
+            "没有拍照就去书店",
+            "没有通知就改时间",
+            "没有立场就换工作"
+          ],
+          "answer_index": 0
+        },
+        {
+          "type": "multiple_choice",
+          "q": "两人最后打算怎么处理已经转发的消息？",
+          "options": [
+            "等待书店主动回复",
+            "向收到消息的人解释",
+            "要求家人保留照片",
+            "把装修通知藏起来"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "article",
+      "topic": "finance",
+      "register": "formal",
+      "target_level": "HSK5",
+      "title": "月费便宜，为什么账单却变多了？",
+      "stretch_words": [
+        "续费",
+        "闲置",
+        "划算"
+      ],
+      "review_words": [
+        "预算",
+        "余地",
+        "现金流"
+      ],
+      "domain_words": [
+        "预算",
+        "现金流"
+      ],
+      "paragraphs": [
+        "一家 小 公司 想 控制 支出 。 经理 发现 ， 每 项 软件 的 月费 都 不 高 ， 加 在 一起 却 超出 了 预算 。 有些 工具 已经 很久 没 人 用 ， 账户 仍然 在 自动 续费 。 钱 花 出去 了 ， 工作 却 没有 变 快 。",
+        "同事 提议 直接 买 年费 套餐 ， 因为 平均 每月 更 便宜 。 经理 没有 马上 同意 。 他 先 请 大家 整理 最近 两 个 月 的 使用 记录 ， 看看 哪些 工具 每天 都 用 ， 哪些 只是 偶尔 打开 。",
+        "记录 显示 ， 两 项 服务 的 功能 很 接近 。 团队 取消 了 其中 一 项 ， 又 把 几个 闲置 账户 关掉 。 对于 尚未 确定 会 长期 使用 的 工具 ， 他们 暂时 保留 月付 ， 给 以后 的 选择 留 一点 余地 。",
+        "年付 是否 划算 ， 不能 只 看 折扣 。 如果 半年 后 就 不用 了 ， 提前 付出 的 钱 可能 很 难 退回 。 而且 一次 支付 一 大 笔 费用 ， 也 会 影响 公司 当月 的 现金流 。",
+        "月底 ， 经理 把 新 账单 和 旧 账单 放在 一起 。 团队 没有 少 做 工作 ， 总 支出 却 降低 了 。 这次 节省 来自 清楚 的 使用 记录 ， 而 不是 看到 便宜 就 先 买 下来 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "经理发现所有软件都在被同事频繁使用。",
+          "answer": false
+        },
+        {
+          "type": "multiple_choice",
+          "q": "决定买年费套餐之前，经理先请大家做什么？",
+          "options": [
+            "重新安排部门人数",
+            "要求客户提前付款",
+            "整理最近使用记录",
+            "更换全部办公设备"
+          ],
+          "answer_index": 2
+        },
+        {
+          "type": "multiple_choice",
+          "q": "团队怎样处理还不确定会长期使用的工具？",
+          "options": [
+            "马上购买年费套餐",
+            "完全停止所有工作",
+            "增加同类软件数量",
+            "暂时保留月付方式"
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "article",
+      "topic": "geopolitics",
+      "register": "formal",
+      "target_level": "HSK5",
+      "title": "多一条运输路线，就能少一点被动吗？",
+      "stretch_words": [
+        "试运",
+        "衔接",
+        "备选"
+      ],
+      "review_words": [
+        "分散",
+        "重塑",
+        "依赖"
+      ],
+      "domain_words": [
+        "港口",
+        "供应商"
+      ],
+      "paragraphs": [
+        "一家 出口 家具 的 公司 ， 过去 总 把 货物 送 到 同 一个 港口 。 这条 路 最近 ， 运费 也 最低 。 可是 一次 道路 维修 让 卡车 停 了 两 天 ， 公司 才 发现 ， 自己 太 依赖 这 一 条 路 了 。",
+        "经理 设想 ， 如果 多 找 一个 港口 ， 就 能 把 风险 分散 。 但 另 一 座 港口 更 远 ， 绕行 会 增加 费用 。 他 没有 立刻 把 所有 订单 都 转过去 ， 而是 先 安排 一 小 批 货物 试走 这条 备选 路线 。",
+        "试运 时 ， 团队 发现 ， 卡车 到 了 ， 仓库 却 还 没有 准备 好 。 换 条 路 并 不 等于 问题 全部 解决 。 港口 、 仓库 和 供应商 的 时间 必须 衔接 ， 中间 还 得 留出 缓冲 。",
+        "几 次 测试 以后 ， 公司 才 决定 哪些 订单 走 旧 路 ， 哪些 走 新 路 。 这种 变化 不会 一夜 之间 重塑 整个 地区 的 贸易 ， 却 能 让 一家 企业 少 一点 被动 。",
+        "对 一些 国家 来说 ， 建设 新 港口 也 有 类似 考虑 ： 不能 只 问 离 谁 更 近 ， 还 要 问 遇到 问题 时 有没有 别的 选择 。 选择 增加 了 ， 也 仍然 需要 比较 成本 和 实际 效果 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "公司一开始就把所有订单转到了新港口。",
+          "answer": false
+        },
+        {
+          "type": "multiple_choice",
+          "q": "试走新路线时，团队遇到了什么问题？",
+          "options": [
+            "客户突然取消订单",
+            "卡车全都无法出发",
+            "家具全部需要维修",
+            "仓库没有准备就绪"
+          ],
+          "answer_index": 3
+        },
+        {
+          "type": "multiple_choice",
+          "q": "新旧路线都能使用，主要给公司带来什么？",
+          "options": [
+            "运输受阻时多一种选择",
+            "所有运输费用自动下降",
+            "不必再与供应商联系",
+            "从此不用安排运输时间"
+          ],
+          "answer_index": 0
+        }
+      ],
+      "scenario_note": "Fictional business example illustrating route diversification; no current country-specific claim."
+    },
+    {
+      "day": 4,
+      "type": "dialogue",
+      "topic": "AI",
+      "register": "informal",
+      "target_level": "HSK5",
+      "title": "这周的AI新闻：世界模型在学什么？",
+      "stretch_words": [
+        "世界模型",
+        "生成",
+        "失真"
+      ],
+      "review_words": [
+        "预测",
+        "调整",
+        "设备"
+      ],
+      "domain_words": [
+        "人工智能",
+        "模型",
+        "世界模型"
+      ],
+      "news_date": "2026-11-05",
+      "news_checked_at": "2026-11-08",
+      "paragraphs": [
+        "“ 这 周 有 什么 人工智能 新闻 ？ ” 同事 问 。 “ 十一 月 五 日 ， 英伟达 介绍 了 Cosmos 3 的 四 个 新 模型 ， 用来 生成 可以 互动 的 场景 。 其中 有的 服务 于 驾驶 模拟 ， 有的 根据 机器人 的 动作 生成 视频 。 ”",
+        "“ 世界模型 是 什么 呀 ？ ” “ 简单 说 ， 这类 模型 尝试 预测 一个 场景 接下来 会 怎样 变化 。 人 改变 动作 ， 画面 也 跟着 变 。 这里 的 模型 是 一种 计算机 系统 ， 不是 桌上 的 玩具 。 ”",
+        "“ 那 训练 呢 ？ ” “ 可以 理解 为 让 系统 通过 大量 例子 学习 规律 。 比如 学习 画面 和 动作 的 联系 ， 再 尝试 生成 后面 的 画面 。 这 是 简化 的 解释 ， 不 等于 它 像 人 一样 理解 世界 。 ”",
+        "“ 视频 看着 真 ， 就 能 证明 设备 安全 吗 ？ ” “ 不能 。 画面 可能 失真 ， 一个 小 错误 还 可能 越积越多 。 研究者 得 调整 系统 ， 并 检查 这种 模拟 到底 有 多 可靠 。 ”",
+        "同事 点头 ： “ 那 我 可以 这样 介绍 ： 它 在 模拟 动作 带来 的 变化 ， 让 人 先 在 生成 的 场景 里 测试 想法 ， 但 结果 还 得 验证 。 ”"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "对话认为，视频看起来真实就能证明设备安全。",
+          "answer": false
+        },
+        {
+          "type": "multiple_choice",
+          "q": "对话怎样解释世界模型？",
+          "options": [
+            "整理公司全部付款记录",
+            "预测场景接下来的变化",
+            "保证机器人永远不出错",
+            "把新闻翻译成四种语言"
+          ],
+          "answer_index": 1
+        },
+        {
+          "type": "multiple_choice",
+          "q": "对话中的“训练”主要是什么意思？",
+          "options": [
+            "把同一条新闻反复转发",
+            "让机器人每天参加比赛",
+            "让系统通过例子学规律",
+            "把设备放进仓库里保管"
+          ],
+          "answer_index": 2
+        }
+      ],
+      "sources": [
+        {
+          "title": "NVIDIA: New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
+          "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
+          "published_at": "2026-11-05",
+          "accessed_at": "2026-11-08"
+        }
+      ],
+      "source_note": "Release facts come from NVIDIA’s November 5 post. The dialogue and simple explanations are original teaching examples; no claim that generated video proves real-world safety.",
+      "conversation_phrases": [
+        "简单说，它主要用来……",
+        "你说的模型，是指什么？",
+        "看起来真实，不代表结果一定可靠。"
+      ]
+    },
+    {
+      "day": 5,
+      "type": "article",
+      "topic": "compliance",
+      "register": "professional",
+      "target_level": "HSK5",
+      "title": "项目结束了，谁还能打开文件？",
+      "stretch_words": [
+        "权限",
+        "留痕",
+        "撤回"
+      ],
+      "review_words": [
+        "依据",
+        "保存",
+        "处理"
+      ],
+      "domain_words": [
+        "权限",
+        "留痕"
+      ],
+      "paragraphs": [
+        "项目 结束 后 ， 一位 员工 发现 ， 自己 仍然 能 打开 另一个 部门 的 客户 文件 。 他 以前 参加 过 合作 ， 所以 得到 了 访问 权限 。 可是 合作 早已 结束 ， 没有 人 检查 这项 权限 是否 还 需要 保留 。",
+        "团队 开会 时 ， 经理 没有 先 问 谁 应该 负责 ， 而是 请 同事 说明 ： 文件 放在 哪里 ， 谁 能 打开 ， 当初 批准 访问 的 依据 是 什么 。 大家 决定 先 处理 不再 需要 的 访问 ， 再 检查 其他 项目 。",
+        "为了 避免 以后 重复 出现 ， 团队 制定 一条 内部 规则 ： 开通 权限 时 写明 用途 和 结束 时间 。 如果 项目 延长 ， 就 重新 确认 。 如果 工作 已经 完成 ， 就 及时 撤回 ， 而 不是 一直 等 员工 主动 提醒 。",
+        "同事 问 ， 这样 会不会 多 很多 手续 ？ 经理 说 ， 记录 不必 复杂 ， 但 关键 决定 要 留痕 。 谁 在 什么 时间 批准 了 什么 ， 应该 能 查到 。 相关 记录 也 要 按 公司 的 规则 保存 。",
+        "一周 后 ， 团队 用 一个 旧 项目 测试 新 方法 。 他们 发现 ， 清楚 的 结束 时间 比 一句 “ 大家 注意 ” 更 有用 。 这 是 团队 对 工作 流程 的 改进 ， 接下来 还 要 观察 是否 方便 执行 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "员工以前因为参加合作而得到了访问权限。",
+          "answer": true
+        },
+        {
+          "type": "multiple_choice",
+          "q": "按照团队的新规则，项目延长时应该怎样做？",
+          "options": [
+            "永久开放所有文件",
+            "立即删除客户资料",
+            "让员工自行决定",
+            "重新确认访问需要"
+          ],
+          "answer_index": 3
+        },
+        {
+          "type": "multiple_choice",
+          "q": "经理所说的“留痕”主要是指什么？",
+          "options": [
+            "留下关键决定的记录",
+            "保留每个闲置的账户",
+            "增加所有同事的权限",
+            "把文件放在公开网页"
+          ],
+          "answer_index": 0
+        }
+      ],
+      "scenario_note": "Fictional internal access-management case; this is an illustrative company process, not a statement of legal requirements."
+    },
+    {
+      "day": 6,
+      "type": "story",
+      "topic": "history",
+      "register": "narrative",
+      "target_level": "HSK5",
+      "title": "《雨夜驿站》第一章：没有送出的信",
+      "stretch_words": [
+        "浸湿",
+        "辨认",
+        "迟疑"
+      ],
+      "review_words": [
+        "线索",
+        "怀疑",
+        "承诺"
+      ],
+      "domain_words": [
+        "驿站",
+        "公文",
+        "印章",
+        "信使",
+        "时辰"
+      ],
+      "names": {
+        "沈宁": "young courier",
+        "许伯": "station keeper"
+      },
+      "paragraphs": [
+        "明代 的 一个 雨夜 ， 年轻 的 信使 沈宁 赶到 城外 的 驿站 。 当时 ， 驿站 也 为 传递 公文 的 人 提供 食宿 。 他 要 在 天亮 前 送 出 一份 公文 ， 可 前方 的 桥 被 大水 冲坏 了 。 城门 已经 关闭 ， 路上 几乎 没有 行人 ， 只有 驿站 的 灯 还 亮着 。",
+        "守门 的 许伯 给 他 一条 干 毛巾 ， 让 他 先 擦掉 脸上 的 雨水 。 沈宁 没有 坐下 ， 只 问 有没有 别的 路 。 他 记得 出发 前 的 承诺 ， 可 也 知道 ， 摸黑 过河 太 危险 。",
+        "许伯 拿 出 地图 ， 指着 北边 的 小路 。 绕过去 要 多 走 两 个 时辰 。 沈宁 正要 收好 公文 ， 忽然 发现 ， 包裹 的 一角 被 雨水 浸湿 了 ， 外面 的 字 也 模糊 起来 。",
+        "他 靠近 灯火 ， 仔细 辨认 收信 人 的 姓名 ， 却 看见 纸上 有 两处 不同 的 印章 。 “ 出发 时 ， 明明 只有 一处 。 ” 他 低声 说 。 许伯 伸手 想 看 ， 他 迟疑 了 一下 ， 没有 交出去 。",
+        "这点 线索 还 不能 证明 谁 动过 公文 。 沈宁 不愿 只凭 怀疑 就 责怪 别人 。 就 在 这时 ， 门外 传来 一个 声音 ： “ 那 封 信 ， 你 千万 别 送 。 ” 许伯 手里 的 灯 ， 忽然 晃 了 一下 。"
+      ],
+      "comprehension": [
+        {
+          "type": "true_false",
+          "q": "沈宁到达驿站时，前方的桥已经被大水冲坏。",
+          "answer": true
+        },
+        {
+          "type": "multiple_choice",
+          "q": "许伯提出的另一条路有什么特点？",
+          "options": [
+            "可以直接走过坏桥",
+            "需要多走两个时辰",
+            "必须等到雨停才能走",
+            "通向城里的另一家店"
+          ],
+          "answer_index": 1
+        },
+        {
+          "type": "multiple_choice",
+          "q": "沈宁在灯下发现了什么异常？",
+          "options": [
+            "地图已经不在包裹里",
+            "毛巾上写着收信人姓名",
+            "公文上有两处不同印章",
+            "许伯手里的灯早已熄灭"
+          ],
+          "answer_index": 2
+        }
+      ],
+      "setting_note": "The Ming-dynasty relay-station function is historical; characters, damaged bridge and letter mystery are fictional.",
+      "sources": [
+        {
+          "title": "福建省地方志编纂委员会：福建省历史地图集·明代驿路分布",
+          "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E7%A6%8F%E5%BB%BA%E7%9C%81%E5%8E%86%E5%8F%B2%E5%9C%B0%E5%9B%BE%E9%9B%86/epub/ops/91.htm",
+          "accessed_at": "2026-11-08"
+        },
+        {
+          "title": "临夏州博物馆：河州驿道与驿站",
+          "url": "https://www.lxzbwg.cn/Article/Content?ItemID=67b7e936-06b4-44af-8267-5d0d57ffdb11",
+          "accessed_at": "2026-11-08"
+        }
+      ]
+    }
+  ],
+  "lexicon": {
+    "午饭": [
+      "wǔfàn",
+      "lunch"
+    ],
+    "书店": [
+      "shūdiàn",
+      "bookshop"
+    ],
+    "装修": [
+      "zhuāngxiū",
+      "renovate"
+    ],
+    "肯定": [
+      "kěndìng",
+      "certain"
+    ],
+    "武断": [
+      "wǔduàn",
+      "jump to conclusions"
+    ],
+    "核实": [
+      "héshí",
+      "verify"
+    ],
+    "转给": [
+      "zhuǎn gěi",
+      "forward to"
+    ],
+    "摇头": [
+      "yáotóu",
+      "shake one’s head"
+    ],
+    "措辞": [
+      "cuòcí",
+      "wording"
+    ],
+    "猜测": [
+      "cāicè",
+      "guess"
+    ],
+    "当成": [
+      "dàngchéng",
+      "treat as"
+    ],
+    "看法": [
+      "kànfǎ",
+      "viewpoint"
+    ],
+    "正常": [
+      "zhèngcháng",
+      "normal"
+    ],
+    "显得": [
+      "xiǎnde",
+      "appear"
+    ],
+    "正确": [
+      "zhèngquè",
+      "correct"
+    ],
+    "发给": [
+      "fā gěi",
+      "send to"
+    ],
+    "家人": [
+      "jiārén",
+      "family members"
+    ],
+    "弄错": [
+      "nòngcuò",
+      "get wrong"
+    ],
+    "不好意思": [
+      "bù hǎoyìsi",
+      "embarrassed"
+    ],
+    "错误": [
+      "cuòwù",
+      "mistake"
+    ],
+    "转发": [
+      "zhuǎnfā",
+      "forward a message"
+    ],
+    "软件": [
+      "ruǎnjiàn",
+      "software"
+    ],
+    "月费": [
+      "yuèfèi",
+      "monthly fee"
+    ],
+    "超出": [
+      "chāochū",
+      "exceed"
+    ],
+    "账户": [
+      "zhànghù",
+      "account"
+    ],
+    "续费": [
+      "xùfèi",
+      "renew payment"
+    ],
+    "提议": [
+      "tíyì",
+      "propose"
+    ],
+    "年费": [
+      "niánfèi",
+      "annual fee"
+    ],
+    "套餐": [
+      "tàocān",
+      "package plan"
+    ],
+    "平均": [
+      "píngjūn",
+      "on average"
+    ],
+    "每月": [
+      "měi yuè",
+      "each month"
+    ],
+    "显示": [
+      "xiǎnshì",
+      "show"
+    ],
+    "其中": [
+      "qízhōng",
+      "among them"
+    ],
+    "闲置": [
+      "xiánzhì",
+      "sitting unused"
+    ],
+    "关掉": [
+      "guāndiào",
+      "close down"
+    ],
+    "尚未": [
+      "shàngwèi",
+      "not yet"
+    ],
+    "确定": [
+      "quèdìng",
+      "determine"
+    ],
+    "月付": [
+      "yuèfù",
+      "pay monthly"
+    ],
+    "年付": [
+      "niánfù",
+      "pay annually"
+    ],
+    "划算": [
+      "huásuàn",
+      "good value"
+    ],
+    "折扣": [
+      "zhékòu",
+      "discount"
+    ],
+    "退回": [
+      "tuìhuí",
+      "return; refund"
+    ],
+    "支付": [
+      "zhīfù",
+      "pay"
+    ],
+    "费用": [
+      "fèiyòng",
+      "expense"
+    ],
+    "当月": [
+      "dāngyuè",
+      "that month"
+    ],
+    "月底": [
+      "yuèdǐ",
+      "month’s end"
+    ],
+    "账单": [
+      "zhàngdān",
+      "bill"
+    ],
+    "这次": [
+      "zhè cì",
+      "this time"
+    ],
+    "节省": [
+      "jiéshěng",
+      "save"
+    ],
+    "运费": [
+      "yùnfèi",
+      "shipping cost"
+    ],
+    "最低": [
+      "zuìdī",
+      "lowest"
+    ],
+    "卡车": [
+      "kǎchē",
+      "truck"
+    ],
+    "转过去": [
+      "zhuǎn guòqu",
+      "transfer over"
+    ],
+    "试走": [
+      "shì zǒu",
+      "try a route"
+    ],
+    "备选": [
+      "bèixuǎn",
+      "alternative"
+    ],
+    "试运": [
+      "shìyùn",
+      "trial shipment"
+    ],
+    "等于": [
+      "děngyú",
+      "equal; mean"
+    ],
+    "全部": [
+      "quánbù",
+      "all"
+    ],
+    "衔接": [
+      "xiánjiē",
+      "coordinate; link"
+    ],
+    "留出": [
+      "liúchū",
+      "leave room"
+    ],
+    "一夜": [
+      "yī yè",
+      "overnight"
+    ],
+    "类似": [
+      "lèisì",
+      "similar"
+    ],
+    "遇到": [
+      "yùdào",
+      "encounter"
+    ],
+    "别的": [
+      "bié de",
+      "other"
+    ],
+    "新闻": [
+      "xīnwén",
+      "news"
+    ],
+    "英伟达": [
+      "Yīngwěidá",
+      "NVIDIA"
+    ],
+    "Cosmos": [
+      "Cosmos",
+      "NVIDIA model family"
+    ],
+    "用来": [
+      "yònglái",
+      "used to"
+    ],
+    "互动": [
+      "hùdòng",
+      "interact"
+    ],
+    "场景": [
+      "chǎngjǐng",
+      "scene"
+    ],
+    "有的": [
+      "yǒu de",
+      "some"
+    ],
+    "驾驶": [
+      "jiàshǐ",
+      "drive"
+    ],
+    "机器人": [
+      "jīqìrén",
+      "robot"
+    ],
+    "世界模型": [
+      "shìjiè móxíng",
+      "world model"
+    ],
+    "接下来": [
+      "jiēxiàlái",
+      "next"
+    ],
+    "画面": [
+      "huàmiàn",
+      "visual scene"
+    ],
+    "计算机": [
+      "jìsuànjī",
+      "computer"
+    ],
+    "玩具": [
+      "wánjù",
+      "toy"
+    ],
+    "例子": [
+      "lìzi",
+      "example"
+    ],
+    "简化": [
+      "jiǎnhuà",
+      "simplify"
+    ],
+    "看着": [
+      "kànzhe",
+      "look; seem"
+    ],
+    "安全": [
+      "ānquán",
+      "safe"
+    ],
+    "失真": [
+      "shīzhēn",
+      "distortion"
+    ],
+    "越积越多": [
+      "yuè jī yuè duō",
+      "accumulate more and more"
+    ],
+    "可靠": [
+      "kěkào",
+      "reliable"
+    ],
+    "员工": [
+      "yuángōng",
+      "employee"
+    ],
+    "另一个": [
+      "lìng yī ge",
+      "another"
+    ],
+    "部门": [
+      "bùmén",
+      "department"
+    ],
+    "访问": [
+      "fǎngwèn",
+      "access"
+    ],
+    "权限": [
+      "quánxiàn",
+      "access permission"
+    ],
+    "开会": [
+      "kāihuì",
+      "hold a meeting"
+    ],
+    "批准": [
+      "pīzhǔn",
+      "approve"
+    ],
+    "不再": [
+      "bù zài",
+      "no longer"
+    ],
+    "开通": [
+      "kāitōng",
+      "enable access"
+    ],
+    "写明": [
+      "xiěmíng",
+      "state in writing"
+    ],
+    "用途": [
+      "yòngtú",
+      "purpose"
+    ],
+    "延长": [
+      "yáncháng",
+      "extend"
+    ],
+    "及时": [
+      "jíshí",
+      "promptly"
+    ],
+    "撤回": [
+      "chèhuí",
+      "withdraw"
+    ],
+    "会不会": [
+      "huì bu huì",
+      "will it"
+    ],
+    "手续": [
+      "shǒuxù",
+      "procedure"
+    ],
+    "留痕": [
+      "liúhén",
+      "leave a record"
+    ],
+    "查到": [
+      "chádào",
+      "find in records"
+    ],
+    "一周": [
+      "yī zhōu",
+      "one week"
+    ],
+    "一句": [
+      "yī jù",
+      "one sentence"
+    ],
+    "有用": [
+      "yǒuyòng",
+      "useful"
+    ],
+    "流程": [
+      "liúchéng",
+      "process"
+    ],
+    "改进": [
+      "gǎijìn",
+      "improve"
+    ],
+    "方便": [
+      "fāngbiàn",
+      "convenient"
+    ],
+    "明代": [
+      "Míngdài",
+      "Ming dynasty"
+    ],
+    "雨夜": [
+      "yǔyè",
+      "rainy night"
+    ],
+    "信使": [
+      "xìnshǐ",
+      "courier"
+    ],
+    "沈宁": [
+      "Shěn Níng",
+      "young courier"
+    ],
+    "赶到": [
+      "gǎndào",
+      "hurry to arrive"
+    ],
+    "城外": [
+      "chéngwài",
+      "outside the city"
+    ],
+    "天亮": [
+      "tiānliàng",
+      "daybreak"
+    ],
+    "前方": [
+      "qiánfāng",
+      "up ahead"
+    ],
+    "大水": [
+      "dàshuǐ",
+      "floodwater"
+    ],
+    "冲坏": [
+      "chōnghuài",
+      "damage by flooding"
+    ],
+    "城门": [
+      "chéngmén",
+      "city gate"
+    ],
+    "关闭": [
+      "guānbì",
+      "close"
+    ],
+    "路上": [
+      "lùshang",
+      "on the road"
+    ],
+    "行人": [
+      "xíngrén",
+      "pedestrian"
+    ],
+    "亮着": [
+      "liàngzhe",
+      "lit"
+    ],
+    "守门": [
+      "shǒumén",
+      "guard the entrance"
+    ],
+    "许伯": [
+      "Xǔ bó",
+      "station keeper"
+    ],
+    "毛巾": [
+      "máojīn",
+      "towel"
+    ],
+    "擦掉": [
+      "cādiào",
+      "wipe off"
+    ],
+    "雨水": [
+      "yǔshuǐ",
+      "rainwater"
+    ],
+    "坐下": [
+      "zuòxià",
+      "sit down"
+    ],
+    "摸黑": [
+      "mōhēi",
+      "in the dark"
+    ],
+    "过河": [
+      "guòhé",
+      "cross the river"
+    ],
+    "地图": [
+      "dìtú",
+      "map"
+    ],
+    "指着": [
+      "zhǐzhe",
+      "pointing at"
+    ],
+    "北边": [
+      "běibian",
+      "to the north"
+    ],
+    "小路": [
+      "xiǎolù",
+      "small path"
+    ],
+    "绕过去": [
+      "rào guòqu",
+      "go around"
+    ],
+    "正要": [
+      "zhèngyào",
+      "just about to"
+    ],
+    "收好": [
+      "shōuhǎo",
+      "put away safely"
+    ],
+    "忽然": [
+      "hūrán",
+      "suddenly"
+    ],
+    "包裹": [
+      "bāoguǒ",
+      "package"
+    ],
+    "一角": [
+      "yī jiǎo",
+      "one corner"
+    ],
+    "浸湿": [
+      "jìnshī",
+      "soak through"
+    ],
+    "外面": [
+      "wàimian",
+      "outside"
+    ],
+    "灯火": [
+      "dēnghuǒ",
+      "lamplight"
+    ],
+    "仔细": [
+      "zǐxì",
+      "carefully"
+    ],
+    "辨认": [
+      "biànrèn",
+      "make out"
+    ],
+    "收信": [
+      "shōuxìn",
+      "receive a letter"
+    ],
+    "姓名": [
+      "xìngmíng",
+      "full name"
+    ],
+    "两处": [
+      "liǎng chù",
+      "two places"
+    ],
+    "印章": [
+      "yìnzhāng",
+      "seal; stamp"
+    ],
+    "明明": [
+      "míngmíng",
+      "clearly"
+    ],
+    "一处": [
+      "yī chù",
+      "one place"
+    ],
+    "伸手": [
+      "shēnshǒu",
+      "reach out"
+    ],
+    "迟疑": [
+      "chíyí",
+      "hesitate"
+    ],
+    "交出去": [
+      "jiāo chūqu",
+      "hand over"
+    ],
+    "这点": [
+      "zhè diǎn",
+      "this small amount"
+    ],
+    "动过": [
+      "dòngguo",
+      "tampered with"
+    ],
+    "不愿": [
+      "bùyuàn",
+      "unwilling"
+    ],
+    "只凭": [
+      "zhǐ píng",
+      "based only on"
+    ],
+    "责怪": [
+      "zéguài",
+      "blame"
+    ],
+    "这时": [
+      "zhè shí",
+      "at this moment"
+    ],
+    "门外": [
+      "ménwài",
+      "outside the door"
+    ],
+    "传来": [
+      "chuánlái",
+      "come from afar"
+    ],
+    "手里": [
+      "shǒulǐ",
+      "in one’s hand"
+    ],
+    "晃": [
+      "huàng",
+      "sway"
+    ],
+    "紧张": [
+      "jǐnzhāng",
+      "tight; tense"
+    ],
+    "预言": [
+      "yùyán",
+      "prophecy; prediction"
+    ],
+    "分散": [
+      "fēnsàn",
+      "spread out; diversify"
+    ],
+    "生成": [
+      "shēngchéng",
+      "generate"
+    ],
+    "人工智能": [
+      "réngōng zhìnéng",
+      "artificial intelligence"
+    ],
+    "模型": [
+      "móxíng",
+      "model"
+    ],
+    "训练": [
+      "xùnliàn",
+      "train"
+    ],
+    "模拟": [
+      "mónǐ",
+      "simulate"
+    ],
+    "时辰": [
+      "shíchen",
+      "two-hour period"
+    ],
+    "信": [
+      "xìn",
+      "letter"
+    ],
+    "手机": [
+      "shǒujī",
+      "mobile phone"
+    ],
+    "清楚": [
+      "qīngchu",
+      "clear"
+    ],
+    "约定": [
+      "yuēdìng",
+      "agree"
+    ],
+    "下次": [
+      "xià cì",
+      "next time"
+    ],
+    "日期": [
+      "rìqī",
+      "date"
+    ],
+    "语气": [
+      "yǔqì",
+      "tone of voice"
+    ],
+    "具体": [
+      "jùtǐ",
+      "specific"
+    ],
+    "轨道": [
+      "guǐdào",
+      "track; orbit"
+    ],
+    "食宿": [
+      "shísù",
+      "food and lodging"
+    ]
+  },
+  "basic_words": [
+    "的",
+    "了",
+    "是",
+    "在",
+    "有",
+    "我",
+    "你",
+    "他",
+    "她",
+    "它",
+    "们",
+    "这",
+    "那",
+    "也",
+    "都",
+    "不",
+    "很",
+    "就",
+    "来",
+    "去",
+    "说",
+    "看",
+    "想",
+    "要",
+    "会",
+    "能",
+    "可",
+    "但",
+    "得",
+    "过",
+    "着",
+    "让",
+    "被",
+    "把",
+    "比",
+    "对",
+    "和",
+    "还",
+    "又",
+    "才",
+    "只",
+    "用",
+    "从",
+    "里",
+    "上",
+    "下",
+    "中",
+    "大",
+    "小",
+    "多",
+    "少",
+    "好",
+    "坏",
+    "新",
+    "到",
+    "为",
+    "等",
+    "年",
+    "月",
+    "日",
+    "个",
+    "种",
+    "件",
+    "些",
+    "一",
+    "二",
+    "三",
+    "四",
+    "五",
+    "六",
+    "七",
+    "八",
+    "九",
+    "十",
+    "百",
+    "千",
+    "万",
+    "第",
+    "以",
+    "及",
+    "而",
+    "或",
+    "如",
+    "于",
+    "之",
+    "其",
+    "所",
+    "与",
+    "并",
+    "因",
+    "由",
+    "当",
+    "将",
+    "已",
+    "曾",
+    "正",
+    "再",
+    "最",
+    "更",
+    "太",
+    "非",
+    "无",
+    "没",
+    "他们",
+    "我们",
+    "你们",
+    "自己",
+    "什么",
+    "怎么",
+    "哪",
+    "哪里",
+    "哪个",
+    "这里",
+    "那里",
+    "这个",
+    "那个",
+    "这些",
+    "那些",
+    "一些",
+    "一个",
+    "有些",
+    "很多",
+    "一点",
+    "一下",
+    "一次",
+    "一样",
+    "一起",
+    "一直",
+    "一定",
+    "一共",
+    "一边",
+    "可以",
+    "应该",
+    "需要",
+    "希望",
+    "觉得",
+    "知道",
+    "认为",
+    "告诉",
+    "看到",
+    "听到",
+    "走",
+    "跑",
+    "吃",
+    "喝",
+    "睡",
+    "买",
+    "做",
+    "写",
+    "读",
+    "时候",
+    "地方",
+    "事情",
+    "人",
+    "口",
+    "手",
+    "心",
+    "头",
+    "眼",
+    "话",
+    "问题",
+    "方法",
+    "结果",
+    "因为",
+    "所以",
+    "虽然",
+    "但是",
+    "而且",
+    "如果",
+    "吗",
+    "呢",
+    "吧",
+    "嘛",
+    "呗",
+    "呀",
+    "啊",
+    "地",
+    "两",
+    "每",
+    "每个",
+    "先",
+    "那么",
+    "这样",
+    "那样",
+    "没有",
+    "不能",
+    "不是",
+    "还是",
+    "只是",
+    "以后",
+    "以前",
+    "现在",
+    "最后",
+    "今天",
+    "明天",
+    "昨天",
+    "后",
+    "前",
+    "周",
+    "学校",
+    "孩子",
+    "时间",
+    "看看",
+    "多少",
+    "什么时候",
+    "什么样",
+    "个人",
+    "一家",
+    "一颗",
+    "一笔",
+    "一张",
+    "一份",
+    "一条",
+    "一段",
+    "一把",
+    "一道",
+    "几层",
+    "几位",
+    "换个",
+    "有时",
+    "得到",
+    "放在",
+    "拿着",
+    "站",
+    "电话",
+    "打电话",
+    "本子",
+    "晚上",
+    "女孩",
+    "爸",
+    "门",
+    "打开",
+    "桌上",
+    "试试",
+    "重",
+    "很难",
+    "看清",
+    "看见",
+    "进来",
+    "出去",
+    "何时",
+    "下周",
+    "下月",
+    "每周",
+    "每笔",
+    "先付",
+    "只看",
+    "够",
+    "不多",
+    "很久",
+    "想不想",
+    "帮",
+    "忘",
+    "守",
+    "该",
+    "课",
+    "开",
+    "旧",
+    "钱",
+    "剩",
+    "线",
+    "旁边",
+    "明白",
+    "重要",
+    "找到",
+    "简单",
+    "别人",
+    "已经",
+    "其他",
+    "通常",
+    "必须",
+    "运动",
+    "世界",
+    "生活",
+    "工作",
+    "公司",
+    "介绍",
+    "只有",
+    "别",
+    "项",
+    "加",
+    "花",
+    "快",
+    "便宜",
+    "送",
+    "同",
+    "路",
+    "停",
+    "天",
+    "另",
+    "座",
+    "远",
+    "批",
+    "换",
+    "几",
+    "离",
+    "近",
+    "十一",
+    "3",
+    "真",
+    "桥",
+    "干",
+    "字",
+    "封"
+  ]
+}
