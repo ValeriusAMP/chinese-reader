@@ -1,0 +1,950 @@
+{
+  "id": "w12d3",
+  "week": 12,
+  "day": 3,
+  "type": "article",
+  "topic": "geopolitics",
+  "register": "formal",
+  "title": "边境通道临时关闭以后",
+  "stretch_words": [
+    "封闭",
+    "改道",
+    "中断"
+  ],
+  "review_words": [
+    "分散",
+    "延迟",
+    "依赖"
+  ],
+  "scenario_note": "Fictional cross-border trade scenario involving two unnamed neighboring countries.",
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "北边的通道因路面受损而临时关闭。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "公司把容易坏的水果卖给了谁？",
+      "options": [
+        "附近的商店",
+        "修路的工人",
+        "南边的司机",
+        "外国的游客"
+      ],
+      "answer_index": 0
+    },
+    {
+      "type": "multiple_choice",
+      "q": "公司计划多久让一辆车走一次南边？",
+      "options": [
+        "每隔一天",
+        "每个月",
+        "每个星期",
+        "每到年底"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "target_level": "HSK5",
+  "tokens": [
+    {
+      "t": "两个",
+      "py": "liǎnggè",
+      "g": "two"
+    },
+    {
+      "t": "邻国",
+      "py": "línguó",
+      "g": "neighboring country"
+    },
+    {
+      "t": "之间",
+      "py": "zhījiān",
+      "g": "between"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "一条"
+    },
+    {
+      "t": "公路",
+      "py": "gōnglù",
+      "g": "roads"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "平时",
+      "py": "píngshí",
+      "g": "ordinarily"
+    },
+    {
+      "t": "货车",
+      "py": "huòchē",
+      "g": "truck"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "从"
+    },
+    {
+      "t": "北边",
+      "py": "běibian",
+      "g": "to the north"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "通道",
+      "py": "tōngdào",
+      "g": "passage"
+    },
+    {
+      "t": "过境",
+      "py": "guòjìng",
+      "g": "cross a border"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "一天"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "连续",
+      "py": "liánxù",
+      "g": "consecutively"
+    },
+    {
+      "t": "下雨"
+    },
+    {
+      "t": "使",
+      "py": "shǐ",
+      "g": "cause"
+    },
+    {
+      "t": "路面",
+      "py": "lùmiàn",
+      "g": "road surface"
+    },
+    {
+      "t": "受损",
+      "py": "shòusǔn",
+      "g": "be damaged"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "北边",
+      "py": "běibian",
+      "g": "to the north"
+    },
+    {
+      "t": "通道",
+      "py": "tōngdào",
+      "g": "passage"
+    },
+    {
+      "t": "临时",
+      "py": "línshí",
+      "g": "temporarily"
+    },
+    {
+      "t": "封闭",
+      "py": "fēngbì",
+      "g": "close off"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "一家"
+    },
+    {
+      "t": "卖"
+    },
+    {
+      "t": "水果",
+      "py": "shuǐguǒ",
+      "g": "fruit"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "接到",
+      "py": "jiēdào",
+      "g": "receive"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "辆"
+    },
+    {
+      "t": "装",
+      "py": "zhuāng",
+      "g": "load"
+    },
+    {
+      "t": "好"
+    },
+    {
+      "t": "货",
+      "py": "huò",
+      "g": "goods"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "车"
+    },
+    {
+      "t": "已经"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "路上",
+      "py": "lùshang",
+      "g": "on the road"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "辆"
+    },
+    {
+      "t": "车"
+    },
+    {
+      "t": "改道",
+      "py": "gǎidào",
+      "g": "change routes"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "从"
+    },
+    {
+      "t": "南边"
+    },
+    {
+      "t": "过境",
+      "py": "guòjìng",
+      "g": "cross a border"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "南边"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "较",
+      "py": "jiào",
+      "g": "relatively"
+    },
+    {
+      "t": "长"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "到货",
+      "py": "dàohuò",
+      "g": "goods arrive"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "延迟",
+      "py": "yánchí",
+      "g": "delay"
+    },
+    {
+      "t": "半天",
+      "py": "bàntiān",
+      "g": "half a day"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不过",
+      "py": "bùguò",
+      "g": "but"
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "辆"
+    },
+    {
+      "t": "车"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "水果",
+      "py": "shuǐguǒ",
+      "g": "fruit"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "放",
+      "py": "fàng",
+      "g": "put or keep"
+    },
+    {
+      "t": "几"
+    },
+    {
+      "t": "天"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "另一"
+    },
+    {
+      "t": "辆"
+    },
+    {
+      "t": "车"
+    },
+    {
+      "t": "运",
+      "py": "yùn",
+      "g": "transport"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "容易",
+      "py": "róngyì",
+      "g": "easy"
+    },
+    {
+      "t": "坏"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "水果",
+      "py": "shuǐguǒ",
+      "g": "fruit"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "批",
+      "py": "pī",
+      "g": "batch"
+    },
+    {
+      "t": "货",
+      "py": "huò",
+      "g": "goods"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "卖"
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "附近",
+      "py": "fùjìn",
+      "g": "near"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "商店",
+      "py": "shāngdiàn",
+      "g": "shop"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "当地",
+      "py": "dāngdì",
+      "g": "local"
+    },
+    {
+      "t": "商会",
+      "py": "shānghuì",
+      "g": "chamber of commerce"
+    },
+    {
+      "t": "后来",
+      "py": "hòulái",
+      "g": "later"
+    },
+    {
+      "t": "解释",
+      "py": "jiěshì",
+      "g": "explain"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "通道",
+      "py": "tōngdào",
+      "g": "passage"
+    },
+    {
+      "t": "中断",
+      "py": "zhōngduàn",
+      "g": "be interrupted"
+    },
+    {
+      "t": "影响",
+      "py": "yǐngxiǎng",
+      "g": "impact"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "只是"
+    },
+    {
+      "t": "卖"
+    },
+    {
+      "t": "水果",
+      "py": "shuǐguǒ",
+      "g": "fruit"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "市场",
+      "py": "shìchǎng",
+      "g": "market"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "摊主",
+      "py": "tānzhǔ",
+      "g": "stall owner"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "临时",
+      "py": "línshí",
+      "g": "temporarily"
+    },
+    {
+      "t": "换"
+    },
+    {
+      "t": "货",
+      "py": "huò",
+      "g": "goods"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "司机",
+      "py": "sījī",
+      "g": "driver"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "休息",
+      "py": "xiūxi",
+      "g": "rest"
+    },
+    {
+      "t": "时间",
+      "py": "shíjiān",
+      "g": "time"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "两国",
+      "py": "liǎng guó",
+      "g": "both countries"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "工作"
+    },
+    {
+      "t": "人员",
+      "py": "rényuán",
+      "g": "personnel"
+    },
+    {
+      "t": "开始",
+      "py": "kāishǐ",
+      "g": "begin"
+    },
+    {
+      "t": "每天",
+      "py": "měitiān",
+      "g": "every day"
+    },
+    {
+      "t": "交换",
+      "py": "jiāohuàn",
+      "g": "exchange"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "提前",
+      "py": "tíqián",
+      "g": "in advance"
+    },
+    {
+      "t": "知道"
+    },
+    {
+      "t": "哪"
+    },
+    {
+      "t": "条",
+      "py": "tiáo",
+      "g": "measure word"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "走"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "家",
+      "py": "jiā",
+      "g": "company measure"
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "来说",
+      "py": "láishuō",
+      "g": "for"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "一条"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "分散",
+      "py": "fēnsàn",
+      "g": "spread out"
+    },
+    {
+      "t": "风险",
+      "py": "fēngxiǎn",
+      "g": "risk"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "每"
+    },
+    {
+      "t": "次",
+      "py": "cì",
+      "g": "time"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "走"
+    },
+    {
+      "t": "远路",
+      "py": "yuǎnlù",
+      "g": "longer route"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "成本",
+      "py": "chéngběn",
+      "g": "cost"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "增加",
+      "py": "zēngjiā",
+      "g": "increase"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "因此",
+      "py": "yīncǐ",
+      "g": "therefore"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "计划",
+      "py": "jìhuà",
+      "g": "plan"
+    },
+    {
+      "t": "平时",
+      "py": "píngshí",
+      "g": "ordinarily"
+    },
+    {
+      "t": "仍",
+      "py": "réng",
+      "g": "still"
+    },
+    {
+      "t": "走"
+    },
+    {
+      "t": "北边",
+      "py": "běibian",
+      "g": "to the north"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "每月",
+      "py": "měi yuè",
+      "g": "each month"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "辆"
+    },
+    {
+      "t": "车"
+    },
+    {
+      "t": "走"
+    },
+    {
+      "t": "一次"
+    },
+    {
+      "t": "南边"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "司机",
+      "py": "sījī",
+      "g": "driver"
+    },
+    {
+      "t": "熟悉",
+      "py": "shúxī",
+      "g": "familiar"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "两边",
+      "py": "liǎngbiān",
+      "g": "both sides"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "碰到",
+      "py": "pèngdào",
+      "g": "run into"
+    },
+    {
+      "t": "问题"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "不必",
+      "py": "búbì",
+      "g": "need not"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "依赖",
+      "py": "yīlài",
+      "g": "rely on"
+    },
+    {
+      "t": "一条"
+    },
+    {
+      "t": "通道",
+      "py": "tōngdào",
+      "g": "passage"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

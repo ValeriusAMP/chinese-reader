@@ -1,0 +1,1046 @@
+{
+  "id": "w12d4",
+  "week": 12,
+  "day": 4,
+  "type": "dialogue",
+  "topic": "AI",
+  "register": "informal",
+  "title": "同一个漫画角色，换个地方还能认出来吗？",
+  "stretch_words": [
+    "提示词",
+    "一致性",
+    "参照"
+  ],
+  "review_words": [
+    "场景",
+    "预测",
+    "调整"
+  ],
+  "news_date": "2026-11-24",
+  "news_checked_at": "2026-11-29",
+  "sources": [
+    {
+      "title": "Welcome to Niji 8!",
+      "url": "https://nijijourney.com/blog/niji-8",
+      "published_at": "2026-11-24",
+      "accessed_at": "2026-11-29"
+    }
+  ],
+  "source_note": "The announcement shows how its edit feature uses reference images for character consistency. The school-comic example is fictional.",
+  "conversation_phrases": [
+    "我想保留这个角色，只换背景。",
+    "可以用这张图做参照吗？",
+    "先看看效果，再调整吧。"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "甲想为学校的漫画画两张图。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "乙举的例子里，第二张图画在哪里？",
+      "options": [
+        "教室里",
+        "家里",
+        "图书馆里",
+        "操场上"
+      ],
+      "answer_index": 2
+    },
+    {
+      "type": "multiple_choice",
+      "q": "乙建议用什么做参照？",
+      "options": [
+        "一本旧漫画",
+        "一顶红帽子",
+        "一张学校地图",
+        "第一张角色图"
+      ],
+      "answer_index": 3
+    }
+  ],
+  "target_level": "HSK5",
+  "tokens": [
+    {
+      "t": "甲"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "十一"
+    },
+    {
+      "t": "月"
+    },
+    {
+      "t": "二十四"
+    },
+    {
+      "t": "日"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "Niji 8"
+    },
+    {
+      "t": "发布",
+      "py": "fābù",
+      "g": "release"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "官方",
+      "py": "guānfāng",
+      "g": "official"
+    },
+    {
+      "t": "介绍",
+      "py": "jièshào",
+      "g": "introduction"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "这个"
+    },
+    {
+      "t": "画",
+      "py": "huà",
+      "g": "draw"
+    },
+    {
+      "t": "漫画",
+      "py": "mànhuà",
+      "g": "comic"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "模型",
+      "py": "móxíng",
+      "g": "model",
+      "domain": true
+    },
+    {
+      "t": "支持",
+      "py": "zhīchí",
+      "g": "support"
+    },
+    {
+      "t": "修改",
+      "py": "xiūgǎi",
+      "g": "revise"
+    },
+    {
+      "t": "已有",
+      "py": "yǐyǒu",
+      "g": "existing"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "图片",
+      "py": "túpiàn",
+      "g": "image"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "试试"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "学校"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "漫画",
+      "py": "mànhuà",
+      "g": "comic"
+    },
+    {
+      "t": "画",
+      "py": "huà",
+      "g": "draw"
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "图",
+      "py": "tú",
+      "g": "picture"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "比如",
+      "py": "bǐrú",
+      "g": "for example"
+    },
+    {
+      "t": "第一"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "女孩"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "家里"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "第二"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "走进",
+      "py": "zǒu jìn",
+      "g": "walked into"
+    },
+    {
+      "t": "图书馆",
+      "py": "túshūguǎn",
+      "g": "library"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "写"
+    },
+    {
+      "t": "一句",
+      "py": "yī jù",
+      "g": "one sentence"
+    },
+    {
+      "t": "描述",
+      "py": "miáoshù",
+      "g": "description"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "比如",
+      "py": "bǐrú",
+      "g": "for example"
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "戴",
+      "py": "dài",
+      "g": "wear"
+    },
+    {
+      "t": "红"
+    },
+    {
+      "t": "帽子",
+      "py": "màozi",
+      "g": "hat"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "女孩"
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这种",
+      "py": "zhèzhǒng",
+      "g": "this kind of"
+    },
+    {
+      "t": "用来",
+      "py": "yònglái",
+      "g": "used to"
+    },
+    {
+      "t": "告诉"
+    },
+    {
+      "t": "模型",
+      "py": "móxíng",
+      "g": "model",
+      "domain": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "画",
+      "py": "huà",
+      "g": "draw"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "文字",
+      "py": "wénzì",
+      "g": "text"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "叫",
+      "py": "jiào",
+      "g": "call or tell"
+    },
+    {
+      "t": "提示词",
+      "py": "tíshìcí",
+      "g": "prompt",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "甲"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "可"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "同"
+    },
+    {
+      "t": "一句",
+      "py": "yī jù",
+      "g": "one sentence"
+    },
+    {
+      "t": "话"
+    },
+    {
+      "t": "画",
+      "py": "huà",
+      "g": "draw"
+    },
+    {
+      "t": "第二"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "难",
+      "py": "nán",
+      "g": "hard"
+    },
+    {
+      "t": "预测",
+      "py": "yùcè",
+      "g": "predict"
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "脸"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "不会",
+      "py": "bú huì",
+      "g": "will not"
+    },
+    {
+      "t": "变",
+      "py": "biàn",
+      "g": "change"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "读者",
+      "py": "dúzhě",
+      "g": "reader"
+    },
+    {
+      "t": "要是",
+      "py": "yàoshi",
+      "g": "if"
+    },
+    {
+      "t": "认",
+      "py": "rèn",
+      "g": "recognize"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "出",
+      "py": "chū",
+      "g": "contribute or go out"
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "possibly"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "以为",
+      "py": "yǐwéi",
+      "g": "assume"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "另"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "角色",
+      "py": "juésè",
+      "g": "character"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "一致性",
+      "py": "yízhìxìng",
+      "g": "consistency",
+      "domain": true
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "场景",
+      "py": "chǎngjǐng",
+      "g": "scene"
+    },
+    {
+      "t": "换"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "读者",
+      "py": "dúzhě",
+      "g": "reader"
+    },
+    {
+      "t": "仍然",
+      "py": "réngrán",
+      "g": "still"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "认",
+      "py": "rèn",
+      "g": "recognize"
+    },
+    {
+      "t": "出",
+      "py": "chū",
+      "g": "contribute or go out"
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "第一"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "图",
+      "py": "tú",
+      "g": "picture"
+    },
+    {
+      "t": "做"
+    },
+    {
+      "t": "参照",
+      "py": "cānzhào",
+      "g": "use as reference"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "告诉"
+    },
+    {
+      "t": "模型",
+      "py": "móxíng",
+      "g": "model",
+      "domain": true
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "保留",
+      "py": "bǎoliú",
+      "g": "keep"
+    },
+    {
+      "t": "这个"
+    },
+    {
+      "t": "角色",
+      "py": "juésè",
+      "g": "character"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "换"
+    },
+    {
+      "t": "背景",
+      "py": "bèijǐng",
+      "g": "background"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这样"
+    },
+    {
+      "t": "模型",
+      "py": "móxíng",
+      "g": "model",
+      "domain": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "一张"
+    },
+    {
+      "t": "图",
+      "py": "tú",
+      "g": "picture"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "参考",
+      "py": "cānkǎo",
+      "g": "consult"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "甲"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "原来",
+      "py": "yuánlái",
+      "g": "originally"
+    },
+    {
+      "t": "文字",
+      "py": "wénzì",
+      "g": "text"
+    },
+    {
+      "t": "负责",
+      "py": "fùzé",
+      "g": "take responsibility"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "explain or show"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "图片",
+      "py": "túpiàn",
+      "g": "image"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "帮忙",
+      "py": "bāngmáng",
+      "g": "help"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "explain or show"
+    },
+    {
+      "t": "哪些",
+      "py": "nǎxiē",
+      "g": "which ones"
+    },
+    {
+      "t": "特点",
+      "py": "tèdiǎn",
+      "g": "characteristic"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "留",
+      "py": "liú",
+      "g": "leave"
+    },
+    {
+      "t": "下来",
+      "py": "xià lái",
+      "g": "down"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "画",
+      "py": "huà",
+      "g": "draw"
+    },
+    {
+      "t": "好"
+    },
+    {
+      "t": "第一"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "试着",
+      "py": "shìzhe",
+      "g": "try to"
+    },
+    {
+      "t": "换"
+    },
+    {
+      "t": "地方"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "看看"
+    },
+    {
+      "t": "效果",
+      "py": "xiàoguǒ",
+      "g": "results"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjust"
+    },
+    {
+      "t": "吧"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "要是",
+      "py": "yàoshi",
+      "g": "if"
+    },
+    {
+      "t": "帽子",
+      "py": "màozi",
+      "g": "hat"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "颜色",
+      "py": "yánsè",
+      "g": "color"
+    },
+    {
+      "t": "变",
+      "py": "biàn",
+      "g": "change"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "补",
+      "py": "bǔ",
+      "g": "add"
+    },
+    {
+      "t": "一句",
+      "py": "yī jù",
+      "g": "one sentence"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "保持",
+      "py": "bǎochí",
+      "g": "maintain"
+    },
+    {
+      "t": "帽子",
+      "py": "màozi",
+      "g": "hat"
+    },
+    {
+      "t": "原来",
+      "py": "yuánlái",
+      "g": "originally"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "颜色",
+      "py": "yánsè",
+      "g": "color"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

@@ -1,0 +1,921 @@
+{
+  "id": "w12d5",
+  "week": 12,
+  "day": 5,
+  "type": "article",
+  "topic": "compliance",
+  "register": "professional",
+  "title": "发出资料以前，再看一眼",
+  "stretch_words": [
+    "剔除",
+    "归档",
+    "签收"
+  ],
+  "review_words": [
+    "依据",
+    "规则",
+    "保存"
+  ],
+  "scenario_note": "Fictional company workflow for sending a draft to an external design firm.",
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "员工直接在原件里删掉了报名信息。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "员工发出资料前请同事做了什么？",
+      "options": [
+        "再检查副本",
+        "修改活动日期",
+        "联系报名的人",
+        "设计一张海报"
+      ],
+      "answer_index": 0
+    },
+    {
+      "type": "multiple_choice",
+      "q": "第一版海报上哪项信息写错了？",
+      "options": [
+        "活动名称",
+        "活动地点",
+        "活动时间",
+        "公司名称"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "target_level": "HSK5",
+  "tokens": [
+    {
+      "t": "一家"
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "准备",
+      "py": "zhǔnbèi",
+      "g": "prepare"
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "外部",
+      "py": "wàibù",
+      "g": "external"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "设计",
+      "py": "shèjì",
+      "g": "design"
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "做"
+    },
+    {
+      "t": "一张"
+    },
+    {
+      "t": "活动",
+      "py": "huódòng",
+      "g": "activity"
+    },
+    {
+      "t": "海报",
+      "py": "hǎibào",
+      "g": "poster"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "负责",
+      "py": "fùzé",
+      "g": "take responsibility"
+    },
+    {
+      "t": "联系",
+      "py": "liánxì",
+      "g": "contact"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "员工",
+      "py": "yuángōng",
+      "g": "employee"
+    },
+    {
+      "t": "原本",
+      "py": "yuánběn",
+      "g": "originally"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "整个",
+      "py": "zhěnggè",
+      "g": "whole"
+    },
+    {
+      "t": "活动",
+      "py": "huódòng",
+      "g": "activity"
+    },
+    {
+      "t": "文件夹",
+      "py": "wénjiànjiā",
+      "g": "folder"
+    },
+    {
+      "t": "发",
+      "py": "fā",
+      "g": "send"
+    },
+    {
+      "t": "过去",
+      "py": "guòqù",
+      "g": "go over"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "提醒",
+      "py": "tíxǐng",
+      "g": "remind"
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "里面",
+      "py": "lǐmiàn",
+      "g": "inside"
+    },
+    {
+      "t": "还有",
+      "py": "háiyǒu",
+      "g": "also have"
+    },
+    {
+      "t": "报名",
+      "py": "bàomíng",
+      "g": "register"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "电话"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "住址",
+      "py": "zhùzhǐ",
+      "g": "home address"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "做"
+    },
+    {
+      "t": "海报",
+      "py": "hǎibào",
+      "g": "poster"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "需要"
+    },
+    {
+      "t": "活动",
+      "py": "huódòng",
+      "g": "activity"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "名称",
+      "py": "míngchēng",
+      "g": "name"
+    },
+    {
+      "t": "、",
+      "punct": true
+    },
+    {
+      "t": "日期",
+      "py": "rìqī",
+      "g": "date"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "地点"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "复制",
+      "py": "fùzhì",
+      "g": "copy"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一份"
+    },
+    {
+      "t": "单独",
+      "py": "dāndú",
+      "g": "separate"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "文件",
+      "py": "wénjiàn",
+      "g": "document"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "从"
+    },
+    {
+      "t": "副本",
+      "py": "fùběn",
+      "g": "copy"
+    },
+    {
+      "t": "里"
+    },
+    {
+      "t": "剔除",
+      "py": "tīchú",
+      "g": "remove"
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "需要"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "信息",
+      "py": "xìnxī",
+      "g": "information"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "没"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "原件",
+      "py": "yuánjiàn",
+      "g": "original document"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "因为"
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "保存",
+      "py": "bǎocún",
+      "g": "save"
+    },
+    {
+      "t": "报名",
+      "py": "bàomíng",
+      "g": "register"
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "record"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "接着",
+      "py": "jiēzhe",
+      "g": "next"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "inspect"
+    },
+    {
+      "t": "一遍",
+      "py": "yī biàn",
+      "g": "once"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "确认",
+      "py": "quèrèn",
+      "g": "to confirm"
+    },
+    {
+      "t": "发出去",
+      "py": "fāchuqu",
+      "g": "send out"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "一份"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "海报",
+      "py": "hǎibào",
+      "g": "poster"
+    },
+    {
+      "t": "需要"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "内容",
+      "py": "nèiróng",
+      "g": "content"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "按",
+      "py": "àn",
+      "g": "according to"
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "规则",
+      "py": "guīzé",
+      "g": "rules"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "员工",
+      "py": "yuángōng",
+      "g": "employee"
+    },
+    {
+      "t": "发出",
+      "py": "fāchū",
+      "g": "send out"
+    },
+    {
+      "t": "资料",
+      "py": "zīliào",
+      "g": "materials/information"
+    },
+    {
+      "t": "以后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "发出",
+      "py": "fāchū",
+      "g": "send out"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "文件",
+      "py": "wénjiàn",
+      "g": "document"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "日期",
+      "py": "rìqī",
+      "g": "date"
+    },
+    {
+      "t": "一起"
+    },
+    {
+      "t": "归档",
+      "py": "guīdàng",
+      "g": "file for record"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "设计",
+      "py": "shèjì",
+      "g": "design"
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "下载",
+      "py": "xiàzài",
+      "g": "download"
+    },
+    {
+      "t": "文件",
+      "py": "wénjiàn",
+      "g": "document"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "回信",
+      "py": "huíxìn",
+      "g": "reply in writing"
+    },
+    {
+      "t": "签收",
+      "py": "qiānshōu",
+      "g": "acknowledge receipt"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这样"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "日后",
+      "py": "rìhòu",
+      "g": "later on"
+    },
+    {
+      "t": "如果"
+    },
+    {
+      "t": "有人"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "当时",
+      "py": "dāngshí",
+      "g": "at that time"
+    },
+    {
+      "t": "收到",
+      "py": "shōudào",
+      "g": "receive"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "record"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "作为",
+      "py": "zuòwéi",
+      "g": "as"
+    },
+    {
+      "t": "依据",
+      "py": "yījù",
+      "g": "basis"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "两天"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "设计",
+      "py": "shèjì",
+      "g": "design"
+    },
+    {
+      "t": "团队",
+      "py": "tuánduì",
+      "g": "team"
+    },
+    {
+      "t": "发来",
+      "py": "fālái",
+      "g": "send over"
+    },
+    {
+      "t": "第一"
+    },
+    {
+      "t": "版",
+      "py": "bǎn",
+      "g": "version"
+    },
+    {
+      "t": "海报",
+      "py": "hǎibào",
+      "g": "poster"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "员工",
+      "py": "yuángōng",
+      "g": "employee"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "海报",
+      "py": "hǎibào",
+      "g": "poster"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "地点"
+    },
+    {
+      "t": "写"
+    },
+    {
+      "t": "错",
+      "py": "cuò",
+      "g": "wrong"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "打开"
+    },
+    {
+      "t": "当时",
+      "py": "dāngshí",
+      "g": "at that time"
+    },
+    {
+      "t": "保存",
+      "py": "bǎocún",
+      "g": "save"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "副本",
+      "py": "fùběn",
+      "g": "copy"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "确认",
+      "py": "quèrèn",
+      "g": "to confirm"
+    },
+    {
+      "t": "发出",
+      "py": "fāchū",
+      "g": "send out"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "地点"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "海报",
+      "py": "hǎibào",
+      "g": "poster"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "因为"
+    },
+    {
+      "t": "留",
+      "py": "liú",
+      "g": "leave"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "record"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "两边",
+      "py": "liǎngbiān",
+      "g": "both sides"
+    },
+    {
+      "t": "很快"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "找到"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "问题"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

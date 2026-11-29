@@ -1,0 +1,253 @@
+{
+  "id": "w12d7",
+  "week": 12,
+  "day": 7,
+  "type": "review",
+  "title": "复习",
+  "eligible_word_count": 583,
+  "selection_policy": "Revisit all six missed cloze words in new sentences, include the 13 highest lapse/due priorities and three older words, and use new taps first in reading.",
+  "items": [
+    {
+      "format": "matching",
+      "pairs": [
+        {
+          "t": "将",
+          "py": "jiāng",
+          "g": "formal object marker"
+        },
+        {
+          "t": "机构",
+          "py": "jīgòu",
+          "g": "institution/firm"
+        },
+        {
+          "t": "格局",
+          "py": "géjú",
+          "g": "overall pattern"
+        },
+        {
+          "t": "话语权",
+          "py": "huàyǔquán",
+          "g": "say in decisions"
+        },
+        {
+          "t": "货物",
+          "py": "huòwù",
+          "g": "goods"
+        }
+      ]
+    },
+    {
+      "format": "recognition_mc",
+      "word": {
+        "t": "预言",
+        "py": "yùyán",
+        "g": "prophecy"
+      },
+      "prompt": "预言的意思是？",
+      "options": [
+        "excuse",
+        "prophecy",
+        "evidence",
+        "agreement"
+      ],
+      "answer_index": 1
+    },
+    {
+      "format": "recognition_mc",
+      "word": {
+        "t": "博弈",
+        "py": "bóyì",
+        "g": "strategic contest"
+      },
+      "prompt": "博弈的意思是？",
+      "options": [
+        "work schedule",
+        "public statement",
+        "strategic contest",
+        "written request"
+      ],
+      "answer_index": 2
+    },
+    {
+      "format": "recognition_mc",
+      "word": {
+        "t": "庞大",
+        "py": "pángdà",
+        "g": "enormous"
+      },
+      "prompt": "庞大的意思是？",
+      "options": [
+        "enormous",
+        "fragile",
+        "narrow",
+        "ordinary"
+      ],
+      "answer_index": 0
+    },
+    {
+      "format": "reverse_recall_mc",
+      "word": {
+        "t": "重塑",
+        "py": "chóngsù",
+        "g": "reshape"
+      },
+      "prompt": "“reshape”用中文怎么说？",
+      "options": [
+        "回顾",
+        "维持",
+        "推迟",
+        "重塑"
+      ],
+      "answer_index": 3
+    },
+    {
+      "format": "reverse_recall_mc",
+      "word": {
+        "t": "预测",
+        "py": "yùcè",
+        "g": "predict"
+      },
+      "prompt": "“predict”用中文怎么说？",
+      "options": [
+        "预测",
+        "预约",
+        "预付",
+        "预留"
+      ],
+      "answer_index": 0
+    },
+    {
+      "format": "reverse_recall_mc",
+      "word": {
+        "t": "维持",
+        "py": "wéichí",
+        "g": "maintain"
+      },
+      "prompt": "“maintain”用中文怎么说？",
+      "options": [
+        "改道",
+        "维持",
+        "辨认",
+        "延迟"
+      ],
+      "answer_index": 1
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "证据",
+        "py": "zhèngjù",
+        "g": "evidence"
+      },
+      "sentence": "这张收据显示她已经付过钱，可以作为___。",
+      "options": [
+        "承诺",
+        "预算",
+        "证据",
+        "提议"
+      ],
+      "answer_index": 2
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "调整",
+        "py": "tiáozhěng",
+        "g": "adjust"
+      },
+      "sentence": "从九点改到十点以后，请记得___日历上的会议时间。",
+      "options": [
+        "分散",
+        "签收",
+        "预测",
+        "调整"
+      ],
+      "answer_index": 3
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "分散",
+        "py": "fēnsàn",
+        "g": "spread out"
+      },
+      "sentence": "入口太挤了，老师请大家___到操场的各个角落。",
+      "options": [
+        "分散",
+        "剔除",
+        "留痕",
+        "调高"
+      ],
+      "answer_index": 0
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "轨道",
+        "py": "guǐdào",
+        "g": "track"
+      },
+      "sentence": "地铁列车沿着两根钢轨铺成的___向前行驶。",
+      "options": [
+        "线索",
+        "轨道",
+        "场景",
+        "仓库"
+      ],
+      "answer_index": 1
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "延迟",
+        "py": "yánchí",
+        "g": "delay"
+      },
+      "sentence": "因为大雪，原定八点起飞的航班___到十点才起飞。",
+      "options": [
+        "分散",
+        "核实",
+        "延迟",
+        "归档"
+      ],
+      "answer_index": 2
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "预算",
+        "py": "yùsuàn",
+        "g": "budget"
+      },
+      "sentence": "我们最多能花两千元装修。这笔钱就是这次装修的___。",
+      "options": [
+        "证据",
+        "余地",
+        "轨道",
+        "预算"
+      ],
+      "answer_index": 3
+    },
+    {
+      "format": "flashcard_selfrate",
+      "word": {
+        "t": "预言",
+        "py": "yùyán",
+        "g": "prophecy"
+      },
+      "prompt": "预言",
+      "back": "yùyán — prophecy"
+    },
+    {
+      "format": "flashcard_selfrate",
+      "word": {
+        "t": "重塑",
+        "py": "chóngsù",
+        "g": "reshape"
+      },
+      "prompt": "重塑",
+      "back": "chóngsù — reshape"
+    }
+  ]
+}

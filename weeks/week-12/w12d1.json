@@ -1,0 +1,957 @@
+{
+  "id": "w12d1",
+  "week": 12,
+  "day": 1,
+  "type": "dialogue",
+  "topic": "philosophy",
+  "register": "informal",
+  "title": "别人迟到，你会怎么想？",
+  "stretch_words": [
+    "克制",
+    "体谅",
+    "反省"
+  ],
+  "review_words": [
+    "证据",
+    "调整",
+    "立场"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "甲的同事迟到了二十分钟。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "同事在路上帮老人做了什么？",
+      "options": [
+        "找回手机",
+        "叫了一辆车",
+        "提起行李",
+        "找到座位"
+      ],
+      "answer_index": 0
+    },
+    {
+      "type": "multiple_choice",
+      "q": "乙建议甲请同事下次怎么做？",
+      "options": [
+        "请老人帮忙",
+        "迟到前发消息",
+        "把地点换近些",
+        "见面前先道歉"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "target_level": "HSK5",
+  "tokens": [
+    {
+      "t": "甲"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "昨天"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "colleague"
+    },
+    {
+      "t": "约好",
+      "py": "yuēhǎo",
+      "g": "agree in advance"
+    },
+    {
+      "t": "六"
+    },
+    {
+      "t": "点"
+    },
+    {
+      "t": "见面",
+      "py": "jiànmiàn",
+      "g": "meet in person"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "迟到",
+      "py": "chídào",
+      "g": "arrive late"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "二十",
+      "py": "èrshí",
+      "g": "twenty"
+    },
+    {
+      "t": "分钟"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "没"
+    },
+    {
+      "t": "发",
+      "py": "fā",
+      "g": "send"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "当时",
+      "py": "dāngshí",
+      "g": "at that time"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "根本",
+      "py": "gēnběn",
+      "g": "at all"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "在乎",
+      "py": "zàihu",
+      "g": "care about"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "时间",
+      "py": "shíjiān",
+      "g": "time"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "生气",
+      "py": "shēngqì",
+      "g": "get angry"
+    },
+    {
+      "t": "很"
+    },
+    {
+      "t": "正常",
+      "py": "zhèngcháng",
+      "g": "normal"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "不过",
+      "py": "bùguò",
+      "g": "but"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "迟到",
+      "py": "chídào",
+      "g": "arrive late"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "原因",
+      "py": "yuányīn",
+      "g": "reason"
+    },
+    {
+      "t": "很多"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "手里",
+      "py": "shǒulǐ",
+      "g": "in one’s hand"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "证据",
+      "py": "zhèngjù",
+      "g": "evidence"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "explain or show"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "真的",
+      "py": "zhēnde",
+      "g": "really"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "在乎",
+      "py": "zàihu",
+      "g": "care about"
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "呢"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "甲"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "后来",
+      "py": "hòulái",
+      "g": "later"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "知道"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "路上",
+      "py": "lùshang",
+      "g": "on the road"
+    },
+    {
+      "t": "帮"
+    },
+    {
+      "t": "一位",
+      "py": "yīwèi",
+      "g": "a"
+    },
+    {
+      "t": "老人"
+    },
+    {
+      "t": "找回",
+      "py": "zhǎohuí",
+      "g": "retrieve"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "手机",
+      "py": "shǒujī",
+      "g": "mobile phone"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "不过",
+      "py": "bùguò",
+      "g": "but"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "还是",
+      "py": "háishi",
+      "g": "still"
+    },
+    {
+      "t": "觉得"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "应该"
+    },
+    {
+      "t": "提前",
+      "py": "tíqián",
+      "g": "in advance"
+    },
+    {
+      "t": "通知",
+      "py": "tōngzhī",
+      "g": "notify"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "完全",
+      "py": "wánquán",
+      "g": "completely"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "生气",
+      "py": "shēngqì",
+      "g": "get angry"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "太"
+    },
+    {
+      "t": "难",
+      "py": "nán",
+      "g": "hard"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "吧"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "当然",
+      "py": "dāngrán",
+      "g": "of course"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "体谅",
+      "py": "tǐliàng",
+      "g": "be understanding"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "难处",
+      "py": "nánchu",
+      "g": "difficulty"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "同时",
+      "py": "tóngshí",
+      "g": "at the same time"
+    },
+    {
+      "t": "讲清",
+      "py": "jiǎngqīng",
+      "g": "explain clearly"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "要求",
+      "py": "yāoqiú",
+      "g": "requirements"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "克制",
+      "py": "kèzhì",
+      "g": "restrain"
+    },
+    {
+      "t": "一下"
+    },
+    {
+      "t": "怒气",
+      "py": "nùqì",
+      "g": "anger"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "下次",
+      "py": "xià cì",
+      "g": "next time"
+    },
+    {
+      "t": "要是",
+      "py": "yàoshi",
+      "g": "if"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "迟到",
+      "py": "chídào",
+      "g": "arrive late"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "不能"
+    },
+    {
+      "t": "提前",
+      "py": "tíqián",
+      "g": "in advance"
+    },
+    {
+      "t": "发",
+      "py": "fā",
+      "g": "send"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "甲"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "这样"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjust"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "判断",
+      "py": "pànduàn",
+      "g": "judge"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "说明",
+      "py": "shuōmíng",
+      "g": "explain or show"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "立场",
+      "py": "lìchǎng",
+      "g": "stance"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "反省",
+      "py": "fǎnxǐng",
+      "g": "reflect on yourself"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "为什么",
+      "py": "wèishéme",
+      "g": "why"
+    },
+    {
+      "t": "急着",
+      "py": "jízhe",
+      "g": "be in a hurry"
+    },
+    {
+      "t": "下结论",
+      "py": "xià jiélùn",
+      "g": "draw a conclusion"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "同时",
+      "py": "tóngshí",
+      "g": "at the same time"
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "下次",
+      "py": "xià cì",
+      "g": "next time"
+    },
+    {
+      "t": "提前",
+      "py": "tíqián",
+      "g": "in advance"
+    },
+    {
+      "t": "联系",
+      "py": "liánxì",
+      "g": "contact"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "啊"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "一"
+    },
+    {
+      "t": "开口",
+      "py": "kāikǒu",
+      "g": "start speaking"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "指责",
+      "py": "zhǐzé",
+      "g": "blame"
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other side"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "possibly"
+    },
+    {
+      "t": "只顾",
+      "py": "zhǐgù",
+      "g": "care only about"
+    },
+    {
+      "t": "为"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "解释",
+      "py": "jiěshì",
+      "g": "explain"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "讲清",
+      "py": "jiǎngqīng",
+      "g": "explain clearly"
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "多久",
+      "py": "duōjiǔ",
+      "g": "how long"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "谈",
+      "py": "tán",
+      "g": "discuss"
+    },
+    {
+      "t": "下次",
+      "py": "xià cì",
+      "g": "next time"
+    },
+    {
+      "t": "怎么"
+    },
+    {
+      "t": "联系",
+      "py": "liánxì",
+      "g": "contact"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "两个人",
+      "py": "liǎng ge rén",
+      "g": "two people"
+    },
+    {
+      "t": "比较",
+      "py": "bǐjiào",
+      "g": "relatively"
+    },
+    {
+      "t": "容易",
+      "py": "róngyì",
+      "g": "easy"
+    },
+    {
+      "t": "商量",
+      "py": "shāngliang",
+      "g": "talk it over"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "定",
+      "py": "dìng",
+      "g": "set"
+    },
+    {
+      "t": "见面",
+      "py": "jiànmiàn",
+      "g": "meet in person"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "时间",
+      "py": "shíjiān",
+      "g": "time"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "双方",
+      "py": "shuāngfāng",
+      "g": "both sides"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "事",
+      "py": "shì",
+      "g": "thing"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "总得",
+      "py": "zǒng děi",
+      "g": "still have to"
+    },
+    {
+      "t": "互相",
+      "py": "hùxiāng",
+      "g": "each other"
+    },
+    {
+      "t": "考虑",
+      "py": "kǎolǜ",
+      "g": "consider"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

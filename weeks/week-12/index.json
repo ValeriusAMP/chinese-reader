@@ -1,0 +1,59 @@
+{
+  "week": 12,
+  "articles": [
+    {
+      "id": "w12d1",
+      "day": 1,
+      "type": "dialogue",
+      "topic": "philosophy",
+      "title": "别人迟到，你会怎么想？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w12d2",
+      "day": 2,
+      "type": "article",
+      "topic": "finance",
+      "title": "四个人一起办活动，费用怎么分？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w12d3",
+      "day": 3,
+      "type": "article",
+      "topic": "geopolitics",
+      "title": "边境通道临时关闭以后",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w12d4",
+      "day": 4,
+      "type": "dialogue",
+      "topic": "AI",
+      "title": "同一个漫画角色，换个地方还能认出来吗？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w12d5",
+      "day": 5,
+      "type": "article",
+      "topic": "compliance",
+      "title": "发出资料以前，再看一眼",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w12d6",
+      "day": 6,
+      "type": "story",
+      "topic": "history",
+      "title": "《雨夜驿站》第二章：灯下的名字",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w12d7",
+      "day": 7,
+      "type": "review",
+      "title": "复习"
+    }
+  ]
+}
