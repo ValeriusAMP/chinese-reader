@@ -1,0 +1,520 @@
+{
+  "week": 12,
+  "exported_at": "2026-12-13T13:10:50.594Z",
+  "articles": [
+    {
+      "id": "w12d1",
+      "topic": "philosophy",
+      "type": "dialogue",
+      "target_level": "HSK5",
+      "completed": true,
+      "difficulty_rating": "too_easy",
+      "topic_rating": "meh",
+      "comprehension": [
+        {
+          "type": "true_false",
+          "correct": true
+        },
+        {
+          "type": "multiple_choice",
+          "correct": true
+        },
+        {
+          "type": "multiple_choice",
+          "correct": true
+        }
+      ],
+      "comment": "",
+      "words_tapped": [
+        {
+          "t": "证据",
+          "py": "zhèngjù",
+          "g": "evidence"
+        },
+        {
+          "t": "难处",
+          "py": "nánchu",
+          "g": "difficulty"
+        },
+        {
+          "t": "克制",
+          "py": "kèzhì",
+          "g": "restrain"
+        },
+        {
+          "t": "怒气",
+          "py": "nùqì",
+          "g": "anger"
+        },
+        {
+          "t": "立场",
+          "py": "lìchǎng",
+          "g": "stance"
+        },
+        {
+          "t": "反省",
+          "py": "fǎnxǐng",
+          "g": "reflect on yourself"
+        },
+        {
+          "t": "只顾",
+          "py": "zhǐgù",
+          "g": "care only about"
+        },
+        {
+          "t": "讲清",
+          "py": "jiǎngqīng",
+          "g": "explain clearly"
+        }
+      ],
+      "unknown_rate": 0.0952
+    },
+    {
+      "id": "w12d2",
+      "topic": "finance",
+      "type": "article",
+      "target_level": "HSK5",
+      "completed": true,
+      "difficulty_rating": "just_right",
+      "topic_rating": "meh",
+      "comprehension": [
+        {
+          "type": "true_false",
+          "correct": true
+        },
+        {
+          "type": "multiple_choice",
+          "correct": true
+        },
+        {
+          "type": "multiple_choice",
+          "correct": true
+        }
+      ],
+      "comment": "",
+      "words_tapped": [
+        {
+          "t": "社区",
+          "py": "shèqū",
+          "g": "community"
+        },
+        {
+          "t": "旧书",
+          "py": "jiùshū",
+          "g": "used books"
+        },
+        {
+          "t": "场地",
+          "py": "chǎngdì",
+          "g": "venue"
+        },
+        {
+          "t": "饮用水",
+          "py": "yǐnyòngshuǐ",
+          "g": "drinking water"
+        },
+        {
+          "t": "海报",
+          "py": "hǎibào",
+          "g": "poster"
+        },
+        {
+          "t": "预算",
+          "py": "yùsuàn",
+          "g": "budget"
+        },
+        {
+          "t": "分摊",
+          "py": "fēntān",
+          "g": "split the cost"
+        },
+        {
+          "t": "既然",
+          "py": "jìrán",
+          "g": "since"
+        },
+        {
+          "t": "临时",
+          "py": "línshí",
+          "g": "temporarily"
+        },
+        {
+          "t": "报价",
+          "py": "bàojià",
+          "g": "quote a price"
+        },
+        {
+          "t": "其余",
+          "py": "qíyú",
+          "g": "the rest"
+        },
+        {
+          "t": "群",
+          "py": "qún",
+          "g": "group chat"
+        }
+      ],
+      "unknown_rate": 0.1333
+    },
+    {
+      "id": "w12d3",
+      "topic": "geopolitics",
+      "type": "article",
+      "target_level": "HSK5",
+      "completed": true,
+      "difficulty_rating": "just_right",
+      "topic_rating": "disliked",
+      "comprehension": [
+        {
+          "type": "true_false",
+          "correct": true
+        },
+        {
+          "type": "multiple_choice",
+          "correct": true
+        },
+        {
+          "type": "multiple_choice",
+          "correct": true
+        }
+      ],
+      "comment": "",
+      "words_tapped": [
+        {
+          "t": "连续",
+          "py": "liánxù",
+          "g": "consecutively"
+        },
+        {
+          "t": "临时",
+          "py": "línshí",
+          "g": "temporarily"
+        },
+        {
+          "t": "封闭",
+          "py": "fēngbì",
+          "g": "close off"
+        },
+        {
+          "t": "过境",
+          "py": "guòjìng",
+          "g": "cross a border"
+        },
+        {
+          "t": "中断",
+          "py": "zhōngduàn",
+          "g": "be interrupted"
+        },
+        {
+          "t": "摊主",
+          "py": "tānzhǔ",
+          "g": "stall owner"
+        },
+        {
+          "t": "熟悉",
+          "py": "shúxī",
+          "g": "familiar"
+        },
+        {
+          "t": "不必",
+          "py": "búbì",
+          "g": "need not"
+        }
+      ],
+      "unknown_rate": 0.0851
+    },
+    {
+      "id": "w12d4",
+      "topic": "AI",
+      "type": "dialogue",
+      "target_level": "HSK5",
+      "completed": true,
+      "difficulty_rating": "just_right",
+      "topic_rating": "meh",
+      "comprehension": [
+        {
+          "type": "true_false",
+          "correct": true
+        },
+        {
+          "type": "multiple_choice",
+          "correct": false
+        },
+        {
+          "type": "multiple_choice",
+          "correct": true
+        }
+      ],
+      "comment": "",
+      "words_tapped": [
+        {
+          "t": "官方",
+          "py": "guānfāng",
+          "g": "official"
+        },
+        {
+          "t": "漫画",
+          "py": "mànhuà",
+          "g": "comic"
+        },
+        {
+          "t": "修改",
+          "py": "xiūgǎi",
+          "g": "revise"
+        },
+        {
+          "t": "走进",
+          "py": "zǒu jìn",
+          "g": "walked into"
+        },
+        {
+          "t": "提示词",
+          "py": "tíshìcí",
+          "g": "prompt"
+        },
+        {
+          "t": "读者",
+          "py": "dúzhě",
+          "g": "reader"
+        },
+        {
+          "t": "一致性",
+          "py": "yízhìxìng",
+          "g": "consistency"
+        },
+        {
+          "t": "场景",
+          "py": "chǎngjǐng",
+          "g": "scene"
+        },
+        {
+          "t": "参照",
+          "py": "cānzhào",
+          "g": "use as reference"
+        }
+      ],
+      "unknown_rate": 0.1
+    },
+    {
+      "id": "w12d5",
+      "topic": "compliance",
+      "type": "article",
+      "target_level": "HSK5",
+      "completed": true,
+      "difficulty_rating": "just_right",
+      "topic_rating": "meh",
+      "comprehension": [
+        {
+          "type": "true_false",
+          "correct": true
+        },
+        {
+          "type": "multiple_choice",
+          "correct": true
+        },
+        {
+          "type": "multiple_choice",
+          "correct": true
+        }
+      ],
+      "comment": "",
+      "words_tapped": [
+        {
+          "t": "海报",
+          "py": "hǎibào",
+          "g": "poster"
+        },
+        {
+          "t": "报名",
+          "py": "bàomíng",
+          "g": "register"
+        },
+        {
+          "t": "住址",
+          "py": "zhùzhǐ",
+          "g": "home address"
+        },
+        {
+          "t": "名称",
+          "py": "míngchēng",
+          "g": "name"
+        },
+        {
+          "t": "副本",
+          "py": "fùběn",
+          "g": "copy"
+        },
+        {
+          "t": "剔除",
+          "py": "tīchú",
+          "g": "remove"
+        },
+        {
+          "t": "接着",
+          "py": "jiēzhe",
+          "g": "next"
+        },
+        {
+          "t": "规则",
+          "py": "guīzé",
+          "g": "rules"
+        },
+        {
+          "t": "归档",
+          "py": "guīdàng",
+          "g": "file for record"
+        },
+        {
+          "t": "签收",
+          "py": "qiānshōu",
+          "g": "acknowledge receipt"
+        },
+        {
+          "t": "依据",
+          "py": "yījù",
+          "g": "basis"
+        },
+        {
+          "t": "副本",
+          "py": "fùběn",
+          "g": "copy"
+        }
+      ],
+      "unknown_rate": 0.1263
+    },
+    {
+      "id": "w12d6",
+      "topic": "history",
+      "type": "story",
+      "target_level": "HSK5",
+      "completed": true,
+      "difficulty_rating": "just_right",
+      "topic_rating": "disliked",
+      "comprehension": [
+        {
+          "type": "true_false",
+          "correct": false
+        },
+        {
+          "type": "multiple_choice",
+          "correct": false
+        },
+        {
+          "type": "multiple_choice",
+          "correct": false
+        }
+      ],
+      "comment": "没看过",
+      "words_tapped": [
+        {
+          "t": "驿站",
+          "py": "yìzhàn",
+          "g": "relay station"
+        },
+        {
+          "t": "冲坏",
+          "py": "chōnghuài",
+          "g": "damage by flooding"
+        }
+      ],
+      "unknown_rate": 0.0217
+    }
+  ],
+  "review_results": [
+    {
+      "word": "将",
+      "format": "matching",
+      "correct": true
+    },
+    {
+      "word": "机构",
+      "format": "matching",
+      "correct": true
+    },
+    {
+      "word": "格局",
+      "format": "matching",
+      "correct": true
+    },
+    {
+      "word": "话语权",
+      "format": "matching",
+      "correct": true
+    },
+    {
+      "word": "货物",
+      "format": "matching",
+      "correct": true
+    },
+    {
+      "word": "预言",
+      "format": "recognition_mc",
+      "correct": true
+    },
+    {
+      "word": "博弈",
+      "format": "recognition_mc",
+      "correct": true
+    },
+    {
+      "word": "庞大",
+      "format": "recognition_mc",
+      "correct": true
+    },
+    {
+      "word": "重塑",
+      "format": "reverse_recall_mc",
+      "correct": true
+    },
+    {
+      "word": "预测",
+      "format": "reverse_recall_mc",
+      "correct": true
+    },
+    {
+      "word": "维持",
+      "format": "reverse_recall_mc",
+      "correct": true
+    },
+    {
+      "word": "证据",
+      "format": "cloze",
+      "correct": false
+    },
+    {
+      "word": "调整",
+      "format": "cloze",
+      "correct": false
+    },
+    {
+      "word": "分散",
+      "format": "cloze",
+      "correct": false
+    },
+    {
+      "word": "轨道",
+      "format": "cloze",
+      "correct": false
+    },
+    {
+      "word": "延迟",
+      "format": "cloze",
+      "correct": true
+    },
+    {
+      "word": "预算",
+      "format": "cloze",
+      "correct": true
+    },
+    {
+      "word": "预言",
+      "format": "flashcard_selfrate",
+      "self_rating": "got_it"
+    },
+    {
+      "word": "重塑",
+      "format": "flashcard_selfrate",
+      "self_rating": "got_it"
+    }
+  ]
+}
