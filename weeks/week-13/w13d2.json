@@ -1,0 +1,982 @@
+{
+  "id": "w13d2",
+  "week": 13,
+  "day": 2,
+  "type": "article",
+  "topic": "finance",
+  "register": "formal",
+  "title": "共用打印机，账该怎么算？",
+  "stretch_words": [
+    "耗材",
+    "对账",
+    "结清"
+  ],
+  "review_words": [
+    "调整",
+    "预算",
+    "分摊"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "新算法把月租和耗材都按每个人打印的页数来分。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "按新算法，小林这个月总共要付多少钱？",
+      "options": [
+        "四十元",
+        "六十元",
+        "七十元",
+        "九十元整"
+      ],
+      "answer_index": 2
+    },
+    {
+      "type": "multiple_choice",
+      "q": "如果下个月三个人各打印一百页，其他条件不变，费用会怎么分？",
+      "options": [
+        "只有月租会分得一样多",
+        "三个人仍会各付不同的金额",
+        "只有耗材费会分得一样多",
+        "两项都会平分"
+      ],
+      "answer_index": 3
+    }
+  ],
+  "target_level": "HSK5",
+  "tokens": [
+    {
+      "t": "三"
+    },
+    {
+      "t": "位"
+    },
+    {
+      "t": "自由职业者",
+      "py": "zìyóu zhíyèzhě",
+      "g": "freelancer"
+    },
+    {
+      "t": "共用",
+      "py": "gòngyòng",
+      "g": "share the use of"
+    },
+    {
+      "t": "一间"
+    },
+    {
+      "t": "工作室",
+      "py": "gōngzuòshì",
+      "g": "studio; work space"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他们"
+    },
+    {
+      "t": "准备",
+      "py": "zhǔnbèi",
+      "g": "plan to"
+    },
+    {
+      "t": "租",
+      "py": "zū",
+      "g": "rent"
+    },
+    {
+      "t": "一台",
+      "py": "yī tái",
+      "g": "one"
+    },
+    {
+      "t": "打印机",
+      "py": "dǎyìnjī",
+      "g": "printer"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "月租",
+      "py": "yuèzū",
+      "g": "monthly rent"
+    },
+    {
+      "t": "九十",
+      "py": "jiǔshí",
+      "g": "ninety"
+    },
+    {
+      "t": "元"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "墨",
+      "py": "mò",
+      "g": "ink"
+    },
+    {
+      "t": "另外",
+      "py": "lìngwài",
+      "g": "separately; other"
+    },
+    {
+      "t": "付钱",
+      "py": "fùqián",
+      "g": "pay"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "三人"
+    },
+    {
+      "t": "原先",
+      "py": "yuánxiān",
+      "g": "originally"
+    },
+    {
+      "t": "打算",
+      "py": "dǎsuàn",
+      "g": "plan to"
+    },
+    {
+      "t": "平均",
+      "py": "píngjūn",
+      "g": "equally"
+    },
+    {
+      "t": "分摊",
+      "py": "fēntān",
+      "g": "share the cost"
+    },
+    {
+      "t": "所有",
+      "py": "suǒyǒu",
+      "g": "all"
+    },
+    {
+      "t": "费用",
+      "py": "fèiyòng",
+      "g": "expenses"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "每人",
+      "py": "měirén",
+      "g": "per person"
+    },
+    {
+      "t": "每月",
+      "py": "měiyuè",
+      "g": "each month"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "留",
+      "py": "liú",
+      "g": "leave"
+    },
+    {
+      "t": "六十",
+      "py": "liùshí",
+      "g": "sixty"
+    },
+    {
+      "t": "元"
+    },
+    {
+      "t": "做"
+    },
+    {
+      "t": "预算",
+      "py": "yùsuàn",
+      "g": "budget"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "其中",
+      "py": "qízhōng",
+      "g": "among them"
+    },
+    {
+      "t": "一位",
+      "py": "yīwèi",
+      "g": "a"
+    },
+    {
+      "t": "常"
+    },
+    {
+      "t": "打印",
+      "py": "dǎyìn",
+      "g": "print"
+    },
+    {
+      "t": "大量",
+      "py": "dàliàng",
+      "g": "large quantities of"
+    },
+    {
+      "t": "资料",
+      "py": "zīliào",
+      "g": "documents; materials"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "另"
+    },
+    {
+      "t": "两位"
+    },
+    {
+      "t": "则",
+      "py": "zé",
+      "g": "whereas; for its part"
+    },
+    {
+      "t": "很少"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "三人"
+    },
+    {
+      "t": "商量",
+      "py": "shāngliang",
+      "g": "discuss"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjust"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "算法",
+      "py": "suànfǎ",
+      "g": "way of calculating"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "月租",
+      "py": "yuèzū",
+      "g": "monthly rent"
+    },
+    {
+      "t": "平均",
+      "py": "píngjūn",
+      "g": "equally"
+    },
+    {
+      "t": "分"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "因为"
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "随时",
+      "py": "suíshí",
+      "g": "at any time"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "；",
+      "punct": true
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "墨",
+      "py": "mò",
+      "g": "ink"
+    },
+    {
+      "t": "这些"
+    },
+    {
+      "t": "耗材",
+      "py": "hàocái",
+      "g": "consumable supplies"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "则",
+      "py": "zé",
+      "g": "whereas; for its part"
+    },
+    {
+      "t": "按",
+      "py": "àn",
+      "g": "according to"
+    },
+    {
+      "t": "各人",
+      "py": "gèrén",
+      "g": "each person"
+    },
+    {
+      "t": "打印",
+      "py": "dǎyìn",
+      "g": "print"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "页数",
+      "py": "yèshù",
+      "g": "page count"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "分"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "月底",
+      "py": "yuèdǐ",
+      "g": "end of the month"
+    },
+    {
+      "t": "对账",
+      "py": "duìzhàng",
+      "g": "check the accounts"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他们"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "find; discover"
+    },
+    {
+      "t": "打印",
+      "py": "dǎyìn",
+      "g": "print"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "三百",
+      "py": "sānbǎi",
+      "g": "three hundred"
+    },
+    {
+      "t": "页"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "耗材",
+      "py": "hàocái",
+      "g": "consumable supplies"
+    },
+    {
+      "t": "一共",
+      "py": "yígòng",
+      "g": "in total"
+    },
+    {
+      "t": "花"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "六十",
+      "py": "liùshí",
+      "g": "sixty"
+    },
+    {
+      "t": "元"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "小林",
+      "py": "Xiǎo Lín",
+      "g": "one of the three freelancers",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "打",
+      "py": "dǎ",
+      "g": "getting hit"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "两百",
+      "py": "liǎngbǎi",
+      "g": "two hundred"
+    },
+    {
+      "t": "页"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "占",
+      "py": "zhàn",
+      "g": "account for"
+    },
+    {
+      "t": "总数",
+      "py": "zǒngshù",
+      "g": "total count"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "三分之二",
+      "py": "sān fēn zhī èr",
+      "g": "two-thirds"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "所以"
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "部分",
+      "py": "bùfen",
+      "g": "portion"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "付",
+      "py": "fù",
+      "g": "pay"
+    },
+    {
+      "t": "四十"
+    },
+    {
+      "t": "元"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "另外",
+      "py": "lìngwài",
+      "g": "separately; other"
+    },
+    {
+      "t": "两位"
+    },
+    {
+      "t": "各",
+      "py": "gè",
+      "g": "each"
+    },
+    {
+      "t": "打",
+      "py": "dǎ",
+      "g": "getting hit"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "五十"
+    },
+    {
+      "t": "页"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "各",
+      "py": "gè",
+      "g": "each"
+    },
+    {
+      "t": "付",
+      "py": "fù",
+      "g": "pay"
+    },
+    {
+      "t": "十"
+    },
+    {
+      "t": "元"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "加上",
+      "py": "jiāshàng",
+      "g": "add in"
+    },
+    {
+      "t": "月租",
+      "py": "yuèzū",
+      "g": "monthly rent"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "小林",
+      "py": "Xiǎo Lín",
+      "g": "one of the three freelancers",
+      "name": true
+    },
+    {
+      "t": "实际",
+      "py": "shíjì",
+      "g": "actually"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "付",
+      "py": "fù",
+      "g": "pay"
+    },
+    {
+      "t": "七十",
+      "py": "qīshí",
+      "g": "seventy"
+    },
+    {
+      "t": "元"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "另外",
+      "py": "lìngwài",
+      "g": "separately; other"
+    },
+    {
+      "t": "两位"
+    },
+    {
+      "t": "各",
+      "py": "gè",
+      "g": "each"
+    },
+    {
+      "t": "付",
+      "py": "fù",
+      "g": "pay"
+    },
+    {
+      "t": "四十"
+    },
+    {
+      "t": "元"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "当天",
+      "py": "dàngtiān",
+      "g": "that same day"
+    },
+    {
+      "t": "晚上"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "三人"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "按",
+      "py": "àn",
+      "g": "according to"
+    },
+    {
+      "t": "新"
+    },
+    {
+      "t": "算法",
+      "py": "suànfǎ",
+      "g": "way of calculating"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "笔",
+      "py": "bǐ",
+      "g": "measure word for sums"
+    },
+    {
+      "t": "账",
+      "py": "zhàng",
+      "g": "bill; account"
+    },
+    {
+      "t": "结清",
+      "py": "jiéqīng",
+      "g": "settle in full"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "虽然"
+    },
+    {
+      "t": "总",
+      "py": "zǒng",
+      "g": "always"
+    },
+    {
+      "t": "花费",
+      "py": "huāfèi",
+      "g": "spending; cost"
+    },
+    {
+      "t": "没"
+    },
+    {
+      "t": "变",
+      "py": "biàn",
+      "g": "change"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "小林",
+      "py": "Xiǎo Lín",
+      "g": "one of the three freelancers",
+      "name": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "比"
+    },
+    {
+      "t": "预算",
+      "py": "yùsuàn",
+      "g": "budget"
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "付",
+      "py": "fù",
+      "g": "pay"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "十"
+    },
+    {
+      "t": "元"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "决定",
+      "py": "juédìng",
+      "g": "decide"
+    },
+    {
+      "t": "下个月",
+      "py": "xià ge yuè",
+      "g": "next month"
+    },
+    {
+      "t": "提高",
+      "py": "tígāo",
+      "g": "raise"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "预算",
+      "py": "yùsuàn",
+      "g": "budget"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "要求",
+      "py": "yāoqiú",
+      "g": "requirements"
+    },
+    {
+      "t": "另外",
+      "py": "lìngwài",
+      "g": "separately; other"
+    },
+    {
+      "t": "两人"
+    },
+    {
+      "t": "多"
+    },
+    {
+      "t": "付",
+      "py": "fù",
+      "g": "pay"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "打算",
+      "py": "dǎsuàn",
+      "g": "plan to"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "屏幕",
+      "py": "píngmù",
+      "g": "screen"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "check"
+    },
+    {
+      "t": "文件",
+      "py": "wénjiàn",
+      "g": "document; file"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "避免",
+      "py": "bìmiǎn",
+      "g": "avoid"
+    },
+    {
+      "t": "因为"
+    },
+    {
+      "t": "小"
+    },
+    {
+      "t": "错误",
+      "py": "cuòwù",
+      "g": "mistake"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "整"
+    },
+    {
+      "t": "份",
+      "py": "fèn",
+      "g": "measure word for documents"
+    },
+    {
+      "t": "资料",
+      "py": "zīliào",
+      "g": "documents; materials"
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "打",
+      "py": "dǎ",
+      "g": "getting hit"
+    },
+    {
+      "t": "一遍",
+      "py": "yí biàn",
+      "g": "once through"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

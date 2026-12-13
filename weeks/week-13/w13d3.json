@@ -1,0 +1,969 @@
+{
+  "id": "w13d3",
+  "week": 13,
+  "day": 3,
+  "type": "article",
+  "topic": "geopolitics",
+  "register": "formal",
+  "title": "上游下雨，下游怎么知道？",
+  "stretch_words": [
+    "水位",
+    "预警",
+    "汛期"
+  ],
+  "review_words": [
+    "分散",
+    "连续",
+    "延迟"
+  ],
+  "scenario_note": "Fictional flood-warning agreement between two neighboring countries; no real countries or events are depicted.",
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "即使青桥镇没有下雨，上游的大雨也可能影响镇上的市场。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "超过约定的高度后，甲国的值班人员应该怎么做？",
+      "options": [
+        "等报告完成后再发给乙国",
+        "直接通知青桥镇",
+        "先向甲国居民发短信",
+        "过一小时再决定要不要发消息"
+      ],
+      "answer_index": 1
+    },
+    {
+      "type": "multiple_choice",
+      "q": "给测量地点编号主要解决了什么问题？",
+      "options": [
+        "市场附近的两条路不好区分",
+        "上游记录水位的次数太少",
+        "接收方不认识上游地名",
+        "镇上居民听不清广播的内容"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "target_level": "HSK5",
+  "tokens": [
+    {
+      "t": "一条"
+    },
+    {
+      "t": "河"
+    },
+    {
+      "t": "从"
+    },
+    {
+      "t": "甲国"
+    },
+    {
+      "t": "流入",
+      "py": "liúrù",
+      "g": "flow into"
+    },
+    {
+      "t": "乙国"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "一年"
+    },
+    {
+      "t": "汛期",
+      "py": "xùnqī",
+      "g": "flood season"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "甲国"
+    },
+    {
+      "t": "连续",
+      "py": "liánxù",
+      "g": "consecutively"
+    },
+    {
+      "t": "下"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "三天"
+    },
+    {
+      "t": "大雨",
+      "py": "dàyǔ",
+      "g": "heavy rain"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "上游",
+      "py": "shàngyóu",
+      "g": "upstream"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "河水",
+      "py": "héshuǐ",
+      "g": "river water"
+    },
+    {
+      "t": "涨"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "一路"
+    },
+    {
+      "t": "流到"
+    },
+    {
+      "t": "乙国"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "青桥镇",
+      "py": "Qīngqiáo Zhèn",
+      "g": "Qingqiao, a fictional town",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "镇上",
+      "py": "zhènshàng",
+      "g": "in town"
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "出",
+      "py": "chū",
+      "g": "contribute or go out"
+    },
+    {
+      "t": "着"
+    },
+    {
+      "t": "太阳",
+      "py": "tàiyáng",
+      "g": "the Sun"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "当地",
+      "py": "dāngdì",
+      "g": "local"
+    },
+    {
+      "t": "卖菜",
+      "py": "mài cài",
+      "g": "sell vegetables"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "周阿姨",
+      "py": "Zhōu āyí",
+      "g": "Mrs. Zhou, a vegetable vendor",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "直到",
+      "py": "zhídào",
+      "g": "not until"
+    },
+    {
+      "t": "水"
+    },
+    {
+      "t": "进",
+      "py": "jìn",
+      "g": "into"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "市场",
+      "py": "shìchǎng",
+      "g": "market"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "知道"
+    },
+    {
+      "t": "上游",
+      "py": "shàngyóu",
+      "g": "upstream"
+    },
+    {
+      "t": "下"
+    },
+    {
+      "t": "过"
+    },
+    {
+      "t": "大雨",
+      "py": "dàyǔ",
+      "g": "heavy rain"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "后来",
+      "py": "hòulái",
+      "g": "later"
+    },
+    {
+      "t": "两国",
+      "py": "liǎng guó",
+      "g": "both countries"
+    },
+    {
+      "t": "水务",
+      "py": "shuǐwù",
+      "g": "water management"
+    },
+    {
+      "t": "部门",
+      "py": "bùmén",
+      "g": "department"
+    },
+    {
+      "t": "商定",
+      "py": "shāngdìng",
+      "g": "agree on"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一套",
+      "py": "yí tào",
+      "g": "a set of"
+    },
+    {
+      "t": "办法",
+      "py": "bànfǎ",
+      "g": "procedure; way"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "甲国"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "上游",
+      "py": "shàngyóu",
+      "g": "upstream"
+    },
+    {
+      "t": "每"
+    },
+    {
+      "t": "隔",
+      "py": "gé",
+      "g": "at intervals of"
+    },
+    {
+      "t": "一小时",
+      "py": "yì xiǎoshí",
+      "g": "one hour"
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "record"
+    },
+    {
+      "t": "一次"
+    },
+    {
+      "t": "水位",
+      "py": "shuǐwèi",
+      "g": "water level"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "超过",
+      "py": "chāoguò",
+      "g": "go above"
+    },
+    {
+      "t": "约定",
+      "py": "yuēdìng",
+      "g": "agreed upon"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "高度",
+      "py": "gāodù",
+      "g": "height"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "直接",
+      "py": "zhíjiē",
+      "g": "directly"
+    },
+    {
+      "t": "通知",
+      "py": "tōngzhī",
+      "g": "notify"
+    },
+    {
+      "t": "乙国"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "青桥镇",
+      "py": "Qīngqiáo Zhèn",
+      "g": "Qingqiao, a fictional town",
+      "name": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "为了",
+      "py": "wèile",
+      "g": "in order to"
+    },
+    {
+      "t": "减少",
+      "py": "jiǎnshǎo",
+      "g": "reduce"
+    },
+    {
+      "t": "延迟",
+      "py": "yánchí",
+      "g": "delay"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "值班",
+      "py": "zhíbān",
+      "g": "be on duty"
+    },
+    {
+      "t": "人员",
+      "py": "rényuán",
+      "g": "staff"
+    },
+    {
+      "t": "不必",
+      "py": "búbì",
+      "g": "need not"
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "每日",
+      "py": "měirì",
+      "g": "daily"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "报告",
+      "py": "bàogào",
+      "g": "report"
+    },
+    {
+      "t": "写完",
+      "py": "xiěwán",
+      "g": "finish writing"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "发",
+      "py": "fā",
+      "g": "send"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "镇上",
+      "py": "zhènshàng",
+      "g": "in town"
+    },
+    {
+      "t": "收到",
+      "py": "shōudào",
+      "g": "receive"
+    },
+    {
+      "t": "预警",
+      "py": "yùjǐng",
+      "g": "early warning"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "短信",
+      "py": "duǎnxìn",
+      "g": "text message"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "广播",
+      "py": "guǎngbō",
+      "g": "public loudspeaker announcement"
+    },
+    {
+      "t": "提醒",
+      "py": "tíxǐng",
+      "g": "alert; remind"
+    },
+    {
+      "t": "居民",
+      "py": "jūmín",
+      "g": "residents"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "市场",
+      "py": "shìchǎng",
+      "g": "market"
+    },
+    {
+      "t": "旁边"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "两条",
+      "py": "liǎng tiáo",
+      "g": "two"
+    },
+    {
+      "t": "通往",
+      "py": "tōngwǎng",
+      "g": "lead to"
+    },
+    {
+      "t": "高处",
+      "py": "gāochù",
+      "g": "higher ground"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "志愿者",
+      "py": "zhìyuànzhě",
+      "g": "volunteer"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "人群",
+      "py": "rénqún",
+      "g": "crowd"
+    },
+    {
+      "t": "分散",
+      "py": "fēnsàn",
+      "g": "spread out"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "两条",
+      "py": "liǎng tiáo",
+      "g": "two"
+    },
+    {
+      "t": "路"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "免得",
+      "py": "miǎnde",
+      "g": "so as to avoid"
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "堵",
+      "py": "dǔ",
+      "g": "get jammed"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "同一个",
+      "py": "tóng yí ge",
+      "g": "the very same"
+    },
+    {
+      "t": "路口",
+      "py": "lùkǒu",
+      "g": "junction"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "周阿姨",
+      "py": "Zhōu āyí",
+      "g": "Mrs. Zhou, a vegetable vendor",
+      "name": true
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "提前",
+      "py": "tíqián",
+      "g": "ahead of time"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "菜"
+    },
+    {
+      "t": "搬"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "高处",
+      "py": "gāochù",
+      "g": "higher ground"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不用",
+      "py": "búyòng",
+      "g": "need not"
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "水"
+    },
+    {
+      "t": "涨到",
+      "py": "zhǎngdào",
+      "g": "rise to"
+    },
+    {
+      "t": "脚边",
+      "py": "jiǎobiān",
+      "g": "at one's feet"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "收摊",
+      "py": "shōutān",
+      "g": "pack up a stall"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "头"
+    },
+    {
+      "t": "一次"
+    },
+    {
+      "t": "试行",
+      "py": "shìxíng",
+      "g": "try out"
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "上游",
+      "py": "shàngyóu",
+      "g": "upstream"
+    },
+    {
+      "t": "发",
+      "py": "fā",
+      "g": "send"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "当地",
+      "py": "dāngdì",
+      "g": "local"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "地名",
+      "py": "dìmíng",
+      "g": "place name"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "镇上",
+      "py": "zhènshàng",
+      "g": "in town"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "没"
+    },
+    {
+      "t": "看懂",
+      "py": "kàndǒng",
+      "g": "understand what one reads"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "后来",
+      "py": "hòulái",
+      "g": "later"
+    },
+    {
+      "t": "双方",
+      "py": "shuāngfāng",
+      "g": "both sides"
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "测量",
+      "py": "cèliáng",
+      "g": "measure"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "地点"
+    },
+    {
+      "t": "编",
+      "py": "biān",
+      "g": "assign (a number)"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "号"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "每条"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "写明",
+      "py": "xiěmíng",
+      "g": "state clearly in writing"
+    },
+    {
+      "t": "编号",
+      "py": "biānhào",
+      "g": "identification number"
+    },
+    {
+      "t": "、",
+      "punct": true
+    },
+    {
+      "t": "时间"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "水位",
+      "py": "shuǐwèi",
+      "g": "water level"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "两国",
+      "py": "liǎng guó",
+      "g": "both countries"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "光",
+      "py": "guāng",
+      "g": "light"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "数字",
+      "py": "shùzì",
+      "g": "numbers"
+    },
+    {
+      "t": "发",
+      "py": "fā",
+      "g": "send"
+    },
+    {
+      "t": "出去"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "不够",
+      "py": "bùgòu",
+      "g": "not enough"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "接到",
+      "py": "jiēdào",
+      "g": "receive"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "知道"
+    },
+    {
+      "t": "该"
+    },
+    {
+      "t": "怎么"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

@@ -1,0 +1,1504 @@
+{
+  "id": "w13d6",
+  "week": 13,
+  "day": 6,
+  "type": "story",
+  "topic": "history",
+  "register": "narrative",
+  "target_level": "HSK5",
+  "title": "《雨夜驿站》第三章：倒着的字",
+  "stretch_words": [
+    "墨迹",
+    "对照",
+    "缺角"
+  ],
+  "review_words": [
+    "驿站",
+    "冲坏",
+    "证据"
+  ],
+  "setting_note": "Fictional chapter set in the Ming dynasty. 印章 is familiar series vocabulary, not a Week 12 tap or review result.",
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "许伯让沈宁看了左手里捏着的纸。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "信上为什么会多出一个印章的样子？",
+      "options": [
+        "地图上的颜色沾到了信上",
+        "沈宁的母亲在信上盖了章",
+        "门外的人偷偷给信盖了章",
+        "纸上的湿墨印到了信上"
+      ],
+      "answer_index": 3
+    },
+    {
+      "type": "multiple_choice",
+      "q": "明白多出来的印章是怎么回事以后，沈宁决定做什么？",
+      "options": [
+        "拿着信马上从北路出发",
+        "把信收好，等天亮",
+        "立刻回家去问母亲",
+        "跟着门外的人走"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "tokens": [
+    {
+      "t": "【",
+      "punct": true
+    },
+    {
+      "t": "前情提要",
+      "py": "qiánqíng tíyào",
+      "g": "story so far"
+    },
+    {
+      "t": "】",
+      "punct": true
+    },
+    {
+      "t": "明代",
+      "py": "Míngdài",
+      "g": "Ming dynasty"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "雨夜",
+      "py": "yǔyè",
+      "g": "rainy night"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "信使",
+      "py": "xìnshǐ",
+      "g": "courier",
+      "domain": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "带"
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "驿站",
+      "py": "yìzhàn",
+      "g": "relay station",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "本该"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "天亮",
+      "py": "tiānliàng",
+      "g": "daybreak"
+    },
+    {
+      "t": "前"
+    },
+    {
+      "t": "送信",
+      "py": "sòngxìn",
+      "g": "deliver a letter"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "可"
+    },
+    {
+      "t": "桥"
+    },
+    {
+      "t": "被"
+    },
+    {
+      "t": "大水",
+      "py": "dàshuǐ",
+      "g": "floodwater"
+    },
+    {
+      "t": "冲坏",
+      "py": "chōnghuài",
+      "g": "wash out"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "守门",
+      "py": "shǒumén",
+      "g": "keep watch at the entrance"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ Bó",
+      "g": "station keeper",
+      "name": true,
+      "first": true
+    },
+    {
+      "t": "建议",
+      "py": "jiànyì",
+      "g": "suggest"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "走"
+    },
+    {
+      "t": "北路",
+      "py": "běilù",
+      "g": "northern route"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "多",
+      "py": "duō",
+      "g": "be extra"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "印章",
+      "py": "yìnzhāng",
+      "g": "seal; seal impression",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "门外",
+      "py": "ménwài",
+      "g": "outside the door"
+    },
+    {
+      "t": "又"
+    },
+    {
+      "t": "有人"
+    },
+    {
+      "t": "叫",
+      "py": "jiào",
+      "g": "call or tell"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "别"
+    },
+    {
+      "t": "送信",
+      "py": "sòngxìn",
+      "g": "deliver a letter"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true
+    },
+    {
+      "t": "没有"
+    },
+    {
+      "t": "开门",
+      "py": "kāimén",
+      "g": "open the door"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "却",
+      "py": "què",
+      "g": "yet"
+    },
+    {
+      "t": "从"
+    },
+    {
+      "t": "旧"
+    },
+    {
+      "t": "外衣",
+      "py": "wàiyī",
+      "g": "outer coat"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "夹层",
+      "py": "jiācéng",
+      "g": "hidden layer; lining compartment"
+    },
+    {
+      "t": "里"
+    },
+    {
+      "t": "找到"
+    },
+    {
+      "t": "母亲",
+      "py": "mǔqīn",
+      "g": "mother"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "纸条",
+      "py": "zhǐtiáo",
+      "g": "note"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "留意",
+      "py": "liúyì",
+      "g": "watch for"
+    },
+    {
+      "t": "指"
+    },
+    {
+      "t": "北路",
+      "py": "běilù",
+      "g": "northern route"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "左手",
+      "py": "zuǒshǒu",
+      "g": "left hand"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这时",
+      "py": "zhè shí",
+      "g": "at this moment"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ Bó",
+      "g": "station keeper",
+      "name": true
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "左边"
+    },
+    {
+      "t": "袖口",
+      "py": "xiùkǒu",
+      "g": "cuff"
+    },
+    {
+      "t": "滴",
+      "py": "dī",
+      "g": "drip"
+    },
+    {
+      "t": "下"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "墨",
+      "py": "mò",
+      "g": "ink"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "墨",
+      "py": "mò",
+      "g": "ink"
+    },
+    {
+      "t": "滴",
+      "py": "dī",
+      "g": "drip"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "桌上",
+      "py": "zhuōshàng",
+      "g": "on the table"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "拉",
+      "py": "lā",
+      "g": "pull"
+    },
+    {
+      "t": "近"
+    },
+    {
+      "t": "一点"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ Bó",
+      "g": "station keeper",
+      "name": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "看看"
+    },
+    {
+      "t": "您"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "左手",
+      "py": "zuǒshǒu",
+      "g": "left hand"
+    },
+    {
+      "t": "吗"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ Bó",
+      "g": "station keeper",
+      "name": true
+    },
+    {
+      "t": "放下",
+      "py": "fàngxià",
+      "g": "put down"
+    },
+    {
+      "t": "水壶",
+      "py": "shuǐhú",
+      "g": "kettle"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "慢慢",
+      "py": "mànmàn",
+      "g": "slowly"
+    },
+    {
+      "t": "伸出",
+      "py": "shēnchū",
+      "g": "hold out"
+    },
+    {
+      "t": "手"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "手里",
+      "py": "shǒulǐ",
+      "g": "in one’s hand"
+    },
+    {
+      "t": "捏",
+      "py": "niē",
+      "g": "hold between the fingers"
+    },
+    {
+      "t": "着"
+    },
+    {
+      "t": "一张"
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "墨迹",
+      "py": "mòjì",
+      "g": "ink marks"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "没"
+    },
+    {
+      "t": "干",
+      "py": "gān",
+      "g": "dry"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "方方",
+      "py": "fāngfāng",
+      "g": "square-shaped"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "印章",
+      "py": "yìnzhāng",
+      "g": "seal; seal impression",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "右上角",
+      "py": "yòushàngjiǎo",
+      "g": "top right corner"
+    },
+    {
+      "t": "缺",
+      "py": "quē",
+      "g": "be missing"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一块"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "放",
+      "py": "fàng",
+      "g": "put or keep"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "一起"
+    },
+    {
+      "t": "对照",
+      "py": "duìzhào",
+      "g": "compare side by side"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "discovered"
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "多",
+      "py": "duō",
+      "g": "be extra"
+    },
+    {
+      "t": "出来",
+      "py": "chūlái",
+      "g": "(completion)"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "那个"
+    },
+    {
+      "t": "印章",
+      "py": "yìnzhāng",
+      "g": "seal; seal impression",
+      "domain": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "缺角",
+      "py": "quējiǎo",
+      "g": "have a corner missing"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "缺",
+      "py": "quē",
+      "g": "be missing"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "左上角",
+      "py": "zuǒshàngjiǎo",
+      "g": "top left corner"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "连",
+      "py": "lián",
+      "g": "even"
+    },
+    {
+      "t": "里头",
+      "py": "lǐtou",
+      "g": "inside"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "字"
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "倒",
+      "py": "dào",
+      "g": "reversed"
+    },
+    {
+      "t": "着"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "像",
+      "py": "xiàng",
+      "g": "similar"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "照",
+      "py": "zhào",
+      "g": "look into a mirror"
+    },
+    {
+      "t": "镜子",
+      "py": "jìngzi",
+      "g": "mirror"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ Bó",
+      "g": "station keeper",
+      "name": true
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true
+    },
+    {
+      "t": "刚"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "驿站",
+      "py": "yìzhàn",
+      "g": "relay station",
+      "domain": true
+    },
+    {
+      "t": "时",
+      "py": "shí",
+      "g": "when"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "刚"
+    },
+    {
+      "t": "盖",
+      "py": "gài",
+      "g": "stamp"
+    },
+    {
+      "t": "过"
+    },
+    {
+      "t": "印章",
+      "py": "yìnzhāng",
+      "g": "seal; seal impression",
+      "domain": true
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "随手",
+      "py": "suíshǒu",
+      "g": "casually"
+    },
+    {
+      "t": "放",
+      "py": "fàng",
+      "g": "put or keep"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "字"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "一面"
+    },
+    {
+      "t": "朝",
+      "py": "cháo",
+      "g": "face toward"
+    },
+    {
+      "t": "下"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "没"
+    },
+    {
+      "t": "想到"
+    },
+    {
+      "t": "湿",
+      "py": "shī",
+      "g": "wet"
+    },
+    {
+      "t": "墨",
+      "py": "mò",
+      "g": "ink"
+    },
+    {
+      "t": "印",
+      "py": "yìn",
+      "g": "transfer an imprint"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "怕",
+      "py": "pà",
+      "g": "be afraid of"
+    },
+    {
+      "t": "被"
+    },
+    {
+      "t": "责怪",
+      "py": "zéguài",
+      "g": "blame"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "忙"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "塞",
+      "py": "sāi",
+      "g": "stuff into"
+    },
+    {
+      "t": "进",
+      "py": "jìn",
+      "g": "into"
+    },
+    {
+      "t": "袖子",
+      "py": "xiùzi",
+      "g": "sleeve"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "袖口",
+      "py": "xiùkǒu",
+      "g": "cuff"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "沾",
+      "py": "zhān",
+      "g": "get ink on"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "墨",
+      "py": "mò",
+      "g": "ink"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "沈宁",
+      "py": "Shěn Níng",
+      "g": "young courier",
+      "name": true
+    },
+    {
+      "t": "又"
+    },
+    {
+      "t": "看"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一遍",
+      "py": "yī biàn",
+      "g": "once through"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "缺角",
+      "py": "quējiǎo",
+      "g": "have a corner missing"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "位置",
+      "py": "wèizhi",
+      "g": "position"
+    },
+    {
+      "t": "正好",
+      "py": "zhènghǎo",
+      "g": "exactly"
+    },
+    {
+      "t": "相反",
+      "py": "xiāngfǎn",
+      "g": "opposite"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "字"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "一样"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "只是"
+    },
+    {
+      "t": "倒",
+      "py": "dào",
+      "g": "reversed"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "过来",
+      "py": "guòlái",
+      "g": "come over"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "贴",
+      "py": "tiē",
+      "g": "lie against"
+    },
+    {
+      "t": "过"
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "证据",
+      "py": "zhèngjù",
+      "g": "evidence"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "总算",
+      "py": "zǒngsuàn",
+      "g": "finally"
+    },
+    {
+      "t": "明白"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "并"
+    },
+    {
+      "t": "不是"
+    },
+    {
+      "t": "有人"
+    },
+    {
+      "t": "又"
+    },
+    {
+      "t": "盖",
+      "py": "gài",
+      "g": "stamp"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "印章",
+      "py": "yìnzhāng",
+      "g": "seal; seal impression",
+      "domain": true
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "许伯",
+      "py": "Xǔ Bó",
+      "g": "station keeper",
+      "name": true
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "张",
+      "py": "zhāng",
+      "g": "sheet measure"
+    },
+    {
+      "t": "纸",
+      "py": "zhǐ",
+      "g": "paper"
+    },
+    {
+      "t": "留",
+      "py": "liú",
+      "g": "leave"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "桌上",
+      "py": "zhuōshàng",
+      "g": "on the table"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "墨",
+      "py": "mò",
+      "g": "ink"
+    },
+    {
+      "t": "干",
+      "py": "gān",
+      "g": "dry"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "收起",
+      "py": "shōuqǐ",
+      "g": "put away"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "至于",
+      "py": "zhìyú",
+      "g": "as for"
+    },
+    {
+      "t": "门外",
+      "py": "ménwài",
+      "g": "outside the door"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "提醒",
+      "py": "tíxǐng",
+      "g": "warning; reminder"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "母亲",
+      "py": "mǔqīn",
+      "g": "mother"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "纸条",
+      "py": "zhǐtiáo",
+      "g": "note"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "弄"
+    },
+    {
+      "t": "明白"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "不过",
+      "py": "bùguò",
+      "g": "but"
+    },
+    {
+      "t": "今晚",
+      "py": "jīnwǎn",
+      "g": "tonight"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "走"
+    },
+    {
+      "t": "北路",
+      "py": "běilù",
+      "g": "northern route"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "信",
+      "py": "xìn",
+      "g": "letter"
+    },
+    {
+      "t": "收好",
+      "py": "shōuhǎo",
+      "g": "put safely away"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "坐"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "灯",
+      "py": "dēng",
+      "g": "lantern"
+    },
+    {
+      "t": "旁"
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "天亮",
+      "py": "tiānliàng",
+      "g": "daybreak"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

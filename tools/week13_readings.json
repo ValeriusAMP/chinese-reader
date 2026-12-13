@@ -1,0 +1,1872 @@
+[
+  {
+    "day": 1,
+    "type": "dialogue",
+    "topic": "philosophy",
+    "register": "informal",
+    "title": "捡到信封，该还给谁？",
+    "stretch_words": [
+      "失物",
+      "冒领",
+      "权衡"
+    ],
+    "review_words": [
+      "证据",
+      "反省",
+      "立场"
+    ],
+    "paragraphs": [
+      "甲 ： 刚才 我 在 店 门口 捡到 一个 白 信封 ， 里面 有 八百 元 。 一个 客人 回来 找 钱 ， 说 那 是 给 孩子 交 学费 的 ， 可 他 只 说 得 出 信封 的 颜色 。",
+      "乙 ： 他 也许 真的 很 急 ， 但 白 信封 那么 常见 ， 颜色 算 什么 证据 ？ 你 要是 在 群 里 把 金额 也 公布 了 ， 万一 有人 看完 消息 来 冒领 呢 ？",
+      "甲 ： 我 倒 是 想 请 他 说出 金额 ， 又 怕 他 说 错 。 站 在 他 的 立场 想 ， 那 笔 钱 也 可能 是 家人 装 的 ， 他 根本 没 数 过 。 可 店 马上 要 关门 了 。",
+      "乙 ： 那 就 先 把 失物 交给 值班 的 人 ， 请 他 留 个 号码 ， 再 回家 问问 。 群 里 只 说 捡到 一个 信封 ， 不 提 钱 ， 也 别 提 颜色 。",
+      "甲 ： 他 要是 等 到 明天 ， 也许 就 赶不上 交 学费 了 。 我 得 权衡 一下 ： 现在 给 错 人 ， 钱 可能 找 不 回来 ； 晚 一点 给 对 人 ， 对方 也 要 付出 代价 。",
+      "乙 ： 是 啊 ， 还 可以 请 他 当场 打电话 给 家人 。 我 也 得 反省 一下 ， 刚才 光 想 着 别 给 错 人 ， 差点 忘 了 等待 也 有 代价 。"
+    ],
+    "comprehension": [
+      {
+        "type": "true_false",
+        "q": "乙最后仍认为，只要不把钱给错人，让客人等多久都没关系。",
+        "answer": false
+      },
+      {
+        "type": "multiple_choice",
+        "q": "为什么不在群里公开金额和颜色？",
+        "options": [
+          "保留可以核对的细节",
+          "让客人自己去问家人",
+          "减少打给值班人员的电话",
+          "提醒大家保管好学费"
+        ],
+        "answer_index": 0
+      },
+      {
+        "type": "multiple_choice",
+        "q": "为什么乙建议客人当场给家人打电话？",
+        "options": [
+          "让家人先到店里替客人把钱拿走",
+          "争取关门前问清细节",
+          "看看家人愿不愿意先交学费",
+          "请家人帮忙把消息发到群里"
+        ],
+        "answer_index": 1
+      }
+    ],
+    "lexicon": {
+      "真的": [
+        "zhēnde",
+        "really"
+      ],
+      "孩子": [
+        "háizi",
+        "child"
+      ],
+      "门口": [
+        "ménkǒu",
+        "entrance"
+      ],
+      "捡到": [
+        "jiǎndào",
+        "find and pick up"
+      ],
+      "信封": [
+        "xìnfēng",
+        "envelope"
+      ],
+      "里面": [
+        "lǐmiàn",
+        "inside"
+      ],
+      "八百": [
+        "bābǎi",
+        "eight hundred"
+      ],
+      "客人": [
+        "kèrén",
+        "customer"
+      ],
+      "回来": [
+        "huílái",
+        "come back"
+      ],
+      "学费": [
+        "xuéfèi",
+        "tuition"
+      ],
+      "交": [
+        "jiāo",
+        "pay"
+      ],
+      "颜色": [
+        "yánsè",
+        "color"
+      ],
+      "也许": [
+        "yěxǔ",
+        "perhaps"
+      ],
+      "常见": [
+        "chángjiàn",
+        "common"
+      ],
+      "算": [
+        "suàn",
+        "count as"
+      ],
+      "证据": [
+        "zhèngjù",
+        "evidence"
+      ],
+      "要是": [
+        "yàoshi",
+        "if"
+      ],
+      "群": [
+        "qún",
+        "group chat"
+      ],
+      "金额": [
+        "jīn’é",
+        "amount of money"
+      ],
+      "公布": [
+        "gōngbù",
+        "make public"
+      ],
+      "万一": [
+        "wànyī",
+        "what if"
+      ],
+      "看完": [
+        "kànwán",
+        "finish reading"
+      ],
+      "消息": [
+        "xiāoxi",
+        "message"
+      ],
+      "冒领": [
+        "màolǐng",
+        "falsely claim"
+      ],
+      "倒": [
+        "dào",
+        "actually; as it happens"
+      ],
+      "说出": [
+        "shuōchū",
+        "state"
+      ],
+      "立场": [
+        "lìchǎng",
+        "point of view"
+      ],
+      "笔": [
+        "bǐ",
+        "measure word for sums"
+      ],
+      "家人": [
+        "jiārén",
+        "family member(s)"
+      ],
+      "装": [
+        "zhuāng",
+        "put in"
+      ],
+      "根本": [
+        "gēnběn",
+        "at all"
+      ],
+      "数": [
+        "shǔ",
+        "count"
+      ],
+      "马上": [
+        "mǎshàng",
+        "very soon"
+      ],
+      "关门": [
+        "guānmén",
+        "close for the day"
+      ],
+      "失物": [
+        "shīwù",
+        "lost property"
+      ],
+      "交给": [
+        "jiāogěi",
+        "hand over to"
+      ],
+      "值班": [
+        "zhíbān",
+        "be on duty"
+      ],
+      "留": [
+        "liú",
+        "leave behind"
+      ],
+      "号码": [
+        "hàomǎ",
+        "phone number"
+      ],
+      "回家": [
+        "huíjiā",
+        "go home"
+      ],
+      "问问": [
+        "wènwen",
+        "ask about it"
+      ],
+      "提": [
+        "tí",
+        "mention"
+      ],
+      "赶不上": [
+        "gǎnbushàng",
+        "be too late for"
+      ],
+      "明天": [
+        "míngtiān",
+        "tomorrow"
+      ],
+      "权衡": [
+        "quánhéng",
+        "weigh the trade-offs"
+      ],
+      "一下": [
+        "yíxià",
+        "briefly"
+      ],
+      "现在": [
+        "xiànzài",
+        "now"
+      ],
+      "一点": [
+        "yìdiǎn",
+        "a little"
+      ],
+      "对方": [
+        "duìfāng",
+        "the other person"
+      ],
+      "付出": [
+        "fùchū",
+        "pay; incur"
+      ],
+      "代价": [
+        "dàijià",
+        "cost; price paid"
+      ],
+      "当场": [
+        "dāngchǎng",
+        "on the spot"
+      ],
+      "打电话": [
+        "dǎ diànhuà",
+        "make a phone call"
+      ],
+      "反省": [
+        "fǎnxǐng",
+        "rethink one's own actions"
+      ],
+      "刚才": [
+        "gāngcái",
+        "just now"
+      ],
+      "光": [
+        "guāng",
+        "only"
+      ],
+      "差点": [
+        "chàdiǎn",
+        "nearly"
+      ],
+      "等待": [
+        "děngdài",
+        "waiting"
+      ],
+      "忘": [
+        "wàng",
+        "forget"
+      ]
+    }
+  },
+  {
+    "day": 2,
+    "type": "article",
+    "topic": "finance",
+    "register": "formal",
+    "title": "共用打印机，账该怎么算？",
+    "names": {"小林": "one of the three freelancers"},
+    "stretch_words": [
+      "耗材",
+      "对账",
+      "结清"
+    ],
+    "review_words": [
+      "调整",
+      "预算",
+      "分摊"
+    ],
+    "paragraphs": [
+      "三 位 自由职业者 共用 一间 工作室 。 他们 准备 租 一台 打印机 ， 月租 九十 元 ， 纸 和 墨 另外 付钱 。 三人 原先 打算 平均 分摊 所有 费用 ， 每人 每月 先 留 六十 元 做 预算 。",
+      "其中 一位 常 打印 大量 资料 ， 另 两位 则 很少 用 。 三人 商量 后 调整 了 算法 ： 月租 平均 分 ， 因为 谁 都 能 随时 用 ； 纸 和 墨 这些 耗材 ， 则 按 各人 打印 的 页数 来 分 。",
+      "月底 对账 时 ， 他们 发现 打印 了 三百 页 ， 耗材 一共 花 了 六十 元 。 小林 打 了 两百 页 ， 占 总数 的 三分之二 ， 所以 这 部分 要 付 四十 元 。 另外 两位 各 打 了 五十 页 ， 各 付 十 元 。 加上 月租 ， 小林 实际 要 付 七十 元 ， 另外 两位 各 付 四十 元 。",
+      "当天 晚上 ， 三人 就 按 新 算法 把 这 笔 账 结清 了 。 虽然 总 花费 没 变 ， 小林 却 比 预算 多 付 了 十 元 。 他 决定 下个月 提高 自己 的 预算 ， 但 不 要求 另外 两人 多 付 。 他 还 打算 先 在 屏幕 上 检查 文件 ， 避免 因为 小 错误 把 整 份 资料 再 打 一遍 。"
+    ],
+    "comprehension": [
+      {
+        "type": "true_false",
+        "q": "新算法把月租和耗材都按每个人打印的页数来分。",
+        "answer": false
+      },
+      {
+        "type": "multiple_choice",
+        "q": "按新算法，小林这个月总共要付多少钱？",
+        "options": [
+          "四十元",
+          "六十元",
+          "七十元",
+          "九十元整"
+        ],
+        "answer_index": 2
+      },
+      {
+        "type": "multiple_choice",
+        "q": "如果下个月三个人各打印一百页，其他条件不变，费用会怎么分？",
+        "options": [
+          "只有月租会分得一样多",
+          "三个人仍会各付不同的金额",
+          "只有耗材费会分得一样多",
+          "两项都会平分"
+        ],
+        "answer_index": 3
+      }
+    ],
+    "lexicon": {
+      "自由职业者": [
+        "zìyóu zhíyèzhě",
+        "freelancer"
+      ],
+      "共用": [
+        "gòngyòng",
+        "share the use of"
+      ],
+      "工作室": [
+        "gōngzuòshì",
+        "studio; work space"
+      ],
+      "准备": [
+        "zhǔnbèi",
+        "plan to"
+      ],
+      "租": [
+        "zū",
+        "rent"
+      ],
+      "打印机": [
+        "dǎyìnjī",
+        "printer"
+      ],
+      "月租": [
+        "yuèzū",
+        "monthly rent"
+      ],
+      "九十": [
+        "jiǔshí",
+        "ninety"
+      ],
+      "墨": [
+        "mò",
+        "ink"
+      ],
+      "另外": [
+        "lìngwài",
+        "separately; other"
+      ],
+      "付钱": [
+        "fùqián",
+        "pay"
+      ],
+      "原先": [
+        "yuánxiān",
+        "originally"
+      ],
+      "打算": [
+        "dǎsuàn",
+        "plan to"
+      ],
+      "平均": [
+        "píngjūn",
+        "equally"
+      ],
+      "分摊": [
+        "fēntān",
+        "share the cost"
+      ],
+      "所有": [
+        "suǒyǒu",
+        "all"
+      ],
+      "费用": [
+        "fèiyòng",
+        "expenses"
+      ],
+      "每人": [
+        "měirén",
+        "per person"
+      ],
+      "每月": [
+        "měiyuè",
+        "each month"
+      ],
+      "六十": [
+        "liùshí",
+        "sixty"
+      ],
+      "预算": [
+        "yùsuàn",
+        "budget"
+      ],
+      "小林": [
+        "Xiǎo Lín",
+        "Xiao Lin (name)"
+      ],
+      "其中": [
+        "qízhōng",
+        "among them"
+      ],
+      "打印": [
+        "dǎyìn",
+        "print"
+      ],
+      "大量": [
+        "dàliàng",
+        "large quantities of"
+      ],
+      "资料": [
+        "zīliào",
+        "documents; materials"
+      ],
+      "则": [
+        "zé",
+        "whereas; for its part"
+      ],
+      "商量": [
+        "shāngliang",
+        "discuss"
+      ],
+      "调整": [
+        "tiáozhěng",
+        "adjust"
+      ],
+      "算法": [
+        "suànfǎ",
+        "way of calculating"
+      ],
+      "随时": [
+        "suíshí",
+        "at any time"
+      ],
+      "耗材": [
+        "hàocái",
+        "consumable supplies"
+      ],
+      "按": [
+        "àn",
+        "according to"
+      ],
+      "各人": [
+        "gèrén",
+        "each person"
+      ],
+      "页数": [
+        "yèshù",
+        "page count"
+      ],
+      "月底": [
+        "yuèdǐ",
+        "end of the month"
+      ],
+      "对账": [
+        "duìzhàng",
+        "check the accounts"
+      ],
+      "发现": [
+        "fāxiàn",
+        "find; discover"
+      ],
+      "三百": [
+        "sānbǎi",
+        "three hundred"
+      ],
+      "一共": [
+        "yígòng",
+        "in total"
+      ],
+      "两百": [
+        "liǎngbǎi",
+        "two hundred"
+      ],
+      "占": [
+        "zhàn",
+        "account for"
+      ],
+      "总数": [
+        "zǒngshù",
+        "total count"
+      ],
+      "三分之二": [
+        "sān fēn zhī èr",
+        "two-thirds"
+      ],
+      "部分": [
+        "bùfen",
+        "portion"
+      ],
+      "各": [
+        "gè",
+        "each"
+      ],
+      "加上": [
+        "jiāshàng",
+        "add in"
+      ],
+      "实际": [
+        "shíjì",
+        "actually"
+      ],
+      "七十": [
+        "qīshí",
+        "seventy"
+      ],
+      "当天": [
+        "dàngtiān",
+        "that same day"
+      ],
+      "笔": [
+        "bǐ",
+        "measure word for sums"
+      ],
+      "账": [
+        "zhàng",
+        "bill; account"
+      ],
+      "结清": [
+        "jiéqīng",
+        "settle in full"
+      ],
+      "花费": [
+        "huāfèi",
+        "spending; cost"
+      ],
+      "下个月": [
+        "xià ge yuè",
+        "next month"
+      ],
+      "提高": [
+        "tígāo",
+        "raise"
+      ],
+      "屏幕": [
+        "píngmù",
+        "screen"
+      ],
+      "检查": [
+        "jiǎnchá",
+        "check"
+      ],
+      "文件": [
+        "wénjiàn",
+        "document; file"
+      ],
+      "避免": [
+        "bìmiǎn",
+        "avoid"
+      ],
+      "错误": [
+        "cuòwù",
+        "mistake"
+      ],
+      "份": [
+        "fèn",
+        "measure word for documents"
+      ],
+      "一遍": [
+        "yí biàn",
+        "once through"
+      ]
+    }
+  },
+  {
+    "day": 3,
+    "type": "article",
+    "topic": "geopolitics",
+    "register": "formal",
+    "title": "上游下雨，下游怎么知道？",
+    "names": {"青桥镇": "Qingqiao, a fictional town", "周阿姨": "Mrs. Zhou, a vegetable vendor"},
+    "stretch_words": [
+      "水位",
+      "预警",
+      "汛期"
+    ],
+    "review_words": [
+      "分散",
+      "连续",
+      "延迟"
+    ],
+    "scenario_note": "Fictional flood-warning agreement between two neighboring countries; no real countries or events are depicted.",
+    "paragraphs": [
+      "一条 河 从 甲国 流入 乙国 。 有 一年 汛期 ， 甲国 连续 下 了 三天 大雨 。 上游 的 河水 涨 了 ， 一路 流到 乙国 的 青桥镇 ， 镇上 却 还 出 着 太阳 。 当地 卖菜 的 周阿姨 直到 水 进 了 市场 ， 才 知道 上游 下 过 大雨 。",
+      "后来 两国 水务 部门 商定 了 一套 办法 ： 甲国 在 上游 每 隔 一小时 记录 一次 水位 ， 超过 约定 的 高度 就 直接 通知 乙国 的 青桥镇 。 为了 减少 延迟 ， 值班 人员 不必 等 每日 的 报告 写完 才 发 消息 。",
+      "镇上 收到 预警 后 ， 会 用 短信 和 广播 提醒 居民 。 市场 旁边 有 两条 通往 高处 的 路 ， 志愿者 让 人群 分散 到 两条 路 上 ， 免得 大家 都 堵 在 同一个 路口 。 周阿姨 还 可以 提前 把 菜 搬 到 高处 ， 不用 等 水 涨到 脚边 才 收摊 。",
+      "头 一次 试行 时 ， 上游 发 来 的 消息 用 的 是 当地 的 地名 ， 镇上 的 人 没 看懂 。 后来 双方 给 测量 的 地点 编 了 号 ， 每条 消息 都 写明 编号 、 时间 和 水位 。 两国 发现 ， 光 把 数字 发 出去 还 不够 ， 接到 消息 的 人 得 知道 该 怎么 用 。"
+    ],
+    "comprehension": [
+      {
+        "type": "true_false",
+        "q": "即使青桥镇没有下雨，上游的大雨也可能影响镇上的市场。",
+        "answer": true
+      },
+      {
+        "type": "multiple_choice",
+        "q": "超过约定的高度后，甲国的值班人员应该怎么做？",
+        "options": [
+          "等报告完成后再发给乙国",
+          "直接通知青桥镇",
+          "先向甲国居民发短信",
+          "过一小时再决定要不要发消息"
+        ],
+        "answer_index": 1
+      },
+      {
+        "type": "multiple_choice",
+        "q": "给测量地点编号主要解决了什么问题？",
+        "options": [
+          "市场附近的两条路不好区分",
+          "上游记录水位的次数太少",
+          "接收方不认识上游地名",
+          "镇上居民听不清广播的内容"
+        ],
+        "answer_index": 2
+      }
+    ],
+    "lexicon": {
+      "流入": [
+        "liúrù",
+        "flow into"
+      ],
+      "汛期": [
+        "xùnqī",
+        "flood season"
+      ],
+      "连续": [
+        "liánxù",
+        "consecutively"
+      ],
+      "大雨": [
+        "dàyǔ",
+        "heavy rain"
+      ],
+      "河水": [
+        "héshuǐ",
+        "river water"
+      ],
+      "镇上": [
+        "zhènshàng",
+        "in town"
+      ],
+      "当地": [
+        "dāngdì",
+        "local"
+      ],
+      "卖菜": [
+        "mài cài",
+        "sell vegetables"
+      ],
+      "直到": [
+        "zhídào",
+        "not until"
+      ],
+      "市场": [
+        "shìchǎng",
+        "market"
+      ],
+      "上游": [
+        "shàngyóu",
+        "upstream"
+      ],
+      "青桥镇": [
+        "Qīngqiáo Zhèn",
+        "Qingqiao (fictional town)"
+      ],
+      "周阿姨": [
+        "Zhōu āyí",
+        "Auntie Zhou (stallholder)"
+      ],
+      "水务": [
+        "shuǐwù",
+        "water management"
+      ],
+      "部门": [
+        "bùmén",
+        "department"
+      ],
+      "商定": [
+        "shāngdìng",
+        "agree on"
+      ],
+      "一套": [
+        "yí tào",
+        "a set of"
+      ],
+      "办法": [
+        "bànfǎ",
+        "procedure; way"
+      ],
+      "隔": [
+        "gé",
+        "at intervals of"
+      ],
+      "一小时": [
+        "yì xiǎoshí",
+        "one hour"
+      ],
+      "记录": [
+        "jìlù",
+        "record"
+      ],
+      "水位": [
+        "shuǐwèi",
+        "water level"
+      ],
+      "超过": [
+        "chāoguò",
+        "go above"
+      ],
+      "约定": [
+        "yuēdìng",
+        "agreed upon"
+      ],
+      "高度": [
+        "gāodù",
+        "height"
+      ],
+      "直接": [
+        "zhíjiē",
+        "directly"
+      ],
+      "通知": [
+        "tōngzhī",
+        "notify"
+      ],
+      "减少": [
+        "jiǎnshǎo",
+        "reduce"
+      ],
+      "延迟": [
+        "yánchí",
+        "delay"
+      ],
+      "值班": [
+        "zhíbān",
+        "be on duty"
+      ],
+      "人员": [
+        "rényuán",
+        "staff"
+      ],
+      "不必": [
+        "búbì",
+        "need not"
+      ],
+      "每日": [
+        "měirì",
+        "daily"
+      ],
+      "报告": [
+        "bàogào",
+        "report"
+      ],
+      "写完": [
+        "xiěwán",
+        "finish writing"
+      ],
+      "消息": [
+        "xiāoxi",
+        "message"
+      ],
+      "收到": [
+        "shōudào",
+        "receive"
+      ],
+      "预警": [
+        "yùjǐng",
+        "early warning"
+      ],
+      "短信": [
+        "duǎnxìn",
+        "text message"
+      ],
+      "广播": [
+        "guǎngbō",
+        "public loudspeaker announcement"
+      ],
+      "提醒": [
+        "tíxǐng",
+        "alert; remind"
+      ],
+      "居民": [
+        "jūmín",
+        "residents"
+      ],
+      "通往": [
+        "tōngwǎng",
+        "lead to"
+      ],
+      "高处": [
+        "gāochù",
+        "higher ground"
+      ],
+      "志愿者": [
+        "zhìyuànzhě",
+        "volunteer"
+      ],
+      "人群": [
+        "rénqún",
+        "crowd"
+      ],
+      "分散": [
+        "fēnsàn",
+        "spread out"
+      ],
+      "免得": [
+        "miǎnde",
+        "so as to avoid"
+      ],
+      "堵": [
+        "dǔ",
+        "get jammed"
+      ],
+      "同一个": [
+        "tóng yí ge",
+        "the very same"
+      ],
+      "路口": [
+        "lùkǒu",
+        "junction"
+      ],
+      "提前": [
+        "tíqián",
+        "ahead of time"
+      ],
+      "涨到": [
+        "zhǎngdào",
+        "rise to"
+      ],
+      "脚边": [
+        "jiǎobiān",
+        "at one's feet"
+      ],
+      "收摊": [
+        "shōutān",
+        "pack up a stall"
+      ],
+      "试行": [
+        "shìxíng",
+        "try out"
+      ],
+      "地名": [
+        "dìmíng",
+        "place name"
+      ],
+      "看懂": [
+        "kàndǒng",
+        "understand what one reads"
+      ],
+      "双方": [
+        "shuāngfāng",
+        "both sides"
+      ],
+      "测量": [
+        "cèliáng",
+        "measure"
+      ],
+      "编": [
+        "biān",
+        "assign (a number)"
+      ],
+      "写明": [
+        "xiěmíng",
+        "state clearly in writing"
+      ],
+      "编号": [
+        "biānhào",
+        "identification number"
+      ],
+      "数字": [
+        "shùzì",
+        "numbers"
+      ],
+      "接到": [
+        "jiēdào",
+        "receive"
+      ]
+    }
+  },
+  {
+    "day": 4,
+    "type": "dialogue",
+    "topic": "AI",
+    "register": "informal",
+    "target_level": "HSK5",
+    "title": "把录音变成文字以后，还要听一遍吗？",
+    "stretch_words": [
+      "转写",
+      "实时",
+      "时间戳"
+    ],
+    "review_words": [
+      "官方",
+      "场景",
+      "调整"
+    ],
+    "domain_words": [
+      "转写",
+      "实时",
+      "时间戳",
+      "模型",
+      "批量"
+    ],
+    "news_date": "2026-12-10",
+    "news_checked_at": "2026-12-13",
+    "sources": [
+      {
+        "title": "Accurate, robust transcription for real-world audio",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-13"
+      }
+    ],
+    "source_note": "Google’s announcement is the source for the two workflows, word-level timestamps, speaker separation on recordings under 15 minutes, and custom terms for both models. The student interview scenario is fictional.",
+    "conversation_phrases": [
+      "我想把录音转成文字。",
+      "我们可以先加上专用词。",
+      "名字和数字，我还是想听一遍。"
+    ],
+    "paragraphs": [
+      "甲 ： 我 昨天 做 了 一次 校园 采访 ， 手里 有 一段 八 分钟 的 录音 。 我 想 把 录音 转成 文字 ， 不想 一句 一句 地 打字 。 你 有 什么 建议 吗 ？",
+      "乙 ： 谷歌 十二 月 十 日 的 官方 消息 介绍 了 两 个 转写 模型 ， 就是 把 听到 的 话 变成 文字 。 要是 想 边 听 边 出 字幕 ， 那 是 实时 转写 的 场景 ， 可以 用 Gemini Transcribe Live 1 。",
+      "甲 ： 可 我 已经 录 完 了 。 我 和 同学 有时 轮流 说话 ， 光 看 文字 ， 能 看出 哪句 是 谁 说 的 吗 ？",
+      "乙 ： 那 就 选 Gemini Transcribe 1 。 它 是 用来 批量 处理 录音 的 ， 能 区分 你们 这种 短 录音 里 的 说话人 。 它 还 会 给 每个 词 加上 时间戳 ， 告诉 你 那个 词 是 在 第 几 分 几 秒 说 的 。",
+      "甲 ： 两 个 模型 都 能 加 自己 的 专用词 吧 ？ 我们 可以 先 加上 专用词 ， 比如 社团 的 名字 。 不过 ， 名字 和 数字 ， 我 还是 想 听 一遍 ， 尤其 是 报名 人数 。",
+      "乙 ： 对 。 发现 不对 ， 就 按 时间戳 回听 并 调整 文字 。 转写 是 把 原话 写 下来 ， 不是 把 中文 翻成 英文 ， 也 不是 只 摘出 几条 重点 。 如果 要 写 摘要 ， 等 核对 完 再 写 。"
+    ],
+    "comprehension": [
+      {
+        "type": "true_false",
+        "q": "甲手里已经有一段录好的采访。",
+        "answer": true
+      },
+      {
+        "type": "multiple_choice",
+        "q": "甲应该用 Gemini Transcribe 1 做什么？",
+        "options": [
+          "在采访时实时显示字幕",
+          "把采访内容翻成英文",
+          "把采访重点写成摘要",
+          "处理已经录好的采访"
+        ],
+        "answer_index": 3
+      },
+      {
+        "type": "multiple_choice",
+        "q": "甲想重点回听哪些细节？",
+        "options": [
+          "名字和数字",
+          "背景里的音乐",
+          "开头的问候语",
+          "采访中的停顿"
+        ],
+        "answer_index": 0
+      }
+    ],
+    "lexicon": {
+      "校园": [
+        "xiàoyuán",
+        "campus"
+      ],
+      "采访": [
+        "cǎifǎng",
+        "interview"
+      ],
+      "手里": [
+        "shǒulǐ",
+        "on hand"
+      ],
+      "一段": [
+        "yī duàn",
+        "a section of"
+      ],
+      "分钟": [
+        "fēnzhōng",
+        "minute"
+      ],
+      "录音": [
+        "lùyīn",
+        "audio recording"
+      ],
+      "转成": [
+        "zhuǎnchéng",
+        "convert to"
+      ],
+      "文字": [
+        "wénzì",
+        "written text"
+      ],
+      "打字": [
+        "dǎzì",
+        "type"
+      ],
+      "建议": [
+        "jiànyì",
+        "advice"
+      ],
+      "谷歌": [
+        "Gǔgē",
+        "Google"
+      ],
+      "官方": [
+        "guānfāng",
+        "official"
+      ],
+      "消息": [
+        "xiāoxi",
+        "announcement"
+      ],
+      "介绍": [
+        "jièshào",
+        "introduce"
+      ],
+      "转写": [
+        "zhuǎnxiě",
+        "transcribe speech"
+      ],
+      "模型": [
+        "móxíng",
+        "model"
+      ],
+      "就是": [
+        "jiùshì",
+        "that is"
+      ],
+      "听到": [
+        "tīngdào",
+        "hear"
+      ],
+      "变成": [
+        "biànchéng",
+        "become"
+      ],
+      "要是": [
+        "yàoshi",
+        "if"
+      ],
+      "字幕": [
+        "zìmù",
+        "captions"
+      ],
+      "实时": [
+        "shíshí",
+        "real-time"
+      ],
+      "场景": [
+        "chǎngjǐng",
+        "use case"
+      ],
+      "已经": [
+        "yǐjīng",
+        "already"
+      ],
+      "录": [
+        "lù",
+        "record"
+      ],
+      "同学": [
+        "tóngxué",
+        "classmate"
+      ],
+      "有时": [
+        "yǒushí",
+        "sometimes"
+      ],
+      "轮流": [
+        "lúnliú",
+        "take turns"
+      ],
+      "说话": [
+        "shuōhuà",
+        "speak"
+      ],
+      "光": [
+        "guāng",
+        "only"
+      ],
+      "看出": [
+        "kànchū",
+        "tell by looking"
+      ],
+      "用来": [
+        "yònglái",
+        "be used to"
+      ],
+      "批量": [
+        "pīliàng",
+        "in batches"
+      ],
+      "处理": [
+        "chǔlǐ",
+        "process"
+      ],
+      "区分": [
+        "qūfēn",
+        "distinguish"
+      ],
+      "说话人": [
+        "shuōhuàrén",
+        "speaker"
+      ],
+      "每个": [
+        "měi ge",
+        "each"
+      ],
+      "加上": [
+        "jiāshàng",
+        "add"
+      ],
+      "时间戳": [
+        "shíjiānchuō",
+        "timestamp"
+      ],
+      "告诉": [
+        "gàosu",
+        "tell"
+      ],
+      "秒": [
+        "miǎo",
+        "second"
+      ],
+      "专用词": [
+        "zhuānyòngcí",
+        "specialized term"
+      ],
+      "比如": [
+        "bǐrú",
+        "for example"
+      ],
+      "社团": [
+        "shètuán",
+        "student club"
+      ],
+      "名字": [
+        "míngzi",
+        "name"
+      ],
+      "数字": [
+        "shùzì",
+        "number"
+      ],
+      "还是": [
+        "háishi",
+        "would still rather"
+      ],
+      "尤其": [
+        "yóuqí",
+        "especially"
+      ],
+      "报名": [
+        "bàomíng",
+        "sign up"
+      ],
+      "人数": [
+        "rénshù",
+        "headcount"
+      ],
+      "发现": [
+        "fāxiàn",
+        "notice"
+      ],
+      "不对": [
+        "bú duì",
+        "incorrect"
+      ],
+      "回听": [
+        "huítīng",
+        "listen back"
+      ],
+      "并": [
+        "bìng",
+        "and"
+      ],
+      "调整": [
+        "tiáozhěng",
+        "adjust"
+      ],
+      "原话": [
+        "yuánhuà",
+        "original wording"
+      ],
+      "翻成": [
+        "fānchéng",
+        "translate into"
+      ],
+      "摘出": [
+        "zhāichū",
+        "extract"
+      ],
+      "重点": [
+        "zhòngdiǎn",
+        "key point"
+      ],
+      "摘要": [
+        "zhāiyào",
+        "summary"
+      ],
+      "核对": [
+        "héduì",
+        "check against the original"
+      ]
+    }
+  },
+  {
+    "day": 5,
+    "type": "article",
+    "topic": "compliance",
+    "register": "professional",
+    "target_level": "HSK5",
+    "title": "报名表改了，旧版要不要留？",
+    "stretch_words": [
+      "更正",
+      "作废",
+      "追溯"
+    ],
+    "review_words": [
+      "副本",
+      "归档",
+      "依据"
+    ],
+    "scenario_note": "Fictional internal workflow for correcting event instructions; not a legal requirement or advice.",
+    "paragraphs": [
+      "一家 公司 下周二 要 办 培训 。 这周一 ， 负责 报名 的 员工 把 报名表 发给 各组 。 发出 后 她 才 发现 ， 表 上 的 截止 时间 写成 了 周三 下午 三 点 ， 实际 上 应该 是 周六 下午 三 点 。 她 原本 想 直接 在 共享 文件夹 里 改掉 这个 日期 。",
+      "同事 提醒 她 ， 有 两组 已经 下载 了 表 。 只 改 共享 文件 ， 手里 有 副本 的 人 还是 会 看错 日期 。 于是 她 先 把 发出 的 旧版 归档 ， 在 文件名 上 加上 日期 和 “ 作废 ” 两 个 字 ； 旧版 内容 不动 ， 也 不再 放 在 大家 平常 下载 的 位置 。",
+      "她 另存 一份 新版 ， 在 首页 写清 版本号 ， 并 在 更正 记录 里 写明 改 了 什么 、 为什么 改 、 谁 检查 过 。 她 还 给 各组 发 了 一条 消息 ， 把 新旧 截止 时间 并排 写出 ， 请 大家 改用 新版 ， 并 回复 确认 。",
+      "后来 有人 问 ， 为什么 自己 的 表 上 还是 写着 周三 。 员工 以 更正 记录 为 依据 ， 对上 了 他 手里 的 版本号 ， 发现 那 是 最早 发出 的 旧版 。 留 下来 的 记录 让 大家 能 追溯 当时 发过 什么 ， 也 能 马上 确定 现在 该 用 哪一 版 。"
+    ],
+    "comprehension": [
+      {
+        "type": "true_false",
+        "q": "员工把旧版内容直接改掉了。",
+        "answer": false
+      },
+      {
+        "type": "multiple_choice",
+        "q": "员工在旧版文件名上加了什么？",
+        "options": [
+          "培训地点和组名",
+          "报名人数和费用",
+          "日期和‘作废’两字",
+          "两位同事的名字"
+        ],
+        "answer_index": 2
+      },
+      {
+        "type": "multiple_choice",
+        "q": "各组收到更正消息后应该怎么做？",
+        "options": [
+          "改用新版并回复确认",
+          "把旧版重新发给员工",
+          "等周三过后再换表",
+          "自己重写一份更正记录"
+        ],
+        "answer_index": 0
+      }
+    ],
+    "lexicon": {
+      "公司": [
+        "gōngsī",
+        "company"
+      ],
+      "下周二": [
+        "xià zhōu'èr",
+        "next Tuesday"
+      ],
+      "培训": [
+        "péixùn",
+        "training session"
+      ],
+      "这周一": [
+        "zhè zhōuyī",
+        "this Monday"
+      ],
+      "负责": [
+        "fùzé",
+        "be responsible for"
+      ],
+      "报名": [
+        "bàomíng",
+        "registration"
+      ],
+      "报名表": [
+        "bàomíngbiǎo",
+        "registration form"
+      ],
+      "员工": [
+        "yuángōng",
+        "staff member"
+      ],
+      "发给": [
+        "fāgěi",
+        "send to"
+      ],
+      "各组": [
+        "gè zǔ",
+        "each group"
+      ],
+      "发出": [
+        "fāchū",
+        "send out"
+      ],
+      "发现": [
+        "fāxiàn",
+        "notice"
+      ],
+      "截止": [
+        "jiézhǐ",
+        "close; end at"
+      ],
+      "时间": [
+        "shíjiān",
+        "time"
+      ],
+      "写成": [
+        "xiěchéng",
+        "write as"
+      ],
+      "周三": [
+        "zhōusān",
+        "Wednesday"
+      ],
+      "实际": [
+        "shíjì",
+        "actual"
+      ],
+      "周六": [
+        "zhōuliù",
+        "Saturday"
+      ],
+      "原本": [
+        "yuánběn",
+        "originally"
+      ],
+      "直接": [
+        "zhíjiē",
+        "directly"
+      ],
+      "共享": [
+        "gòngxiǎng",
+        "shared"
+      ],
+      "文件夹": [
+        "wénjiànjiā",
+        "folder"
+      ],
+      "日期": [
+        "rìqī",
+        "date"
+      ],
+      "同事": [
+        "tóngshì",
+        "coworker"
+      ],
+      "提醒": [
+        "tíxǐng",
+        "remind"
+      ],
+      "下载": [
+        "xiàzài",
+        "download"
+      ],
+      "文件": [
+        "wénjiàn",
+        "file"
+      ],
+      "手里": [
+        "shǒulǐ",
+        "in one’s possession"
+      ],
+      "副本": [
+        "fùběn",
+        "copy"
+      ],
+      "看错": [
+        "kàncuò",
+        "misread"
+      ],
+      "于是": [
+        "yúshì",
+        "so"
+      ],
+      "旧版": [
+        "jiùbǎn",
+        "old version"
+      ],
+      "归档": [
+        "guīdàng",
+        "archive"
+      ],
+      "文件名": [
+        "wénjiànmíng",
+        "filename"
+      ],
+      "加上": [
+        "jiāshàng",
+        "add"
+      ],
+      "作废": [
+        "zuòfèi",
+        "void; no longer valid"
+      ],
+      "内容": [
+        "nèiróng",
+        "contents"
+      ],
+      "不动": [
+        "bú dòng",
+        "leave unchanged"
+      ],
+      "不再": [
+        "bú zài",
+        "no longer"
+      ],
+      "平常": [
+        "píngcháng",
+        "usually"
+      ],
+      "位置": [
+        "wèizhi",
+        "location"
+      ],
+      "另存": [
+        "lìngcún",
+        "save separately"
+      ],
+      "新版": [
+        "xīnbǎn",
+        "new version"
+      ],
+      "首页": [
+        "shǒuyè",
+        "first page"
+      ],
+      "写清": [
+        "xiěqīng",
+        "state clearly in writing"
+      ],
+      "版本号": [
+        "bǎnběnhào",
+        "version number"
+      ],
+      "更正": [
+        "gēngzhèng",
+        "correction"
+      ],
+      "记录": [
+        "jìlù",
+        "record; log"
+      ],
+      "写明": [
+        "xiěmíng",
+        "specify in writing"
+      ],
+      "检查": [
+        "jiǎnchá",
+        "check"
+      ],
+      "消息": [
+        "xiāoxi",
+        "message"
+      ],
+      "新旧": [
+        "xīnjiù",
+        "new and old"
+      ],
+      "并排": [
+        "bìngpái",
+        "side by side"
+      ],
+      "写出": [
+        "xiěchū",
+        "write out"
+      ],
+      "改用": [
+        "gǎiyòng",
+        "switch to using"
+      ],
+      "回复": [
+        "huífù",
+        "reply"
+      ],
+      "确认": [
+        "quèrèn",
+        "confirm"
+      ],
+      "依据": [
+        "yījù",
+        "basis"
+      ],
+      "对上": [
+        "duìshàng",
+        "match up"
+      ],
+      "最早": [
+        "zuìzǎo",
+        "earliest"
+      ],
+      "追溯": [
+        "zhuīsù",
+        "trace back"
+      ],
+      "确定": [
+        "quèdìng",
+        "determine"
+      ]
+    }
+  },
+  {
+    "day": 6,
+    "type": "story",
+    "topic": "history",
+    "register": "narrative",
+    "target_level": "HSK5",
+    "title": "《雨夜驿站》第三章：倒着的字",
+    "stretch_words": [
+      "墨迹",
+      "对照",
+      "缺角"
+    ],
+    "review_words": [
+      "驿站",
+      "冲坏",
+      "证据"
+    ],
+    "domain_words": [
+      "驿站",
+      "印章",
+      "信使"
+    ],
+    "names": {
+      "沈宁": "young courier",
+      "许伯": "station keeper"
+    },
+    "setting_note": "Fictional chapter set in the Ming dynasty. 印章 is familiar series vocabulary, not a Week 12 tap or review result.",
+    "paragraphs": [
+      "【 前情提要 】 明代 的 一个 雨夜 ， 信使 沈宁 带 信 到 驿站 。 他 本该 在 天亮 前 送信 ， 可 桥 被 大水 冲坏 了 ， 守门 的 许伯 建议 他 走 北路 。 信 上 多 了 一个 印章 ， 门外 又 有人 叫 他 别 送信 。 沈宁 没有 开门 ， 却 从 旧 外衣 的 夹层 里 找到 母亲 的 纸条 ： 留意 指 北路 的 人 的 左手 。 这时 ， 许伯 的 左边 袖口 滴 下 了 墨 。",
+      "墨 滴 在 桌上 。 沈宁 把 信 拉 近 一点 ， 问 ： “ 许伯 ， 能 让 我 看看 您 的 左手 吗 ？ ” 许伯 放下 水壶 ， 慢慢 伸出 手 。 他 手里 捏 着 一张 纸 ， 纸 上 的 墨迹 还 没 干 。",
+      "纸 上 有 个 方方 的 印章 ， 右上角 缺 了 一块 。 沈宁 把 那 张 纸 和 信 放 在 一起 对照 。 他 发现 信 上 多 出来 的 那个 印章 也 缺角 ， 但 缺 的 是 左上角 ， 连 里头 的 字 都 是 倒 着 的 ， 像 在 照 镜子 。",
+      "许伯 说 ， 沈宁 刚 到 驿站 时 ， 他 把 这 张 刚 盖 过 印章 的 纸 随手 放 在 信 上 ， 有 字 的 一面 朝 下 。 没 想到 湿 墨 印 到 了 信 上 。 他 怕 被 责怪 ， 忙 把 纸 塞 进 袖子 ， 袖口 也 沾 上 了 墨 。",
+      "沈宁 又 看 了 一遍 。 缺角 的 位置 正好 相反 ， 字 也 一样 ， 只是 倒 了 过来 。 这 就 是 纸 贴 过 信 的 证据 。 他 总算 明白 ， 信 上 并 不是 有人 又 盖 了 一个 印章 。",
+      "他 请 许伯 把 那 张 纸 留 在 桌上 ， 等 墨 干 了 再 收起 。 至于 门外 的 提醒 和 母亲 的 纸条 ， 他 还 想 弄 明白 。 不过 今晚 他 不 走 北路 了 。 他 把 信 收好 ， 坐 到 灯 旁 等 天亮 。"
+    ],
+    "comprehension": [
+      {
+        "type": "true_false",
+        "q": "许伯让沈宁看了左手里捏着的纸。",
+        "answer": true
+      },
+      {
+        "type": "multiple_choice",
+        "q": "信上为什么会多出一个印章的样子？",
+        "options": [
+          "地图上的颜色沾到了信上",
+          "沈宁的母亲在信上盖了章",
+          "门外的人偷偷给信盖了章",
+          "纸上的湿墨印到了信上"
+        ],
+        "answer_index": 3
+      },
+      {
+        "type": "multiple_choice",
+        "q": "明白多出来的印章是怎么回事以后，沈宁决定做什么？",
+        "options": [
+          "拿着信马上从北路出发",
+          "把信收好，等天亮",
+          "立刻回家去问母亲",
+          "跟着门外的人走"
+        ],
+        "answer_index": 1
+      }
+    ],
+    "lexicon": {
+      "前情提要": [
+        "qiánqíng tíyào",
+        "story so far"
+      ],
+      "明代": [
+        "Míngdài",
+        "Ming dynasty"
+      ],
+      "雨夜": [
+        "yǔyè",
+        "rainy night"
+      ],
+      "信使": [
+        "xìnshǐ",
+        "courier"
+      ],
+      "沈宁": [
+        "Shěn Níng",
+        "young courier"
+      ],
+      "驿站": [
+        "yìzhàn",
+        "relay station"
+      ],
+      "大水": [
+        "dàshuǐ",
+        "floodwater"
+      ],
+      "冲坏": [
+        "chōnghuài",
+        "wash out"
+      ],
+      "守门": [
+        "shǒumén",
+        "keep watch at the entrance"
+      ],
+      "许伯": [
+        "Xǔ Bó",
+        "station keeper"
+      ],
+      "建议": [
+        "jiànyì",
+        "suggest"
+      ],
+      "北路": [
+        "běilù",
+        "northern route"
+      ],
+      "印章": [
+        "yìnzhāng",
+        "seal; seal impression"
+      ],
+      "门外": [
+        "ménwài",
+        "outside the door"
+      ],
+      "送信": [
+        "sòngxìn",
+        "deliver a letter"
+      ],
+      "开门": [
+        "kāimén",
+        "open the door"
+      ],
+      "外衣": [
+        "wàiyī",
+        "outer coat"
+      ],
+      "母亲": [
+        "mǔqīn",
+        "mother"
+      ],
+      "纸条": [
+        "zhǐtiáo",
+        "note"
+      ],
+      "留意": [
+        "liúyì",
+        "watch for"
+      ],
+      "左手": [
+        "zuǒshǒu",
+        "left hand"
+      ],
+      "袖口": [
+        "xiùkǒu",
+        "cuff"
+      ],
+      "滴": [
+        "dī",
+        "drip"
+      ],
+      "墨": [
+        "mò",
+        "ink"
+      ],
+      "桌上": [
+        "zhuōshàng",
+        "on the table"
+      ],
+      "放下": [
+        "fàngxià",
+        "put down"
+      ],
+      "水壶": [
+        "shuǐhú",
+        "kettle"
+      ],
+      "慢慢": [
+        "mànmàn",
+        "slowly"
+      ],
+      "伸出": [
+        "shēnchū",
+        "hold out"
+      ],
+      "捏": [
+        "niē",
+        "hold between the fingers"
+      ],
+      "墨迹": [
+        "mòjì",
+        "ink marks"
+      ],
+      "干": [
+        "gān",
+        "dry"
+      ],
+      "方方": [
+        "fāngfāng",
+        "square-shaped"
+      ],
+      "右上角": [
+        "yòushàngjiǎo",
+        "top right corner"
+      ],
+      "缺": [
+        "quē",
+        "be missing"
+      ],
+      "对照": [
+        "duìzhào",
+        "compare side by side"
+      ],
+      "多": [
+        "duō",
+        "be extra"
+      ],
+      "缺角": [
+        "quējiǎo",
+        "have a corner missing"
+      ],
+      "左上角": [
+        "zuǒshàngjiǎo",
+        "top left corner"
+      ],
+      "里头": [
+        "lǐtou",
+        "inside"
+      ],
+      "倒": [
+        "dào",
+        "reversed"
+      ],
+      "照": [
+        "zhào",
+        "look into a mirror"
+      ],
+      "镜子": [
+        "jìngzi",
+        "mirror"
+      ],
+      "夹层": [
+        "jiācéng",
+        "hidden layer; lining compartment"
+      ],
+      "朝": [
+        "cháo",
+        "face toward"
+      ],
+      "盖": [
+        "gài",
+        "stamp"
+      ],
+      "随手": [
+        "suíshǒu",
+        "casually"
+      ],
+      "湿": [
+        "shī",
+        "wet"
+      ],
+      "印": [
+        "yìn",
+        "transfer an imprint"
+      ],
+      "责怪": [
+        "zéguài",
+        "blame"
+      ],
+      "塞": [
+        "sāi",
+        "stuff into"
+      ],
+      "袖子": [
+        "xiùzi",
+        "sleeve"
+      ],
+      "沾": [
+        "zhān",
+        "get ink on"
+      ],
+      "一遍": [
+        "yī biàn",
+        "once through"
+      ],
+      "正好": [
+        "zhènghǎo",
+        "exactly"
+      ],
+      "相反": [
+        "xiāngfǎn",
+        "opposite"
+      ],
+      "位置": [
+        "wèizhi",
+        "position"
+      ],
+      "贴": [
+        "tiē",
+        "lie against"
+      ],
+      "证据": [
+        "zhèngjù",
+        "evidence"
+      ],
+      "总算": [
+        "zǒngsuàn",
+        "finally"
+      ],
+      "收起": [
+        "shōuqǐ",
+        "put away"
+      ],
+      "至于": [
+        "zhìyú",
+        "as for"
+      ],
+      "提醒": [
+        "tíxǐng",
+        "warning; reminder"
+      ],
+      "收好": [
+        "shōuhǎo",
+        "put safely away"
+      ],
+      "天亮": [
+        "tiānliàng",
+        "daybreak"
+      ]
+    }
+  }
+]

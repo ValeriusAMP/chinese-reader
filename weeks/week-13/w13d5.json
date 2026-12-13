@@ -1,0 +1,1002 @@
+{
+  "id": "w13d5",
+  "week": 13,
+  "day": 5,
+  "type": "article",
+  "topic": "compliance",
+  "register": "professional",
+  "target_level": "HSK5",
+  "title": "报名表改了，旧版要不要留？",
+  "stretch_words": [
+    "更正",
+    "作废",
+    "追溯"
+  ],
+  "review_words": [
+    "副本",
+    "归档",
+    "依据"
+  ],
+  "scenario_note": "Fictional internal workflow for correcting event instructions; not a legal requirement or advice.",
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "员工把旧版内容直接改掉了。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "员工在旧版文件名上加了什么？",
+      "options": [
+        "培训地点和组名",
+        "报名人数和费用",
+        "日期和‘作废’两字",
+        "两位同事的名字"
+      ],
+      "answer_index": 2
+    },
+    {
+      "type": "multiple_choice",
+      "q": "各组收到更正消息后应该怎么做？",
+      "options": [
+        "改用新版并回复确认",
+        "把旧版重新发给员工",
+        "等周三过后再换表",
+        "自己重写一份更正记录"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "tokens": [
+    {
+      "t": "一家"
+    },
+    {
+      "t": "公司",
+      "py": "gōngsī",
+      "g": "company"
+    },
+    {
+      "t": "下周二",
+      "py": "xià zhōu'èr",
+      "g": "next Tuesday"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "办"
+    },
+    {
+      "t": "培训",
+      "py": "péixùn",
+      "g": "training session"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "这周一",
+      "py": "zhè zhōuyī",
+      "g": "this Monday"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "负责",
+      "py": "fùzé",
+      "g": "be responsible for"
+    },
+    {
+      "t": "报名",
+      "py": "bàomíng",
+      "g": "registration"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "员工",
+      "py": "yuángōng",
+      "g": "staff member"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "报名表",
+      "py": "bàomíngbiǎo",
+      "g": "registration form"
+    },
+    {
+      "t": "发给",
+      "py": "fāgěi",
+      "g": "send to"
+    },
+    {
+      "t": "各组",
+      "py": "gè zǔ",
+      "g": "each group"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "发出",
+      "py": "fāchū",
+      "g": "send out"
+    },
+    {
+      "t": "后"
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "才"
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "notice"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "表",
+      "py": "biǎo",
+      "g": "watch"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "截止",
+      "py": "jiézhǐ",
+      "g": "close; end at"
+    },
+    {
+      "t": "时间",
+      "py": "shíjiān",
+      "g": "time"
+    },
+    {
+      "t": "写成",
+      "py": "xiěchéng",
+      "g": "write as"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "周三",
+      "py": "zhōusān",
+      "g": "Wednesday"
+    },
+    {
+      "t": "下午",
+      "py": "xiàwǔ",
+      "g": "afternoon"
+    },
+    {
+      "t": "三"
+    },
+    {
+      "t": "点"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "实际",
+      "py": "shíjì",
+      "g": "actual"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "应该"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "周六",
+      "py": "zhōuliù",
+      "g": "Saturday"
+    },
+    {
+      "t": "下午",
+      "py": "xiàwǔ",
+      "g": "afternoon"
+    },
+    {
+      "t": "三"
+    },
+    {
+      "t": "点"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "原本",
+      "py": "yuánběn",
+      "g": "originally"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "直接",
+      "py": "zhíjiē",
+      "g": "directly"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "共享",
+      "py": "gòngxiǎng",
+      "g": "shared"
+    },
+    {
+      "t": "文件夹",
+      "py": "wénjiànjiā",
+      "g": "folder"
+    },
+    {
+      "t": "里"
+    },
+    {
+      "t": "改掉"
+    },
+    {
+      "t": "这个"
+    },
+    {
+      "t": "日期",
+      "py": "rìqī",
+      "g": "date"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "同事",
+      "py": "tóngshì",
+      "g": "coworker"
+    },
+    {
+      "t": "提醒",
+      "py": "tíxǐng",
+      "g": "remind"
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "两组"
+    },
+    {
+      "t": "已经"
+    },
+    {
+      "t": "下载",
+      "py": "xiàzài",
+      "g": "download"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "表",
+      "py": "biǎo",
+      "g": "watch"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "共享",
+      "py": "gòngxiǎng",
+      "g": "shared"
+    },
+    {
+      "t": "文件",
+      "py": "wénjiàn",
+      "g": "file"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "手里",
+      "py": "shǒulǐ",
+      "g": "in one’s possession"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "副本",
+      "py": "fùběn",
+      "g": "copy"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "还是"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "看错",
+      "py": "kàncuò",
+      "g": "misread"
+    },
+    {
+      "t": "日期",
+      "py": "rìqī",
+      "g": "date"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "于是",
+      "py": "yúshì",
+      "g": "so"
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "发出",
+      "py": "fāchū",
+      "g": "send out"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "旧版",
+      "py": "jiùbǎn",
+      "g": "old version"
+    },
+    {
+      "t": "归档",
+      "py": "guīdàng",
+      "g": "archive"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "文件名",
+      "py": "wénjiànmíng",
+      "g": "filename"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "加上",
+      "py": "jiāshàng",
+      "g": "add"
+    },
+    {
+      "t": "日期",
+      "py": "rìqī",
+      "g": "date"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "“",
+      "punct": true
+    },
+    {
+      "t": "作废",
+      "py": "zuòfèi",
+      "g": "void; no longer valid"
+    },
+    {
+      "t": "”",
+      "punct": true
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "字"
+    },
+    {
+      "t": "；",
+      "punct": true
+    },
+    {
+      "t": "旧版",
+      "py": "jiùbǎn",
+      "g": "old version"
+    },
+    {
+      "t": "内容",
+      "py": "nèiróng",
+      "g": "contents"
+    },
+    {
+      "t": "不动",
+      "py": "bú dòng",
+      "g": "leave unchanged"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "不再",
+      "py": "bú zài",
+      "g": "no longer"
+    },
+    {
+      "t": "放",
+      "py": "fàng",
+      "g": "put or keep"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "平常",
+      "py": "píngcháng",
+      "g": "usually"
+    },
+    {
+      "t": "下载",
+      "py": "xiàzài",
+      "g": "download"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "位置",
+      "py": "wèizhi",
+      "g": "location"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "另存",
+      "py": "lìngcún",
+      "g": "save separately"
+    },
+    {
+      "t": "一份"
+    },
+    {
+      "t": "新版",
+      "py": "xīnbǎn",
+      "g": "new version"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "首页",
+      "py": "shǒuyè",
+      "g": "first page"
+    },
+    {
+      "t": "写清",
+      "py": "xiěqīng",
+      "g": "state clearly in writing"
+    },
+    {
+      "t": "版本号",
+      "py": "bǎnběnhào",
+      "g": "version number"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "并"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "更正",
+      "py": "gēngzhèng",
+      "g": "correction"
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "record; log"
+    },
+    {
+      "t": "里"
+    },
+    {
+      "t": "写明",
+      "py": "xiěmíng",
+      "g": "specify in writing"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "、",
+      "punct": true
+    },
+    {
+      "t": "为什么",
+      "py": "wèishéme",
+      "g": "why"
+    },
+    {
+      "t": "改",
+      "py": "gǎi",
+      "g": "change"
+    },
+    {
+      "t": "、",
+      "punct": true
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "检查",
+      "py": "jiǎnchá",
+      "g": "check"
+    },
+    {
+      "t": "过"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "她"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "各组",
+      "py": "gè zǔ",
+      "g": "each group"
+    },
+    {
+      "t": "发",
+      "py": "fā",
+      "g": "send"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一条"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "新旧",
+      "py": "xīnjiù",
+      "g": "new and old"
+    },
+    {
+      "t": "截止",
+      "py": "jiézhǐ",
+      "g": "close; end at"
+    },
+    {
+      "t": "时间",
+      "py": "shíjiān",
+      "g": "time"
+    },
+    {
+      "t": "并排",
+      "py": "bìngpái",
+      "g": "side by side"
+    },
+    {
+      "t": "写出",
+      "py": "xiěchū",
+      "g": "write out"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "改用",
+      "py": "gǎiyòng",
+      "g": "switch to using"
+    },
+    {
+      "t": "新版",
+      "py": "xīnbǎn",
+      "g": "new version"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "并"
+    },
+    {
+      "t": "回复",
+      "py": "huífù",
+      "g": "reply"
+    },
+    {
+      "t": "确认",
+      "py": "quèrèn",
+      "g": "confirm"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "后来",
+      "py": "hòulái",
+      "g": "later"
+    },
+    {
+      "t": "有人"
+    },
+    {
+      "t": "问",
+      "py": "wèn",
+      "g": "ask"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "为什么",
+      "py": "wèishéme",
+      "g": "why"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "表",
+      "py": "biǎo",
+      "g": "watch"
+    },
+    {
+      "t": "上"
+    },
+    {
+      "t": "还是"
+    },
+    {
+      "t": "写着",
+      "py": "xiězhe",
+      "g": "written"
+    },
+    {
+      "t": "周三",
+      "py": "zhōusān",
+      "g": "Wednesday"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "员工",
+      "py": "yuángōng",
+      "g": "staff member"
+    },
+    {
+      "t": "以"
+    },
+    {
+      "t": "更正",
+      "py": "gēngzhèng",
+      "g": "correction"
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "record; log"
+    },
+    {
+      "t": "为"
+    },
+    {
+      "t": "依据",
+      "py": "yījù",
+      "g": "basis"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "对上",
+      "py": "duìshàng",
+      "g": "match up"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "手里",
+      "py": "shǒulǐ",
+      "g": "in one’s possession"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "版本号",
+      "py": "bǎnběnhào",
+      "g": "version number"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "notice"
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "最早",
+      "py": "zuìzǎo",
+      "g": "earliest"
+    },
+    {
+      "t": "发出",
+      "py": "fāchū",
+      "g": "send out"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "旧版",
+      "py": "jiùbǎn",
+      "g": "old version"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "留",
+      "py": "liú",
+      "g": "leave"
+    },
+    {
+      "t": "下来",
+      "py": "xià lái",
+      "g": "down"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "记录",
+      "py": "jìlù",
+      "g": "record; log"
+    },
+    {
+      "t": "让"
+    },
+    {
+      "t": "大家",
+      "py": "dàjiā",
+      "g": "everyone"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "追溯",
+      "py": "zhuīsù",
+      "g": "trace back"
+    },
+    {
+      "t": "当时",
+      "py": "dāngshí",
+      "g": "at that time"
+    },
+    {
+      "t": "发过"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "马上",
+      "py": "mǎshàng",
+      "g": "immediately"
+    },
+    {
+      "t": "确定",
+      "py": "quèdìng",
+      "g": "determine"
+    },
+    {
+      "t": "现在"
+    },
+    {
+      "t": "该"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "哪一"
+    },
+    {
+      "t": "版",
+      "py": "bǎn",
+      "g": "version"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

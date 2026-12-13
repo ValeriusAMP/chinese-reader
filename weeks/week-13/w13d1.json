@@ -1,0 +1,1058 @@
+{
+  "id": "w13d1",
+  "week": 13,
+  "day": 1,
+  "type": "dialogue",
+  "topic": "philosophy",
+  "register": "informal",
+  "title": "捡到信封，该还给谁？",
+  "stretch_words": [
+    "失物",
+    "冒领",
+    "权衡"
+  ],
+  "review_words": [
+    "证据",
+    "反省",
+    "立场"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "乙最后仍认为，只要不把钱给错人，让客人等多久都没关系。",
+      "answer": false
+    },
+    {
+      "type": "multiple_choice",
+      "q": "为什么不在群里公开金额和颜色？",
+      "options": [
+        "保留可以核对的细节",
+        "让客人自己去问家人",
+        "减少打给值班人员的电话",
+        "提醒大家保管好学费"
+      ],
+      "answer_index": 0
+    },
+    {
+      "type": "multiple_choice",
+      "q": "为什么乙建议客人当场给家人打电话？",
+      "options": [
+        "让家人先到店里替客人把钱拿走",
+        "争取关门前问清细节",
+        "看看家人愿不愿意先交学费",
+        "请家人帮忙把消息发到群里"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "target_level": "HSK5",
+  "tokens": [
+    {
+      "t": "甲",
+      "py": "jiǎ",
+      "g": "Person A"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "刚才",
+      "py": "gāngcái",
+      "g": "just now"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "店",
+      "py": "diàn",
+      "g": "shop"
+    },
+    {
+      "t": "门口",
+      "py": "ménkǒu",
+      "g": "entrance"
+    },
+    {
+      "t": "捡到",
+      "py": "jiǎndào",
+      "g": "find and pick up"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "白"
+    },
+    {
+      "t": "信封",
+      "py": "xìnfēng",
+      "g": "envelope"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "里面",
+      "py": "lǐmiàn",
+      "g": "inside"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "八百",
+      "py": "bābǎi",
+      "g": "eight hundred"
+    },
+    {
+      "t": "元"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "客人",
+      "py": "kèrén",
+      "g": "customer"
+    },
+    {
+      "t": "回来",
+      "py": "huílái",
+      "g": "come back"
+    },
+    {
+      "t": "找",
+      "py": "zhǎo",
+      "g": "find"
+    },
+    {
+      "t": "钱"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "孩子",
+      "py": "háizi",
+      "g": "child"
+    },
+    {
+      "t": "交",
+      "py": "jiāo",
+      "g": "pay"
+    },
+    {
+      "t": "学费",
+      "py": "xuéfèi",
+      "g": "tuition"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "可"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "出",
+      "py": "chū",
+      "g": "contribute or go out"
+    },
+    {
+      "t": "信封",
+      "py": "xìnfēng",
+      "g": "envelope"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "颜色",
+      "py": "yánsè",
+      "g": "color"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙",
+      "py": "yǐ",
+      "g": "Person B"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "也许",
+      "py": "yěxǔ",
+      "g": "perhaps"
+    },
+    {
+      "t": "真的",
+      "py": "zhēnde",
+      "g": "really"
+    },
+    {
+      "t": "很"
+    },
+    {
+      "t": "急"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "但"
+    },
+    {
+      "t": "白"
+    },
+    {
+      "t": "信封",
+      "py": "xìnfēng",
+      "g": "envelope"
+    },
+    {
+      "t": "那么"
+    },
+    {
+      "t": "常见",
+      "py": "chángjiàn",
+      "g": "common"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "颜色",
+      "py": "yánsè",
+      "g": "color"
+    },
+    {
+      "t": "算",
+      "py": "suàn",
+      "g": "count as"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "证据",
+      "py": "zhèngjù",
+      "g": "evidence"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "要是",
+      "py": "yàoshi",
+      "g": "if"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "群",
+      "py": "qún",
+      "g": "group chat"
+    },
+    {
+      "t": "里"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "金额",
+      "py": "jīn’é",
+      "g": "amount of money"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "公布",
+      "py": "gōngbù",
+      "g": "make public"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "万一",
+      "py": "wànyī",
+      "g": "what if"
+    },
+    {
+      "t": "有人"
+    },
+    {
+      "t": "看完",
+      "py": "kànwán",
+      "g": "finish reading"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "message"
+    },
+    {
+      "t": "来"
+    },
+    {
+      "t": "冒领",
+      "py": "màolǐng",
+      "g": "falsely claim"
+    },
+    {
+      "t": "呢"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "甲",
+      "py": "jiǎ",
+      "g": "Person A"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "倒",
+      "py": "dào",
+      "g": "actually; as it happens"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "说出",
+      "py": "shuōchū",
+      "g": "state"
+    },
+    {
+      "t": "金额",
+      "py": "jīn’é",
+      "g": "amount of money"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "又"
+    },
+    {
+      "t": "怕",
+      "py": "pà",
+      "g": "be afraid of"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "错",
+      "py": "cuò",
+      "g": "wrong"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "站"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "立场",
+      "py": "lìchǎng",
+      "g": "point of view"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "笔",
+      "py": "bǐ",
+      "g": "measure word for sums"
+    },
+    {
+      "t": "钱"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "possibly"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "家人",
+      "py": "jiārén",
+      "g": "family member(s)"
+    },
+    {
+      "t": "装",
+      "py": "zhuāng",
+      "g": "put in"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "根本",
+      "py": "gēnběn",
+      "g": "at all"
+    },
+    {
+      "t": "没"
+    },
+    {
+      "t": "数",
+      "py": "shǔ",
+      "g": "count"
+    },
+    {
+      "t": "过"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "可"
+    },
+    {
+      "t": "店",
+      "py": "diàn",
+      "g": "shop"
+    },
+    {
+      "t": "马上",
+      "py": "mǎshàng",
+      "g": "very soon"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "关门",
+      "py": "guānmén",
+      "g": "close for the day"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙",
+      "py": "yǐ",
+      "g": "Person B"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "失物",
+      "py": "shīwù",
+      "g": "lost property"
+    },
+    {
+      "t": "交给",
+      "py": "jiāogěi",
+      "g": "hand over to"
+    },
+    {
+      "t": "值班",
+      "py": "zhíbān",
+      "g": "be on duty"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "留",
+      "py": "liú",
+      "g": "leave behind"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "号码",
+      "py": "hàomǎ",
+      "g": "phone number"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "回家",
+      "py": "huíjiā",
+      "g": "go home"
+    },
+    {
+      "t": "问问",
+      "py": "wènwen",
+      "g": "ask about it"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "群",
+      "py": "qún",
+      "g": "group chat"
+    },
+    {
+      "t": "里"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "捡到",
+      "py": "jiǎndào",
+      "g": "find and pick up"
+    },
+    {
+      "t": "一个"
+    },
+    {
+      "t": "信封",
+      "py": "xìnfēng",
+      "g": "envelope"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "提",
+      "py": "tí",
+      "g": "mention"
+    },
+    {
+      "t": "钱"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "别"
+    },
+    {
+      "t": "提",
+      "py": "tí",
+      "g": "mention"
+    },
+    {
+      "t": "颜色",
+      "py": "yánsè",
+      "g": "color"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "甲",
+      "py": "jiǎ",
+      "g": "Person A"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "要是",
+      "py": "yàoshi",
+      "g": "if"
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "到"
+    },
+    {
+      "t": "明天",
+      "py": "míngtiān",
+      "g": "tomorrow"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也许",
+      "py": "yěxǔ",
+      "g": "perhaps"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "赶不上",
+      "py": "gǎnbushàng",
+      "g": "be too late for"
+    },
+    {
+      "t": "交",
+      "py": "jiāo",
+      "g": "pay"
+    },
+    {
+      "t": "学费",
+      "py": "xuéfèi",
+      "g": "tuition"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "权衡",
+      "py": "quánhéng",
+      "g": "weigh the trade-offs"
+    },
+    {
+      "t": "一下",
+      "py": "yíxià",
+      "g": "briefly"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "现在",
+      "py": "xiànzài",
+      "g": "now"
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "错",
+      "py": "cuò",
+      "g": "wrong"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "钱"
+    },
+    {
+      "t": "可能",
+      "py": "kěnéng",
+      "g": "possibly"
+    },
+    {
+      "t": "找",
+      "py": "zhǎo",
+      "g": "find"
+    },
+    {
+      "t": "不"
+    },
+    {
+      "t": "回来",
+      "py": "huílái",
+      "g": "come back"
+    },
+    {
+      "t": "；",
+      "punct": true
+    },
+    {
+      "t": "晚"
+    },
+    {
+      "t": "一点",
+      "py": "yìdiǎn",
+      "g": "a little"
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "对方",
+      "py": "duìfāng",
+      "g": "the other person"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "付出",
+      "py": "fùchū",
+      "g": "pay; incur"
+    },
+    {
+      "t": "代价",
+      "py": "dàijià",
+      "g": "cost; price paid"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙",
+      "py": "yǐ",
+      "g": "Person B"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "啊"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "请",
+      "py": "qǐng",
+      "g": "ask"
+    },
+    {
+      "t": "他"
+    },
+    {
+      "t": "当场",
+      "py": "dāngchǎng",
+      "g": "on the spot"
+    },
+    {
+      "t": "打电话",
+      "py": "dǎ diànhuà",
+      "g": "make a phone call"
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "家人",
+      "py": "jiārén",
+      "g": "family member(s)"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "得"
+    },
+    {
+      "t": "反省",
+      "py": "fǎnxǐng",
+      "g": "rethink one's own actions"
+    },
+    {
+      "t": "一下",
+      "py": "yíxià",
+      "g": "briefly"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "刚才",
+      "py": "gāngcái",
+      "g": "just now"
+    },
+    {
+      "t": "光",
+      "py": "guāng",
+      "g": "only"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "着"
+    },
+    {
+      "t": "别"
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "错",
+      "py": "cuò",
+      "g": "wrong"
+    },
+    {
+      "t": "人"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "差点",
+      "py": "chàdiǎn",
+      "g": "nearly"
+    },
+    {
+      "t": "忘",
+      "py": "wàng",
+      "g": "forget"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "等待",
+      "py": "děngdài",
+      "g": "waiting"
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "代价",
+      "py": "dàijià",
+      "g": "cost; price paid"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

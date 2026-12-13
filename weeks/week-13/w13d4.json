@@ -1,0 +1,1066 @@
+{
+  "id": "w13d4",
+  "week": 13,
+  "day": 4,
+  "type": "dialogue",
+  "topic": "AI",
+  "register": "informal",
+  "target_level": "HSK5",
+  "title": "把录音变成文字以后，还要听一遍吗？",
+  "stretch_words": [
+    "转写",
+    "实时",
+    "时间戳"
+  ],
+  "review_words": [
+    "官方",
+    "场景",
+    "调整"
+  ],
+  "news_date": "2026-12-10",
+  "news_checked_at": "2026-12-13",
+  "sources": [
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "published_at": "2026-12-10",
+      "accessed_at": "2026-12-13"
+    }
+  ],
+  "source_note": "Google’s announcement is the source for the two workflows, word-level timestamps, speaker separation on recordings under 15 minutes, and custom terms for both models. The student interview scenario is fictional.",
+  "conversation_phrases": [
+    "我想把录音转成文字。",
+    "我们可以先加上专用词。",
+    "名字和数字，我还是想听一遍。"
+  ],
+  "comprehension": [
+    {
+      "type": "true_false",
+      "q": "甲手里已经有一段录好的采访。",
+      "answer": true
+    },
+    {
+      "type": "multiple_choice",
+      "q": "甲应该用 Gemini Transcribe 1 做什么？",
+      "options": [
+        "在采访时实时显示字幕",
+        "把采访内容翻成英文",
+        "把采访重点写成摘要",
+        "处理已经录好的采访"
+      ],
+      "answer_index": 3
+    },
+    {
+      "type": "multiple_choice",
+      "q": "甲想重点回听哪些细节？",
+      "options": [
+        "名字和数字",
+        "背景里的音乐",
+        "开头的问候语",
+        "采访中的停顿"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "tokens": [
+    {
+      "t": "甲",
+      "py": "jiǎ",
+      "g": "Person A"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "昨天"
+    },
+    {
+      "t": "做"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "一次"
+    },
+    {
+      "t": "校园",
+      "py": "xiàoyuán",
+      "g": "campus"
+    },
+    {
+      "t": "采访",
+      "py": "cǎifǎng",
+      "g": "interview"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "手里",
+      "py": "shǒulǐ",
+      "g": "on hand"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "一段",
+      "py": "yī duàn",
+      "g": "a section of"
+    },
+    {
+      "t": "八"
+    },
+    {
+      "t": "分钟",
+      "py": "fēnzhōng",
+      "g": "minute"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "录音",
+      "py": "lùyīn",
+      "g": "audio recording"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "录音",
+      "py": "lùyīn",
+      "g": "audio recording"
+    },
+    {
+      "t": "转成",
+      "py": "zhuǎnchéng",
+      "g": "convert to"
+    },
+    {
+      "t": "文字",
+      "py": "wénzì",
+      "g": "written text"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不想"
+    },
+    {
+      "t": "一句",
+      "py": "yī jù",
+      "g": "one sentence"
+    },
+    {
+      "t": "一句",
+      "py": "yī jù",
+      "g": "one sentence"
+    },
+    {
+      "t": "地"
+    },
+    {
+      "t": "打字",
+      "py": "dǎzì",
+      "g": "type"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "有"
+    },
+    {
+      "t": "什么"
+    },
+    {
+      "t": "建议",
+      "py": "jiànyì",
+      "g": "advice"
+    },
+    {
+      "t": "吗"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙",
+      "py": "yǐ",
+      "g": "Person B"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "谷歌",
+      "py": "Gǔgē",
+      "g": "Google"
+    },
+    {
+      "t": "十二"
+    },
+    {
+      "t": "月"
+    },
+    {
+      "t": "十"
+    },
+    {
+      "t": "日"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "官方",
+      "py": "guānfāng",
+      "g": "official"
+    },
+    {
+      "t": "消息",
+      "py": "xiāoxi",
+      "g": "announcement"
+    },
+    {
+      "t": "介绍",
+      "py": "jièshào",
+      "g": "introduce"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "转写",
+      "py": "zhuǎnxiě",
+      "g": "transcribe speech",
+      "domain": true
+    },
+    {
+      "t": "模型",
+      "py": "móxíng",
+      "g": "model",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就是",
+      "py": "jiùshì",
+      "g": "that is"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "听到",
+      "py": "tīngdào",
+      "g": "hear"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "话"
+    },
+    {
+      "t": "变成",
+      "py": "biànchéng",
+      "g": "become"
+    },
+    {
+      "t": "文字",
+      "py": "wénzì",
+      "g": "written text"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "要是",
+      "py": "yàoshi",
+      "g": "if"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "边",
+      "py": "biān",
+      "g": "beside"
+    },
+    {
+      "t": "听"
+    },
+    {
+      "t": "边",
+      "py": "biān",
+      "g": "beside"
+    },
+    {
+      "t": "出",
+      "py": "chū",
+      "g": "contribute or go out"
+    },
+    {
+      "t": "字幕",
+      "py": "zìmù",
+      "g": "captions"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "实时",
+      "py": "shíshí",
+      "g": "real-time",
+      "domain": true
+    },
+    {
+      "t": "转写",
+      "py": "zhuǎnxiě",
+      "g": "transcribe speech",
+      "domain": true
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "场景",
+      "py": "chǎngjǐng",
+      "g": "use case"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "用"
+    },
+    {
+      "t": "Gemini Transcribe Live 1"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "甲",
+      "py": "jiǎ",
+      "g": "Person A"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "可"
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "已经",
+      "py": "yǐjīng",
+      "g": "already"
+    },
+    {
+      "t": "录",
+      "py": "lù",
+      "g": "record"
+    },
+    {
+      "t": "完"
+    },
+    {
+      "t": "了"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "同学",
+      "py": "tóngxué",
+      "g": "classmate"
+    },
+    {
+      "t": "有时",
+      "py": "yǒushí",
+      "g": "sometimes"
+    },
+    {
+      "t": "轮流",
+      "py": "lúnliú",
+      "g": "take turns"
+    },
+    {
+      "t": "说话",
+      "py": "shuōhuà",
+      "g": "speak"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "光",
+      "py": "guāng",
+      "g": "only"
+    },
+    {
+      "t": "看"
+    },
+    {
+      "t": "文字",
+      "py": "wénzì",
+      "g": "written text"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "看出",
+      "py": "kànchū",
+      "g": "tell by looking"
+    },
+    {
+      "t": "哪句"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "谁",
+      "py": "shuí",
+      "g": "who"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "吗"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙",
+      "py": "yǐ",
+      "g": "Person B"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "那"
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "选",
+      "py": "xuǎn",
+      "g": "choose"
+    },
+    {
+      "t": "Gemini Transcribe 1"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "它"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "用来",
+      "py": "yònglái",
+      "g": "be used to"
+    },
+    {
+      "t": "批量",
+      "py": "pīliàng",
+      "g": "in batches",
+      "domain": true
+    },
+    {
+      "t": "处理",
+      "py": "chǔlǐ",
+      "g": "process"
+    },
+    {
+      "t": "录音",
+      "py": "lùyīn",
+      "g": "audio recording"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "区分",
+      "py": "qūfēn",
+      "g": "distinguish"
+    },
+    {
+      "t": "你们"
+    },
+    {
+      "t": "这种",
+      "py": "zhèzhǒng",
+      "g": "this kind of"
+    },
+    {
+      "t": "短"
+    },
+    {
+      "t": "录音",
+      "py": "lùyīn",
+      "g": "audio recording"
+    },
+    {
+      "t": "里"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "说话人",
+      "py": "shuōhuàrén",
+      "g": "speaker"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "它"
+    },
+    {
+      "t": "还"
+    },
+    {
+      "t": "会"
+    },
+    {
+      "t": "给",
+      "py": "gěi",
+      "g": "gives"
+    },
+    {
+      "t": "每个",
+      "py": "měi ge",
+      "g": "each"
+    },
+    {
+      "t": "词",
+      "py": "cí",
+      "g": "term"
+    },
+    {
+      "t": "加上",
+      "py": "jiāshàng",
+      "g": "add"
+    },
+    {
+      "t": "时间戳",
+      "py": "shíjiānchuō",
+      "g": "timestamp",
+      "domain": true
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "告诉",
+      "py": "gàosu",
+      "g": "tell"
+    },
+    {
+      "t": "你"
+    },
+    {
+      "t": "那个"
+    },
+    {
+      "t": "词",
+      "py": "cí",
+      "g": "term"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "在"
+    },
+    {
+      "t": "第"
+    },
+    {
+      "t": "几"
+    },
+    {
+      "t": "分"
+    },
+    {
+      "t": "几"
+    },
+    {
+      "t": "秒",
+      "py": "miǎo",
+      "g": "second"
+    },
+    {
+      "t": "说"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "甲",
+      "py": "jiǎ",
+      "g": "Person A"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "两"
+    },
+    {
+      "t": "个"
+    },
+    {
+      "t": "模型",
+      "py": "móxíng",
+      "g": "model",
+      "domain": true
+    },
+    {
+      "t": "都"
+    },
+    {
+      "t": "能"
+    },
+    {
+      "t": "加"
+    },
+    {
+      "t": "自己"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "专用词",
+      "py": "zhuānyòngcí",
+      "g": "specialized term"
+    },
+    {
+      "t": "吧"
+    },
+    {
+      "t": "？",
+      "punct": true
+    },
+    {
+      "t": "我们"
+    },
+    {
+      "t": "可以"
+    },
+    {
+      "t": "先"
+    },
+    {
+      "t": "加上",
+      "py": "jiāshàng",
+      "g": "add"
+    },
+    {
+      "t": "专用词",
+      "py": "zhuānyòngcí",
+      "g": "specialized term"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "比如",
+      "py": "bǐrú",
+      "g": "for example"
+    },
+    {
+      "t": "社团",
+      "py": "shètuán",
+      "g": "student club"
+    },
+    {
+      "t": "的"
+    },
+    {
+      "t": "名字",
+      "py": "míngzi",
+      "g": "name"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "不过",
+      "py": "bùguò",
+      "g": "but"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "名字",
+      "py": "míngzi",
+      "g": "name"
+    },
+    {
+      "t": "和"
+    },
+    {
+      "t": "数字",
+      "py": "shùzì",
+      "g": "number"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "我"
+    },
+    {
+      "t": "还是",
+      "py": "háishi",
+      "g": "would still rather"
+    },
+    {
+      "t": "想"
+    },
+    {
+      "t": "听"
+    },
+    {
+      "t": "一遍",
+      "py": "yī biàn",
+      "g": "once"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "尤其",
+      "py": "yóuqí",
+      "g": "especially"
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "报名",
+      "py": "bàomíng",
+      "g": "sign up"
+    },
+    {
+      "t": "人数",
+      "py": "rénshù",
+      "g": "headcount"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "\n",
+      "punct": true
+    },
+    {
+      "t": "乙",
+      "py": "yǐ",
+      "g": "Person B"
+    },
+    {
+      "t": "：",
+      "punct": true
+    },
+    {
+      "t": "对"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "发现",
+      "py": "fāxiàn",
+      "g": "notice"
+    },
+    {
+      "t": "不对",
+      "py": "bú duì",
+      "g": "incorrect"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "就"
+    },
+    {
+      "t": "按",
+      "py": "àn",
+      "g": "according to"
+    },
+    {
+      "t": "时间戳",
+      "py": "shíjiānchuō",
+      "g": "timestamp",
+      "domain": true
+    },
+    {
+      "t": "回听",
+      "py": "huítīng",
+      "g": "listen back"
+    },
+    {
+      "t": "并",
+      "py": "bìng",
+      "g": "and"
+    },
+    {
+      "t": "调整",
+      "py": "tiáozhěng",
+      "g": "adjust"
+    },
+    {
+      "t": "文字",
+      "py": "wénzì",
+      "g": "written text"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "转写",
+      "py": "zhuǎnxiě",
+      "g": "transcribe speech",
+      "domain": true
+    },
+    {
+      "t": "是"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "原话",
+      "py": "yuánhuà",
+      "g": "original wording"
+    },
+    {
+      "t": "写"
+    },
+    {
+      "t": "下来",
+      "py": "xià lái",
+      "g": "down"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "不是"
+    },
+    {
+      "t": "把"
+    },
+    {
+      "t": "中文"
+    },
+    {
+      "t": "翻成",
+      "py": "fānchéng",
+      "g": "translate into"
+    },
+    {
+      "t": "英文"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "也"
+    },
+    {
+      "t": "不是"
+    },
+    {
+      "t": "只"
+    },
+    {
+      "t": "摘出",
+      "py": "zhāichū",
+      "g": "extract"
+    },
+    {
+      "t": "几条"
+    },
+    {
+      "t": "重点",
+      "py": "zhòngdiǎn",
+      "g": "key point"
+    },
+    {
+      "t": "。",
+      "punct": true
+    },
+    {
+      "t": "如果"
+    },
+    {
+      "t": "要"
+    },
+    {
+      "t": "写"
+    },
+    {
+      "t": "摘要",
+      "py": "zhāiyào",
+      "g": "summary"
+    },
+    {
+      "t": "，",
+      "punct": true
+    },
+    {
+      "t": "等"
+    },
+    {
+      "t": "核对",
+      "py": "héduì",
+      "g": "check against the original"
+    },
+    {
+      "t": "完"
+    },
+    {
+      "t": "再"
+    },
+    {
+      "t": "写"
+    },
+    {
+      "t": "。",
+      "punct": true
+    }
+  ],
+  "difficulty_design": {
+    "target_unknown_rate": 0.07,
+    "new_stretch_word_budget": 3,
+    "review_word_budget": 3
+  }
+}

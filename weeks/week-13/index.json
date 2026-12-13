@@ -1,0 +1,59 @@
+{
+  "week": 13,
+  "articles": [
+    {
+      "id": "w13d1",
+      "day": 1,
+      "type": "dialogue",
+      "topic": "philosophy",
+      "title": "捡到信封，该还给谁？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w13d2",
+      "day": 2,
+      "type": "article",
+      "topic": "finance",
+      "title": "共用打印机，账该怎么算？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w13d3",
+      "day": 3,
+      "type": "article",
+      "topic": "geopolitics",
+      "title": "上游下雨，下游怎么知道？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w13d4",
+      "day": 4,
+      "type": "dialogue",
+      "topic": "AI",
+      "title": "把录音变成文字以后，还要听一遍吗？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w13d5",
+      "day": 5,
+      "type": "article",
+      "topic": "compliance",
+      "title": "报名表改了，旧版要不要留？",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w13d6",
+      "day": 6,
+      "type": "story",
+      "topic": "history",
+      "title": "《雨夜驿站》第三章：倒着的字",
+      "target_level": "HSK5"
+    },
+    {
+      "id": "w13d7",
+      "day": 7,
+      "type": "review",
+      "title": "复习"
+    }
+  ]
+}

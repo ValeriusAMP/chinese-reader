@@ -1,0 +1,253 @@
+{
+  "id": "w13d7",
+  "week": 13,
+  "day": 7,
+  "type": "review",
+  "title": "复习",
+  "eligible_word_count": 17,
+  "selection_policy": "Practice all 17 words whose Week 12 retrieval is verified. Retry each missed cloze in a new context; use newly tapped words in reading before testing them.",
+  "items": [
+    {
+      "format": "matching",
+      "pairs": [
+        {
+          "t": "将",
+          "py": "jiāng",
+          "g": "formal object marker"
+        },
+        {
+          "t": "机构",
+          "py": "jīgòu",
+          "g": "institution/firm"
+        },
+        {
+          "t": "庞大",
+          "py": "pángdà",
+          "g": "enormous"
+        },
+        {
+          "t": "话语权",
+          "py": "huàyǔquán",
+          "g": "say in decisions"
+        },
+        {
+          "t": "货物",
+          "py": "huòwù",
+          "g": "goods"
+        }
+      ]
+    },
+    {
+      "format": "recognition_mc",
+      "word": {
+        "t": "预言",
+        "py": "yùyán",
+        "g": "prophecy"
+      },
+      "prompt": "预言的意思是？",
+      "options": [
+        "record",
+        "prophecy",
+        "excuse",
+        "agreement"
+      ],
+      "answer_index": 1
+    },
+    {
+      "format": "recognition_mc",
+      "word": {
+        "t": "博弈",
+        "py": "bóyì",
+        "g": "strategic contest"
+      },
+      "prompt": "博弈的意思是？",
+      "options": [
+        "written request",
+        "work schedule",
+        "public meeting",
+        "strategic contest"
+      ],
+      "answer_index": 3
+    },
+    {
+      "format": "recognition_mc",
+      "word": {
+        "t": "格局",
+        "py": "géjú",
+        "g": "overall pattern"
+      },
+      "prompt": "格局的意思是？",
+      "options": [
+        "overall pattern",
+        "fee",
+        "rumor",
+        "deadline"
+      ],
+      "answer_index": 0
+    },
+    {
+      "format": "reverse_recall_mc",
+      "word": {
+        "t": "重塑",
+        "py": "chóngsù",
+        "g": "reshape"
+      },
+      "prompt": "“reshape”用中文怎么说？",
+      "options": [
+        "复核",
+        "推迟",
+        "重塑",
+        "分摊"
+      ],
+      "answer_index": 2
+    },
+    {
+      "format": "reverse_recall_mc",
+      "word": {
+        "t": "预测",
+        "py": "yùcè",
+        "g": "predict"
+      },
+      "prompt": "“predict”用中文怎么说？",
+      "options": [
+        "预留",
+        "预测",
+        "预约",
+        "预付"
+      ],
+      "answer_index": 1
+    },
+    {
+      "format": "reverse_recall_mc",
+      "word": {
+        "t": "维持",
+        "py": "wéichí",
+        "g": "maintain"
+      },
+      "prompt": "“maintain”用中文怎么说？",
+      "options": [
+        "维持",
+        "中断",
+        "封闭",
+        "剔除"
+      ],
+      "answer_index": 0
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "证据",
+        "py": "zhèngjù",
+        "g": "evidence"
+      },
+      "sentence": "监控录像拍到了事情的经过，成了调查中最有力的___。",
+      "options": [
+        "预算",
+        "规定",
+        "许可",
+        "证据"
+      ],
+      "answer_index": 3
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "调整",
+        "py": "tiáozhěng",
+        "g": "adjust"
+      },
+      "sentence": "椅子太高，我的脚碰不到地，可以___一下椅子的高度吗？",
+      "options": [
+        "保存",
+        "调整",
+        "签收",
+        "公布"
+      ],
+      "answer_index": 1
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "分散",
+        "py": "fēnsàn",
+        "g": "spread out"
+      },
+      "sentence": "把货放在两个仓库，是为了___风险，不让一场火灾烧掉全部的货。",
+      "options": [
+        "确认",
+        "保持",
+        "分散",
+        "增加"
+      ],
+      "answer_index": 2
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "轨道",
+        "py": "guǐdào",
+        "g": "track"
+      },
+      "sentence": "夜里没有列车时，工人才能检查两根钢轨组成的___。",
+      "options": [
+        "轨道",
+        "证件",
+        "站台",
+        "车厢"
+      ],
+      "answer_index": 0
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "延迟",
+        "py": "yánchí",
+        "g": "delay"
+      },
+      "sentence": "因为停电，原本晚上七点开始的演出___到八点才开场。",
+      "options": [
+        "分散",
+        "延迟",
+        "维持",
+        "签收"
+      ],
+      "answer_index": 1
+    },
+    {
+      "format": "cloze",
+      "word": {
+        "t": "预算",
+        "py": "yùsuàn",
+        "g": "budget"
+      },
+      "sentence": "搬家前她算过，租车和请人最多花三千元；三千元就是她的___。",
+      "options": [
+        "报价",
+        "补贴",
+        "预算",
+        "收入"
+      ],
+      "answer_index": 2
+    },
+    {
+      "format": "flashcard_selfrate",
+      "word": {
+        "t": "分散",
+        "py": "fēnsàn",
+        "g": "spread out"
+      },
+      "prompt": "分散",
+      "back": "fēnsàn — spread out"
+    },
+    {
+      "format": "flashcard_selfrate",
+      "word": {
+        "t": "轨道",
+        "py": "guǐdào",
+        "g": "track"
+      },
+      "prompt": "轨道",
+      "back": "guǐdào — track"
+    }
+  ]
+}
